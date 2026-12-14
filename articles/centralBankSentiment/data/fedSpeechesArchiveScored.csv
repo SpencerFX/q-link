@@ -1,0 +1,1009 @@
+pubDate,timePrecision,speaker,title,url,wordCount,direction,confidence,hawkCount,dovishCount
+2022-09-07T00:00:00,dateOnly,Barr,Making the Financial System Safer and Fairer,https://www.federalreserve.gov/newsevents/speech/barr20220907a.htm,2620,1.0,0.15,3,0
+2022-10-12T00:00:00,dateOnly,Barr,Managing the Promise and Risk of Financial Innovation,https://www.federalreserve.gov/newsevents/speech/barr20221012a.htm,2025,0.0,0.0,0,0
+2022-12-01T00:00:00,dateOnly,Barr,Why Bank Capital Matters,https://www.federalreserve.gov/newsevents/speech/barr20221201a.htm,4649,0.7143,1.0,18,3
+2023-02-07T00:00:00,dateOnly,Barr,Remarks at the “Banking on Financial Inclusion” Conference,https://www.federalreserve.gov/newsevents/speech/barr20230207a.htm,3684,-0.5,0.2,1,3
+2023-03-09T00:00:00,dateOnly,Barr,Supporting Innovation with Guardrails: The Federal Reserve’s Approach to Supervision and Regulation of Banks’ Crypto-related Activities,https://www.federalreserve.gov/newsevents/speech/barr20230309a.htm,2972,0.0,0.1,1,1
+2023-03-29T00:00:00,dateOnly,Barr,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/barr20230329a.htm,720,0.0,0.0,0,0
+2023-07-10T00:00:00,dateOnly,Barr,Holistic Capital Review,https://www.federalreserve.gov/newsevents/speech/barr20230710a.htm,4295,1.0,1.0,31,0
+2023-07-18T00:00:00,dateOnly,Barr,Furthering the Vision of the Fair Housing Act,https://www.federalreserve.gov/newsevents/speech/barr20230718a.htm,1635,0.6,0.25,4,1
+2023-09-08T00:00:00,dateOnly,Barr,The Federal Reserve’s Role in Supporting Responsible Innovation,https://www.federalreserve.gov/newsevents/speech/barr20230908a.htm,1634,0.0,0.0,0,0
+2023-10-02T00:00:00,dateOnly,Barr,Monetary Policy and Financial Stability,https://www.federalreserve.gov/newsevents/speech/barr20231002a.htm,3384,0.6552,1.0,24,5
+2023-10-09T00:00:00,dateOnly,Barr,Capital Supports Lending,https://www.federalreserve.gov/newsevents/speech/barr20231009a.htm,1865,0.0,0.1,1,1
+2023-10-19T00:00:00,dateOnly,Barr,Multiple Scenarios in Stress Testing,https://www.federalreserve.gov/newsevents/speech/barr20231019a.htm,2482,1.0,1.0,20,0
+2023-10-27T00:00:00,dateOnly,Barr,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/barr20231027a.htm,951,0.0,0.0,0,0
+2023-11-16T00:00:00,dateOnly,Barr,The 2023 U.S. Treasury Market Conference,https://www.federalreserve.gov/newsevents/speech/barr20231116a.htm,2478,1.0,0.4,8,0
+2023-11-28T00:00:00,dateOnly,Barr,Serving Indian Country with the Modernized Community Reinvestment Act,https://www.federalreserve.gov/newsevents/speech/barr20231128a.htm,1261,0.0,0.1,1,1
+2023-12-01T00:00:00,dateOnly,Barr,The Importance of Effective Liquidity Risk Management,https://www.federalreserve.gov/newsevents/speech/barr20231201a.htm,3212,0.7143,0.35,6,1
+2024-01-17T00:00:00,dateOnly,Barr,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/barr20240117a.htm,805,1.0,0.15,3,0
+2024-02-14T00:00:00,dateOnly,Barr,"The Intersection of Monetary Policy, Market Functioning, and Liquidity Risk Management",https://www.federalreserve.gov/newsevents/speech/barr20240214a.htm,2302,0.5152,1.0,25,8
+2024-02-16T00:00:00,dateOnly,Barr,"Supervision with Speed, Force, and Agility",https://www.federalreserve.gov/newsevents/speech/barr20240216a.htm,2911,0.913,1.0,22,1
+2024-02-27T00:00:00,dateOnly,Barr,The Importance of Counterparty Credit Risk Management,https://www.federalreserve.gov/newsevents/speech/barr20240227a.htm,1987,0.7143,0.35,6,1
+2024-05-10T00:00:00,dateOnly,Barr,Commencement Remarks,https://www.federalreserve.gov/newsevents/speech/barr20240510a.htm,1569,1.0,0.15,3,0
+2024-05-20T00:00:00,dateOnly,Barr,On Building a Resilient Regulatory Framework,https://www.federalreserve.gov/newsevents/speech/barr20240520a.htm,2742,0.75,0.8,14,2
+2024-07-09T00:00:00,dateOnly,Barr,"Financial Inclusion: Past, Present, and Hopes for the Future",https://www.federalreserve.gov/newsevents/speech/barr20240709a.htm,2378,1.0,0.15,3,0
+2024-09-10T00:00:00,dateOnly,Barr,The Next Steps on Capital,https://www.federalreserve.gov/newsevents/speech/barr20240910a.htm,3068,1.0,0.35,7,0
+2024-09-26T00:00:00,dateOnly,Barr,Supporting Market Resilience and Financial Stability,https://www.federalreserve.gov/newsevents/speech/barr20240926a.htm,2359,0.7778,0.45,8,1
+2025-02-18T00:00:00,dateOnly,Barr,Artificial Intelligence:  Hypothetical Scenarios for the Future,https://www.federalreserve.gov/newsevents/speech/barr20250218a.htm,2482,0.0,0.1,1,1
+2025-02-20T00:00:00,dateOnly,Barr,Risks and Challenges for Bank Regulation and Supervision,https://www.federalreserve.gov/newsevents/speech/barr20250220a.htm,5170,0.5556,0.9,14,4
+2025-02-25T00:00:00,dateOnly,Barr,Managing Financial Crises,https://www.federalreserve.gov/newsevents/speech/barr20250225a.htm,3540,1.0,0.6,12,0
+2025-02-27T00:00:00,dateOnly,Barr,Promoting Responsible Innovation through the Novel Activities Program,https://www.federalreserve.gov/newsevents/speech/barr20250227a.htm,1527,0.0,0.0,0,0
+2025-03-24T00:00:00,dateOnly,Barr,Helping Small Businesses Reach Their Potential,https://www.federalreserve.gov/newsevents/speech/barr20250324a.htm,1547,0.0,0.1,1,1
+2025-04-04T00:00:00,dateOnly,Barr,"AI, Fintechs, and Banks",https://www.federalreserve.gov/newsevents/speech/barr20250404a.htm,1975,0.0,0.1,1,1
+2025-04-17T00:00:00,dateOnly,Barr,Deepfakes and the AI Arms Race in Bank Cybersecurity,https://www.federalreserve.gov/newsevents/speech/barr20250417a.htm,1659,1.0,0.1,2,0
+2025-05-09T00:00:00,dateOnly,Barr,Artificial Intelligence and the Labor Market: A Scenario-Based Approach,https://www.federalreserve.gov/newsevents/speech/barr20250509a.htm,3695,0.2,0.75,9,6
+2025-05-15T00:00:00,dateOnly,Barr,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/barr20250515a.htm,1333,1.0,0.15,3,0
+2025-06-24T00:00:00,dateOnly,Barr,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/barr20250624a.htm,723,0.4286,0.35,5,2
+2025-06-26T00:00:00,dateOnly,Barr,Community Development at the Federal Reserve,https://www.federalreserve.gov/newsevents/speech/barr20250626a.htm,1629,0.4286,0.35,5,2
+2025-07-15T00:00:00,dateOnly,Barr,Expanding Financial Inclusion,https://www.federalreserve.gov/newsevents/speech/barr20250715a.htm,2108,-1.0,0.05,0,1
+2025-07-16T00:00:00,dateOnly,Barr,Booms and Busts and the Regulatory Cycle,https://www.federalreserve.gov/newsevents/speech/barr20250716a.htm,3089,-0.8333,1.0,2,22
+2025-09-25T00:00:00,dateOnly,Barr,Preserving the Dynamism and Credibility of Stress Testing,https://www.federalreserve.gov/newsevents/speech/barr20250925a.htm,4065,0.9091,1.0,21,1
+2025-10-08T00:00:00,dateOnly,Barr,Community Banking: The Cornerstone of Building Communities,https://www.federalreserve.gov/newsevents/speech/barr20251008a.htm,2101,0.3333,0.15,2,1
+2025-10-08T00:00:00,dateOnly,Barr,Economic Data and Research in Indian Country,https://www.federalreserve.gov/newsevents/speech/barr20251008b.htm,1650,1.0,0.15,3,0
+2025-10-09T00:00:00,dateOnly,Barr,The Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/barr20251009a.htm,2442,0.614,1.0,46,11
+2025-10-16T00:00:00,dateOnly,Barr,Exploring the Possibilities and Risks of New Payment Technologies,https://www.federalreserve.gov/newsevents/speech/barr20251016a.htm,3010,-0.3333,0.15,1,2
+2025-10-22T00:00:00,dateOnly,Barr,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/barr20251022a.htm,630,0.0,0.0,0,0
+2025-10-22T00:00:00,dateOnly,Barr,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/barr20251022b.htm,672,-1.0,0.05,0,1
+2025-10-23T00:00:00,dateOnly,Barr,Supporting Investment in Communities: The First 25 Years of the New Markets Tax Credit,https://www.federalreserve.gov/newsevents/speech/barr20251023a.htm,1284,-1.0,0.05,0,1
+2025-11-11T00:00:00,dateOnly,Barr,AI and Central Banking,https://www.federalreserve.gov/newsevents/speech/barr20251111a.htm,1764,0.3333,0.15,2,1
+2025-11-18T00:00:00,dateOnly,Barr,"The Case for Strong, Effective Banking Supervision",https://www.federalreserve.gov/newsevents/speech/barr20251118a.htm,2892,0.0,0.7,7,7
+2025-11-21T00:00:00,dateOnly,Barr,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/barr20251121a.htm,920,0.0,0.0,0,0
+2026-02-17T00:00:00,dateOnly,Barr,What Will Artificial Intelligence Mean for the Labor Market and the Economy?,https://www.federalreserve.gov/newsevents/speech/barr20260217a.htm,3993,0.4783,1.0,17,6
+2026-03-24T00:00:00,dateOnly,Barr,Developing Communities through Public-private Partnerships,https://www.federalreserve.gov/newsevents/speech/barr20260324a.htm,2689,0.6,0.5,8,2
+2026-03-26T00:00:00,dateOnly,Barr,Brief Remarks on the Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/barr20260326a.htm,981,0.6774,1.0,26,5
+2026-03-31T00:00:00,dateOnly,Barr,Brief Remarks on Stablecoins,https://www.federalreserve.gov/newsevents/speech/barr20260331a.htm,650,0.0,0.0,0,0
+2026-04-14T00:00:00,dateOnly,Barr,Rural Communities: Worth the Investment,https://www.federalreserve.gov/newsevents/speech/barr20260414a.htm,2491,0.6,0.25,4,1
+2026-05-14T00:00:00,dateOnly,Barr,Efficient and Effective Central Banking: Beyond the Balance Sheet,https://www.federalreserve.gov/newsevents/speech/barr20260514a.htm,3363,0.0,0.6,6,6
+2026-05-20T00:00:00,dateOnly,Barr,Measuring Financial Health,https://www.federalreserve.gov/newsevents/speech/barr20260520a.htm,2158,0.0,0.1,1,1
+2026-06-06T00:00:00,dateOnly,Barr,Deregulating in a Financial Boom: What Could Go Wrong?,https://www.federalreserve.gov/newsevents/speech/barr20260606a.htm,3220,0.25,0.8,10,6
+2026-07-14T00:00:00,dateOnly,Barr,Will Artificial Intelligence Broadly Raise Living Standards or Drive Income and Wealth Inequality?,https://www.federalreserve.gov/newsevents/speech/barr20260714a.htm,2812,1.0,0.05,1,0
+2026-09-01T00:00:00,dateOnly,Barr,Unlocking Opportunities for Workers and Entrepreneurs with a Criminal Record,https://www.federalreserve.gov/newsevents/speech/barr20260901a.htm,2479,1.0,0.6,12,0
+2026-09-23T14:05:00,precise,Barr,A Long-Term View on the Costs of Shelter,https://www.federalreserve.gov/newsevents/speech/barr20260923a.htm,2807,0.7333,0.75,13,2
+2026-09-29T16:40:00,precise,Barr,Economic Conditions and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/barr20260929a.htm,2380,0.8182,1.0,20,2
+2011-02-03T00:00:00,dateOnly,Bernanke,The Economic Outlook and Macroeconomic Policy,https://www.federalreserve.gov/newsevents/speech/bernanke20110203a.htm,2692,0.0,1.0,16,16
+2012-02-10T00:00:00,dateOnly,Bernanke,Housing Markets in Transition,https://www.federalreserve.gov/newsevents/speech/bernanke20110210a.htm,3234,0.6,0.25,4,1
+2011-02-18T00:00:00,dateOnly,Bernanke,Global Imbalances: Links to Economic and Financial Stability,https://www.federalreserve.gov/newsevents/speech/bernanke20110218a.htm,1886,0.2,0.25,3,2
+2011-03-02T00:00:00,dateOnly,Bernanke,Challenges for State and Local Governments,https://www.federalreserve.gov/newsevents/speech/bernanke20110302a.htm,2660,-0.4,0.5,3,7
+2011-03-23T00:00:00,dateOnly,Bernanke,Community Banking in a Period of Recovery and Change,https://www.federalreserve.gov/newsevents/speech/bernanke20110323a.htm,2833,1.0,0.4,8,0
+2011-04-04T00:00:00,dateOnly,Bernanke,"Clearinghouses, Financial Stability, and Financial Reform",https://www.federalreserve.gov/newsevents/speech/bernanke20110404a.htm,3224,1.0,0.35,7,0
+2011-04-29T00:00:00,dateOnly,Bernanke,Community Development in Challenging Times,https://www.federalreserve.gov/newsevents/speech/bernanke20110429a.htm,2495,-0.5,0.2,1,3
+2011-05-05T00:00:00,dateOnly,Bernanke,Implementing a Macroprudential Approach to Supervision and Regulation,https://www.federalreserve.gov/newsevents/speech/bernanke20110505a.htm,3487,0.4286,0.35,5,2
+2011-05-12T00:00:00,dateOnly,Bernanke,Brief remarks,https://www.federalreserve.gov/newsevents/speech/bernanke20110512a.htm,572,1.0,0.05,1,0
+2011-05-16T00:00:00,dateOnly,Bernanke,Promoting Research and Development: The Government's Role,https://www.federalreserve.gov/newsevents/speech/bernanke20110516a.htm,3544,-1.0,0.05,0,1
+2011-06-07T00:00:00,dateOnly,Bernanke,The U.S. Economic Outlook,https://www.federalreserve.gov/newsevents/speech/bernanke20110607a.htm,4074,0.6,1.0,48,12
+2011-06-14T00:00:00,dateOnly,Bernanke,Fiscal Sustainability,https://www.federalreserve.gov/newsevents/speech/bernanke20110614a.htm,1991,-1.0,0.3,0,6
+2011-08-26T00:00:00,dateOnly,Bernanke,The Near- and Longer-Term Prospects for the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/bernanke20110826a.htm,3517,0.3333,0.75,10,5
+2011-09-08T00:00:00,dateOnly,Bernanke,The U.S. Economic Outlook,https://www.federalreserve.gov/newsevents/speech/bernanke20110908a.htm,2750,0.4375,1.0,23,9
+2011-09-15T00:00:00,dateOnly,Bernanke,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bernanke20110915a.htm,348,0.0,0.0,0,0
+2011-09-28T00:00:00,dateOnly,Bernanke,Lessons from Emerging Market Economies on the Sources of Sustained Growth,https://www.federalreserve.gov/newsevents/speech/bernanke20110928a.htm,3564,0.6364,0.55,9,2
+2011-10-18T00:00:00,dateOnly,Bernanke,The Effects of the Great Recession on Central Bank Doctrine and Practice,https://www.federalreserve.gov/newsevents/speech/bernanke20111018a.htm,3641,0.7447,1.0,41,6
+2011-11-09T00:00:00,dateOnly,Bernanke,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bernanke20111109a.htm,1100,1.0,0.05,1,0
+2011-11-10T00:00:00,dateOnly,Bernanke,Town Hall Meeting Remarks,https://www.federalreserve.gov/newsevents/speech/bernanke20111110a.htm,2140,1.0,0.6,12,0
+2012-02-16T00:00:00,dateOnly,Bernanke,Community Banking,https://www.federalreserve.gov/newsevents/speech/bernanke20120216a.htm,3230,-1.0,0.15,0,3
+2012-03-14T00:00:00,dateOnly,Bernanke,Community Banking,https://www.federalreserve.gov/newsevents/speech/bernanke20120314a.htm,1315,0.0,0.0,0,0
+2012-03-23T00:00:00,dateOnly,Bernanke,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bernanke20120323a.htm,503,0.0,0.0,0,0
+2012-03-26T00:00:00,dateOnly,Bernanke,Recent Developments in the Labor Market,https://www.federalreserve.gov/newsevents/speech/bernanke20120326a.htm,4183,-0.2,0.5,4,6
+2012-04-09T00:00:00,dateOnly,Bernanke,Fostering Financial Stability,https://www.federalreserve.gov/newsevents/speech/bernanke20120409a.htm,3475,0.7333,0.75,13,2
+2012-04-13T00:00:00,dateOnly,Bernanke,Some Reflections on the Crisis and the Policy Response,https://www.federalreserve.gov/newsevents/speech/bernanke20120413a.htm,4227,0.0,0.2,2,2
+2012-05-10T00:00:00,dateOnly,Bernanke,Banks and Bank Lending: The State of Play,https://www.federalreserve.gov/newsevents/speech/bernanke20120510a.htm,2964,0.0,0.6,6,6
+2012-07-24T00:00:00,dateOnly,Bernanke,Early Childhood Education,https://www.federalreserve.gov/newsevents/speech/bernanke20120724a.htm,746,0.0,0.1,1,1
+2012-08-06T00:00:00,dateOnly,Bernanke,Economic Measurement,https://www.federalreserve.gov/newsevents/speech/bernanke20120806a.htm,1358,1.0,0.1,2,0
+2012-08-07T00:00:00,dateOnly,Bernanke,Financial Education,https://www.federalreserve.gov/newsevents/speech/bernanke20120807a.htm,1112,0.0,0.0,0,0
+2012-08-31T00:00:00,dateOnly,Bernanke,Monetary Policy since the Onset of the Crisis,https://www.federalreserve.gov/newsevents/speech/bernanke20120831a.htm,5859,-0.2093,1.0,17,26
+2012-10-01T00:00:00,dateOnly,Bernanke,Five Questions about the Federal Reserve and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bernanke20121001a.htm,4271,0.5714,1.0,33,9
+2012-10-14T00:00:00,dateOnly,Bernanke,U.S. Monetary Policy and International Implications,https://www.federalreserve.gov/newsevents/speech/bernanke20121014a.htm,1630,-0.125,1.0,14,18
+2012-11-15T00:00:00,dateOnly,Bernanke,Challenges in Housing and Mortgage Markets,https://www.federalreserve.gov/newsevents/speech/bernanke20121115a.htm,3489,0.2727,0.55,7,4
+2012-11-20T00:00:00,dateOnly,Bernanke,The Economic Recovery and Economic Policy,https://www.federalreserve.gov/newsevents/speech/bernanke20121120a.htm,3791,-0.381,1.0,13,29
+2013-03-01T00:00:00,dateOnly,Bernanke,Long-Term Interest Rates,https://www.federalreserve.gov/newsevents/speech/bernanke20130301a.htm,4595,0.2203,1.0,36,23
+2013-03-25T00:00:00,dateOnly,Bernanke,Monetary Policy and the Global Economy,https://www.federalreserve.gov/newsevents/speech/bernanke20130325a.htm,2029,-0.25,0.8,6,10
+2013-04-08T00:00:00,dateOnly,Bernanke,Stress Testing Banks: What Have We Learned?,https://www.federalreserve.gov/newsevents/speech/bernanke20130408a.htm,3757,1.0,0.35,7,0
+2013-04-12T00:00:00,dateOnly,Bernanke,Creating Resilient Communities,https://www.federalreserve.gov/newsevents/speech/bernanke20130412a.htm,3102,1.0,0.2,4,0
+2013-05-10T00:00:00,dateOnly,Bernanke,Monitoring the Financial System,https://www.federalreserve.gov/newsevents/speech/bernanke20130510a.htm,3737,0.2308,0.65,8,5
+2013-05-18T00:00:00,dateOnly,Bernanke,Economic Prospects for the Long Run,https://www.federalreserve.gov/newsevents/speech/bernanke20130518a.htm,2444,-0.3333,0.15,1,2
+2013-06-02T00:00:00,dateOnly,Bernanke,The Ten Suggestions,https://www.federalreserve.gov/newsevents/speech/bernanke20130602a.htm,1802,0.0,0.0,0,0
+2013-07-10T00:00:00,dateOnly,Bernanke,"A Century of U.S. Central Banking: Goals, Frameworks, Accountability",https://www.federalreserve.gov/newsevents/speech/bernanke20130710a.htm,5803,0.72,1.0,43,7
+2013-10-02T00:00:00,dateOnly,Bernanke,Brief Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bernanke20131002a.htm,1126,1.0,0.15,3,0
+2013-10-14T00:00:00,dateOnly,Bernanke,Celebrating 20 Years of the Bank of Mexico's Independence,https://www.federalreserve.gov/newsevents/speech/bernanke20131014a.htm,1355,0.7895,0.95,17,2
+2013-11-08T00:00:00,dateOnly,Bernanke,The Crisis as a Classic Financial Panic,https://www.federalreserve.gov/newsevents/speech/bernanke20131108a.htm,1995,-1.0,0.05,0,1
+2013-11-13T00:00:00,dateOnly,Bernanke,Teaching and Learning about the Federal Reserve,https://www.federalreserve.gov/newsevents/speech/bernanke20131113a.htm,1202,1.0,0.15,3,0
+2013-11-14T00:00:00,dateOnly,Bernanke,40th Anniversary of the Annual Conference of the Union of Arab Banks,https://www.federalreserve.gov/newsevents/speech/bernanke20131114a.htm,552,0.0,0.0,0,0
+2013-11-19T00:00:00,dateOnly,Bernanke,Communication and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bernanke20131119a.htm,5286,0.1667,1.0,28,20
+2013-12-16T00:00:00,dateOnly,Bernanke,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bernanke20131216a.htm,1263,0.0,0.3,3,3
+2013-12-16T00:00:00,dateOnly,Bernanke,Concluding Remarks,https://www.federalreserve.gov/newsevents/speech/bernanke20131216b.htm,789,1.0,0.1,2,0
+2014-01-03T00:00:00,dateOnly,Bernanke,"The Federal Reserve:  Looking Back, Looking Forward",https://www.federalreserve.gov/newsevents/speech/bernanke20140103a.htm,6196,0.2353,1.0,21,13
+2019-02-11T00:00:00,dateOnly,Bowman,A Conversation on Community Banking,https://www.federalreserve.gov/newsevents/speech/bowman20190211a.htm,1832,1.0,0.05,1,0
+2019-03-25T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20190325a.htm,1456,0.0,0.0,0,0
+2019-03-28T00:00:00,dateOnly,Bowman,Agriculture and Community Banking,https://www.federalreserve.gov/newsevents/speech/bowman20190328a.htm,2338,0.0,0.4,4,4
+2019-04-02T00:00:00,dateOnly,Bowman,Fostering Closer Supervisory Communication,https://www.federalreserve.gov/newsevents/speech/bowman20190402a.htm,2267,0.0,0.0,0,0
+2019-04-11T00:00:00,dateOnly,Bowman,Community Banking in the Age of Innovation,https://www.federalreserve.gov/newsevents/speech/bowman20190411a.htm,2107,1.0,0.25,5,0
+2019-06-25T00:00:00,dateOnly,Bowman,Minority Depository Institutions,https://www.federalreserve.gov/newsevents/speech/bowman20190625a.htm,1091,-1.0,0.05,0,1
+2019-09-04T00:00:00,dateOnly,Bowman,Introductory Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20190904a.htm,886,1.0,0.15,3,0
+2019-10-01T00:00:00,dateOnly,Bowman,Advancing Our Understanding of Community Banking,https://www.federalreserve.gov/newsevents/speech/bowman20191001a.htm,3388,1.0,0.2,4,0
+2019-10-17T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20191017a.htm,923,1.0,0.15,3,0
+2019-10-21T00:00:00,dateOnly,Bowman,Closing Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20191021a.htm,918,0.0,0.0,0,0
+2020-01-16T00:00:00,dateOnly,Bowman,The Outlook for Housing,https://www.federalreserve.gov/newsevents/speech/bowman20200116a.htm,1810,0.2,0.25,3,2
+2020-02-10T00:00:00,dateOnly,Bowman,Empowering Community Banks,https://www.federalreserve.gov/newsevents/speech/bowman20200210a.htm,3284,-0.5,0.2,1,3
+2020-02-27T00:00:00,dateOnly,Bowman,Direction of Supervision: Impact of Payment System Innovation on Community Banks,https://www.federalreserve.gov/newsevents/speech/bowman20200227a.htm,3626,-1.0,0.05,0,1
+2020-08-19T00:00:00,dateOnly,Bowman,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20200819a.htm,646,0.0,0.0,0,0
+2020-08-26T00:00:00,dateOnly,Bowman,The Pandemic’s Effect on the Economy and Banking,https://www.federalreserve.gov/newsevents/speech/bowman20200826a.htm,2263,-0.6,0.25,1,4
+2020-09-30T00:00:00,dateOnly,Bowman,Community Banks Rise to the Challenge,https://www.federalreserve.gov/newsevents/speech/bowman20200930a.htm,3389,-1.0,0.15,0,3
+2020-10-01T00:00:00,dateOnly,Bowman,Mortgage Market Regulation and Access to Mortgage Credit,https://www.federalreserve.gov/newsevents/speech/bowman20201001a.htm,1040,-1.0,0.05,0,1
+2020-11-19T00:00:00,dateOnly,Bowman,The Changing Structure of Mortgage Markets and Financial Stability,https://www.federalreserve.gov/newsevents/speech/bowman20201119a.htm,2869,-0.0909,0.55,5,6
+2020-12-04T00:00:00,dateOnly,Bowman,Technology and the Regulatory Agenda for Community Banking,https://www.federalreserve.gov/newsevents/speech/bowman20201204a.htm,1870,0.0,0.0,0,0
+2021-02-16T00:00:00,dateOnly,Bowman,My Perspective on Bank Regulation and Supervision,https://www.federalreserve.gov/newsevents/speech/bowman20210216a.htm,2028,0.0,0.0,0,0
+2021-02-22T00:00:00,dateOnly,Bowman,Economic Inclusion in Lower-Income Communities,https://www.federalreserve.gov/newsevents/speech/bowman20210222a.htm,872,0.0,0.0,0,0
+2021-03-22T00:00:00,dateOnly,Bowman,The Economic Outlook and Prospects for Small Business,https://www.federalreserve.gov/newsevents/speech/bowman20210322a.htm,2626,0.2143,1.0,17,11
+2021-05-05T00:00:00,dateOnly,Bowman,The Economic Outlook and Implications for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20210505a.htm,1687,-0.1667,0.6,5,7
+2021-06-23T00:00:00,dateOnly,Bowman,Building Economic Resilience in Communities,https://www.federalreserve.gov/newsevents/speech/bowman20210623a.htm,1899,0.6667,0.6,10,2
+2021-08-03T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20210803a.htm,832,-1.0,0.05,0,1
+2021-09-09T00:00:00,dateOnly,Bowman,Community Bank Access to Innovation,https://www.federalreserve.gov/newsevents/speech/bowman20210909a.htm,1993,0.0,0.0,0,0
+2021-09-28T00:00:00,dateOnly,Bowman,Creating a New Model for the Future of Supervision,https://www.federalreserve.gov/newsevents/speech/bowman20210928a.htm,2698,0.0,0.0,0,0
+2021-10-13T00:00:00,dateOnly,Bowman,The View from Here:  The Outlook for the U.S. Economy and Implications for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20211013a.htm,3506,0.7333,1.0,26,4
+2021-10-19T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20211019a.htm,1615,0.0,0.0,0,0
+2021-10-22T00:00:00,dateOnly,Bowman,The Lack of New Bank Formations is a Significant Issue for the Banking Industry,https://www.federalreserve.gov/newsevents/speech/bowman20211022a.htm,1983,0.3333,0.15,2,1
+2021-11-08T00:00:00,dateOnly,Bowman,The U.S. Housing and Mortgage Market: Risks and Resilience,https://www.federalreserve.gov/newsevents/speech/bowman20211108a.htm,1830,0.75,0.4,7,1
+2021-11-29T00:00:00,dateOnly,Bowman,"Engagement, Research and Policy: Integrating Indigenous Voices into Economic Inclusion at the Federal Reserve",https://www.federalreserve.gov/newsevents/speech/bowman20211129a.htm,1361,-1.0,0.05,0,1
+2022-02-21T00:00:00,dateOnly,Bowman,High Inflation and the Outlook for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20220221a.htm,1466,0.7333,1.0,26,4
+2022-03-18T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20220318a.htm,488,1.0,0.1,2,0
+2022-06-23T00:00:00,dateOnly,Bowman,The Outlook for Inflation and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20220623a.htm,1440,0.9487,1.0,38,1
+2022-08-06T00:00:00,dateOnly,Bowman,Fighting Inflation in Challenging Times,https://www.federalreserve.gov/newsevents/speech/bowman20220806a.htm,2351,0.6923,1.0,33,6
+2022-08-17T00:00:00,dateOnly,Bowman,"Technology, Innovation, and Financial Services",https://www.federalreserve.gov/newsevents/speech/bowman20220817a.htm,1822,0.0,0.1,1,1
+2022-08-17T00:00:00,dateOnly,Bowman,Working Women in the Pandemic Era,https://www.federalreserve.gov/newsevents/speech/bowman20220817b.htm,2593,0.2,0.25,3,2
+2022-09-28T00:00:00,dateOnly,Bowman,The New Landscape for Banking Competition,https://www.federalreserve.gov/newsevents/speech/bowman20220928a.htm,3683,0.0,0.0,0,0
+2022-09-30T00:00:00,dateOnly,Bowman,Large Bank Supervision and Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20220930a.htm,3625,0.5,0.6,9,3
+2022-10-12T00:00:00,dateOnly,Bowman,Forward Guidance as a Monetary Policy Tool: Considerations for the Current Economic Environment,https://www.federalreserve.gov/newsevents/speech/bowman20221012a.htm,2963,0.619,1.0,34,8
+2022-10-20T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20221020a.htm,1018,0.0,0.0,0,0
+2022-11-17T00:00:00,dateOnly,Bowman,Financial Education,https://www.federalreserve.gov/newsevents/speech/bowman20221117a.htm,1414,0.0,0.0,0,0
+2023-01-10T00:00:00,dateOnly,Bowman,Brief Remarks on the Economy and Bank Supervision,https://www.federalreserve.gov/newsevents/speech/bowman20230110a.htm,1835,0.8235,1.0,31,3
+2023-02-13T00:00:00,dateOnly,Bowman,"Independence, Predictability, and Tailoring in Banking Regulation and Supervision",https://www.federalreserve.gov/newsevents/speech/bowman20230213a.htm,2995,0.9259,1.0,26,1
+2023-02-15T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20230215a.htm,2161,1.0,0.1,2,0
+2023-03-03T00:00:00,dateOnly,Bowman,Panel on “Design Issues for Central Bank Facilities in the Future”,https://www.federalreserve.gov/newsevents/speech/bowman20230303a.htm,786,0.3333,0.15,2,1
+2023-03-14T00:00:00,dateOnly,Bowman,The Innovation Imperative: Modernizing Traditional Banking,https://www.federalreserve.gov/newsevents/speech/bowman20230314a.htm,4387,1.0,0.15,3,0
+2023-04-14T00:00:00,dateOnly,Bowman,The Consequences of Fewer Banks in the U.S. Banking System,https://www.federalreserve.gov/newsevents/speech/bowman20230414a.htm,4386,0.2,0.25,3,2
+2023-04-18T00:00:00,dateOnly,Bowman,Considerations for a Central Bank Digital Currency,https://www.federalreserve.gov/newsevents/speech/bowman20230418a.htm,3605,0.0,0.0,0,0
+2023-04-20T00:00:00,dateOnly,Bowman,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20230420a.htm,586,1.0,0.15,3,0
+2023-05-12T00:00:00,dateOnly,Bowman,"The Evolving Nature of Banking, Bank Culture, and Bank Runs",https://www.federalreserve.gov/newsevents/speech/bowman20230512a.htm,4892,0.871,1.0,29,2
+2023-05-19T00:00:00,dateOnly,Bowman,Considerations for Revisions to the Bank Regulatory Framework,https://www.federalreserve.gov/newsevents/speech/bowman20230519a.htm,3071,0.5,0.2,3,1
+2023-05-31T00:00:00,dateOnly,Bowman,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20230531a.htm,659,1.0,0.35,7,0
+2023-06-22T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20230622a.htm,966,1.0,0.95,19,0
+2023-06-25T00:00:00,dateOnly,Bowman,Responsive and Responsible Bank Regulation and Supervision,https://www.federalreserve.gov/newsevents/speech/bowman20230625a.htm,4420,1.0,0.25,5,0
+2023-08-05T00:00:00,dateOnly,Bowman,Brief Remarks on the Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20230805a.htm,605,0.875,0.8,15,1
+2023-08-07T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20230807a.htm,984,0.913,1.0,22,1
+2023-08-22T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20230822a.htm,765,1.0,0.15,3,0
+2023-09-22T00:00:00,dateOnly,Bowman,Brief Remarks on the Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20230922a.htm,1070,0.9091,1.0,21,1
+2023-09-26T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20230926a.htm,953,1.0,0.15,3,0
+2023-09-27T00:00:00,dateOnly,Bowman,Panel Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20230927a.htm,1471,-1.0,0.05,0,1
+2023-10-02T00:00:00,dateOnly,Bowman,Brief Remarks on the Economy and Bank Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20231002a.htm,2080,0.9091,1.0,21,1
+2023-10-04T00:00:00,dateOnly,Bowman,"The Role of Research, Data, and Analysis in Banking Reforms",https://www.federalreserve.gov/newsevents/speech/bowman20231004a.htm,3987,0.0,0.1,1,1
+2023-10-07T00:00:00,dateOnly,Bowman,Brief Remarks on the Economy and Insights from Past Bank Regulatory Reform Efforts,https://www.federalreserve.gov/newsevents/speech/bowman20231007a.htm,2432,0.92,1.0,24,1
+2023-10-11T00:00:00,dateOnly,Bowman,Financial Stability in Uncertain Times,https://www.federalreserve.gov/newsevents/speech/bowman20231011a.htm,2794,0.76,1.0,22,3
+2023-10-17T00:00:00,dateOnly,Bowman,Responsible Innovation in Money and Payments,https://www.federalreserve.gov/newsevents/speech/bowman20231017a.htm,3049,0.0,0.0,0,0
+2023-10-18T00:00:00,dateOnly,Bowman,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20231018a.htm,768,1.0,0.2,4,0
+2023-11-07T00:00:00,dateOnly,Bowman,Remarks on the Economy and Bank Supervision and Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20231107a.htm,4686,0.9091,1.0,21,1
+2023-11-09T00:00:00,dateOnly,Bowman,Remarks on the Economy and Prioritization of Bank Supervision and Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20231109a.htm,5445,0.92,1.0,24,1
+2023-11-28T00:00:00,dateOnly,Bowman,Reflections on the Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20231128a.htm,3175,0.6716,1.0,56,11
+2023-12-05T00:00:00,dateOnly,Bowman,Building a More Inclusive Financial System through Collaboration and Action,https://www.federalreserve.gov/newsevents/speech/bowman20231205a.htm,1676,0.0,0.0,0,0
+2024-01-08T00:00:00,dateOnly,Bowman,New Year’s Resolutions for Bank Regulatory Policymakers,https://www.federalreserve.gov/newsevents/speech/bowman20240108a.htm,3689,0.84,1.0,23,2
+2024-01-17T00:00:00,dateOnly,Bowman,The Path Forward for Bank Capital Reform,https://www.federalreserve.gov/newsevents/speech/bowman20240117a.htm,2797,1.0,0.15,3,0
+2024-02-02T00:00:00,dateOnly,Bowman,The Future of Banking,https://www.federalreserve.gov/newsevents/speech/bowman20240202a.htm,3328,0.7857,1.0,25,3
+2024-02-07T00:00:00,dateOnly,Bowman,Supporting Entrepreneurship & Small Businesses,https://www.federalreserve.gov/newsevents/speech/bowman20240207a.htm,1493,-0.3333,0.15,1,2
+2024-02-12T00:00:00,dateOnly,Bowman,Defining a Bank,https://www.federalreserve.gov/newsevents/speech/bowman20240212a.htm,3032,1.0,0.2,4,0
+2024-02-15T00:00:00,dateOnly,Bowman,Advancing Cross-Border Payments and Financial Inclusion,https://www.federalreserve.gov/newsevents/speech/bowman20240215a.htm,2448,-1.0,0.1,0,2
+2024-02-27T00:00:00,dateOnly,Bowman,Reflections on the Economy and Bank Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20240227a.htm,4991,0.8667,1.0,28,2
+2024-03-05T00:00:00,dateOnly,Bowman,"Tailoring, Fidelity to the Rule of Law, and Unintended Consequences",https://www.federalreserve.gov/newsevents/speech/bowman20240305a.htm,2320,1.0,0.05,1,0
+2024-03-07T00:00:00,dateOnly,Bowman,Reflections on the Economy and Bank Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20240307a.htm,2040,0.8,1.0,27,3
+2024-04-02T00:00:00,dateOnly,Bowman,"Bank Mergers and Acquisitions, and De Novo Bank Formation: Implications for the Future of the Banking System",https://www.federalreserve.gov/newsevents/speech/bowman20240402a.htm,2999,0.0,0.0,0,0
+2024-04-03T00:00:00,dateOnly,Bowman,"Bank Liquidity, Regulation, and the Fed's Role as Lender of Last Resort",https://www.federalreserve.gov/newsevents/speech/bowman20240403a.htm,3825,0.7143,0.35,6,1
+2024-04-05T00:00:00,dateOnly,Bowman,Risks and Uncertainty in Monetary Policy: Current and Past Considerations,https://www.federalreserve.gov/newsevents/speech/bowman20240405a.htm,4221,0.6559,1.0,77,16
+2024-04-18T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20240418a.htm,1081,1.0,0.05,1,0
+2024-05-03T00:00:00,dateOnly,Bowman,Brief Remarks on the Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20240503a.htm,967,0.8125,1.0,29,3
+2024-05-10T00:00:00,dateOnly,Bowman,Financial Stability Risks: Resiliency and the Role of Regulators,https://www.federalreserve.gov/newsevents/speech/bowman20240510a.htm,3948,0.7647,0.85,15,2
+2024-05-15T00:00:00,dateOnly,Bowman,Innovation and the Evolving Financial Landscape,https://www.federalreserve.gov/newsevents/speech/bowman20240515a.htm,2280,0.0,0.0,0,0
+2024-05-17T00:00:00,dateOnly,Bowman,"Brief Remarks on the Economy, Monetary Policy, and Bank Regulation",https://www.federalreserve.gov/newsevents/speech/bowman20240517a.htm,3706,0.8182,1.0,30,3
+2024-05-28T00:00:00,dateOnly,Bowman,The Federal Reserve's Balance Sheet as a Monetary Policy Tool:  Past Lessons and Future Considerations,https://www.federalreserve.gov/newsevents/speech/bowman20240528a.htm,2842,0.3333,1.0,18,9
+2024-06-17T00:00:00,dateOnly,Bowman,Innovation in the Financial System,https://www.federalreserve.gov/newsevents/speech/bowman20240617a.htm,3732,0.0,0.0,0,0
+2024-06-25T00:00:00,dateOnly,Bowman,Perspectives on U.S. Monetary Policy and Bank Capital Reform,https://www.federalreserve.gov/newsevents/speech/bowman20240625a.htm,3975,0.7429,1.0,61,9
+2024-06-25T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20240625b.htm,721,1.0,0.05,1,0
+2024-06-26T00:00:00,dateOnly,Bowman,The Consequences of Bank Capital Reform,https://www.federalreserve.gov/newsevents/speech/bowman20240626a.htm,2445,0.7674,1.0,38,5
+2024-06-27T00:00:00,dateOnly,Bowman,"Brief Remarks on the Economy, Monetary Policy, and Bank Regulation",https://www.federalreserve.gov/newsevents/speech/bowman20240627a.htm,2822,0.7436,1.0,34,5
+2024-07-09T00:00:00,dateOnly,Bowman,Promoting an Inclusive Financial System,https://www.federalreserve.gov/newsevents/speech/bowman20240709a.htm,1369,0.0,0.0,0,0
+2024-07-10T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20240710a.htm,652,1.0,0.05,1,0
+2024-07-18T00:00:00,dateOnly,Bowman,"Liquidity, Supervision, and Regulatory Reform",https://www.federalreserve.gov/newsevents/speech/bowman20240718a.htm,3834,1.0,0.4,8,0
+2024-07-24T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20240724a.htm,677,1.0,0.15,3,0
+2024-08-10T00:00:00,dateOnly,Bowman,"Update on the Economic Outlook, and Perspective on Bank Culture, M&A, and Liquidity",https://www.federalreserve.gov/newsevents/speech/bowman20240810a.htm,4623,0.5714,1.0,33,9
+2024-08-20T00:00:00,dateOnly,Bowman,Remarks on the Economic Outlook and Financial Inclusion,https://www.federalreserve.gov/newsevents/speech/bowman20240820a.htm,2930,0.4667,1.0,22,8
+2024-09-10T00:00:00,dateOnly,Bowman,The Future of Stress Testing and the Stress Capital Buffer Framework,https://www.federalreserve.gov/newsevents/speech/bowman20240910a.htm,3881,1.0,1.0,21,0
+2024-09-20T00:00:00,dateOnly,Bowman,Statement by Governor Michelle W. Bowman,https://www.federalreserve.gov/newsevents/speech/bowman20240920a.htm,494,0.8462,0.65,12,1
+2024-09-24T00:00:00,dateOnly,Bowman,Recent Views on Monetary Policy and the Economic Outlook,https://www.federalreserve.gov/newsevents/speech/bowman20240924a.htm,2242,0.4909,1.0,41,14
+2024-09-26T00:00:00,dateOnly,Bowman,Recent Views on Monetary Policy and the Economic Outlook,https://www.federalreserve.gov/newsevents/speech/bowman20240926a.htm,2248,0.4909,1.0,41,14
+2024-09-30T00:00:00,dateOnly,Bowman,Recent Views on Monetary Policy and the Economic Outlook,https://www.federalreserve.gov/newsevents/speech/bowman20240930a.htm,2217,0.4815,1.0,40,14
+2024-10-02T00:00:00,dateOnly,Bowman,Building a Community Banking Framework for the Future,https://www.federalreserve.gov/newsevents/speech/bowman20241002a.htm,5288,0.6667,0.3,5,1
+2024-10-11T00:00:00,dateOnly,Bowman,Challenges to the Community Banking Model,https://www.federalreserve.gov/newsevents/speech/bowman20241011a.htm,2233,0.6,0.25,4,1
+2024-10-23T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20241023a.htm,877,1.0,0.05,1,0
+2024-11-20T00:00:00,dateOnly,Bowman,Approaching Policymaking Pragmatically,https://www.federalreserve.gov/newsevents/speech/bowman20241120a.htm,4207,0.697,1.0,28,5
+2024-11-22T00:00:00,dateOnly,Bowman,Artificial Intelligence in the Financial System,https://www.federalreserve.gov/newsevents/speech/bowman20241122a.htm,3040,1.0,0.05,1,0
+2025-01-09T00:00:00,dateOnly,Bowman,"Reflections on 2024: Monetary Policy, Economic Performance, and Lessons for Banking Regulation",https://www.federalreserve.gov/newsevents/speech/bowman20250109a.htm,3943,0.6818,1.0,37,7
+2025-01-31T00:00:00,dateOnly,Bowman,"Brief Remarks on the Economy, and Perspective on Mutual and Community Banks",https://www.federalreserve.gov/newsevents/speech/bowman20250131a.htm,5259,0.75,1.0,35,5
+2025-02-05T00:00:00,dateOnly,Bowman,Bank Regulation in 2025 and Beyond,https://www.federalreserve.gov/newsevents/speech/bowman20250205a.htm,3286,0.5,0.2,3,1
+2025-02-17T00:00:00,dateOnly,Bowman,"Brief Remarks on the Economy and Accountability in Supervision, Applications, and Regulation",https://www.federalreserve.gov/newsevents/speech/bowman20250217a.htm,5920,0.6098,1.0,33,8
+2025-02-27T00:00:00,dateOnly,Bowman,Community Banking,https://www.federalreserve.gov/newsevents/speech/bowman20250227a.htm,3447,1.0,0.1,2,0
+2025-03-07T00:00:00,dateOnly,Bowman,"Remarks on ""Monetary Policy Transmission to Real Activity"" and the Recent Experience",https://www.federalreserve.gov/newsevents/speech/bowman20250307a.htm,3043,0.5484,1.0,24,7
+2025-06-06T00:00:00,dateOnly,Bowman,Taking a Fresh Look at Supervision and Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20250606a.htm,3682,0.7143,0.7,12,2
+2025-06-23T00:00:00,dateOnly,Bowman,Unintended Policy Shifts and Unexpected Consequences,https://www.federalreserve.gov/newsevents/speech/bowman20250623a.htm,4305,0.7727,1.0,39,5
+2025-07-15T00:00:00,dateOnly,Bowman,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20250715a.htm,618,0.0,0.0,0,0
+2025-08-01T00:00:00,dateOnly,Bowman,Statement by Vice Chair for Supervision Michelle W. Bowman,https://www.federalreserve.gov/newsevents/speech/bowman20250801a.htm,786,0.36,1.0,17,8
+2025-08-09T00:00:00,dateOnly,Bowman,Thoughts on the Economy and Community Bank Capital,https://www.federalreserve.gov/newsevents/speech/bowman20250809a.htm,3443,0.3488,1.0,29,14
+2025-08-19T00:00:00,dateOnly,Bowman,Embracing Innovation,https://www.federalreserve.gov/newsevents/speech/bowman20250819a.htm,3016,1.0,0.05,1,0
+2025-09-23T00:00:00,dateOnly,Bowman,Views on the Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20250923a.htm,2544,0.5185,1.0,41,13
+2025-09-26T00:00:00,dateOnly,Bowman,Thoughts on Monetary Policy Decisionmaking and Challenges Ahead,https://www.federalreserve.gov/newsevents/speech/bowman20250926a.htm,4925,0.6667,1.0,60,12
+2025-10-07T00:00:00,dateOnly,Bowman,Welcome Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20251007a.htm,1071,0.0,0.0,0,0
+2025-10-09T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20251009a.htm,694,1.0,0.05,1,0
+2025-10-09T00:00:00,dateOnly,Bowman,Community Banking: Looking Toward the Future,https://www.federalreserve.gov/newsevents/speech/bowman20251009b.htm,1488,1.0,0.05,1,0
+2025-10-16T00:00:00,dateOnly,Bowman,Welcome Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20251016a.htm,682,1.0,0.05,1,0
+2025-10-30T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20251030a.htm,1251,0.0,0.1,1,1
+2026-01-07T00:00:00,dateOnly,Bowman,Modernizing Supervision and Regulation: 2025 and the Path Ahead,https://www.federalreserve.gov/newsevents/speech/bowman20260107a.htm,3357,1.0,0.4,8,0
+2026-01-16T00:00:00,dateOnly,Bowman,Outlook for the Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20260116a.htm,3335,0.4286,1.0,55,22
+2026-01-30T00:00:00,dateOnly,Bowman,Outlook for the Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/bowman20260130a.htm,1687,0.7059,1.0,29,5
+2026-02-16T00:00:00,dateOnly,Bowman,"Revitalizing Bank Mortgage Lending, One Step with Basel",https://www.federalreserve.gov/newsevents/speech/bowman20260216a.htm,1760,1.0,0.05,1,0
+2026-02-19T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20260219a.htm,1232,0.0,0.0,0,0
+2026-02-26T00:00:00,dateOnly,Bowman,Supervision and Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20260226a.htm,2109,1.0,0.15,3,0
+2026-03-03T00:00:00,dateOnly,Bowman,"Liquidity Resiliency, Financial Stability, and the Role of the Federal Reserve",https://www.federalreserve.gov/newsevents/speech/bowman20260303a.htm,1124,1.0,0.25,5,0
+2026-03-12T00:00:00,dateOnly,Bowman,Capital Rules for the Real Economy,https://www.federalreserve.gov/newsevents/speech/bowman20260312a.htm,2265,1.0,0.25,5,0
+2026-03-31T00:00:00,dateOnly,Bowman,Supporting Small Businesses,https://www.federalreserve.gov/newsevents/speech/bowman20260331a.htm,1227,1.0,0.15,3,0
+2026-05-01T00:00:00,dateOnly,Bowman,Artificial Intelligence in the Financial System,https://www.federalreserve.gov/newsevents/speech/bowman20260501a.htm,1463,0.0,0.0,0,0
+2026-05-05T00:00:00,dateOnly,Bowman,A Coordinated Approach to Consumer Fraud Protection,https://www.federalreserve.gov/newsevents/speech/bowman20260505a.htm,1761,0.0,0.0,0,0
+2026-05-08T00:00:00,dateOnly,Bowman,When Regulation Reshapes Markets: The Migration of Corporate Lending,https://www.federalreserve.gov/newsevents/speech/bowman20260508a.htm,1852,0.0,0.0,0,0
+2026-05-14T00:00:00,dateOnly,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20260514a.htm,1481,1.0,0.15,3,0
+2026-05-29T00:00:00,dateOnly,Bowman,A Framework for Practical Monetary Policy Decision Making,https://www.federalreserve.gov/newsevents/speech/bowman20260529a.htm,4054,0.4925,1.0,100,34
+2026-07-07T00:00:00,dateOnly,Bowman,Opening Remarks on Sound Practices for Artificial Intelligence,https://www.federalreserve.gov/newsevents/speech/bowman20260707a.htm,740,0.0,0.0,0,0
+2026-07-13T00:00:00,dateOnly,Bowman,Modernizing Financial Regulation,https://www.federalreserve.gov/newsevents/speech/bowman20260713a.htm,1675,1.0,0.05,1,0
+2026-07-14T00:00:00,dateOnly,Bowman,Responsible Innovation and Financial Inclusion,https://www.federalreserve.gov/newsevents/speech/bowman20260714a.htm,854,-1.0,0.05,0,1
+2026-09-18T13:30:00,precise,Bowman,The Final Chapter on Modernizing Bank Regulatory Stress Testing,https://www.federalreserve.gov/newsevents/speech/bowman20260918a.htm,2871,1.0,1.0,23,0
+2026-09-18T13:30:00,precise,Bowman,Initial Findings from Independent Review of Silicon Valley Bank,https://www.federalreserve.gov/newsevents/speech/bowman20260918b.htm,923,1.0,0.1,2,0
+2026-09-29T15:00:00,precise,Bowman,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/bowman20260929a.htm,678,1.0,0.05,1,0
+2026-10-01T19:00:00,precise,Bowman,Modernizing Financial Regulation: Initial Observations from eSLR,https://www.federalreserve.gov/newsevents/speech/bowman20261001a.htm,1761,1.0,0.3,6,0
+2026-10-06T14:45:00,precise,Bowman,Modernizing the Regulatory and Supervisory Landscape,https://www.federalreserve.gov/newsevents/speech/bowman20261006a.htm,2467,1.0,0.1,2,0
+2026-10-15T02:55:00,precise,Bowman,Supervisory Modernization After Silicon Valley Bank,https://www.federalreserve.gov/newsevents/speech/bowman20261014a.htm,1860,-1.0,0.05,0,1
+2014-12-02T00:00:00,dateOnly,Brainard,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/brainard20141202a.htm,720,0.0,0.0,0,0
+2014-12-03T00:00:00,dateOnly,Brainard,The Federal Reserve's Financial Stability Agenda,https://www.federalreserve.gov/newsevents/speech/brainard20141203a.htm,3443,0.7647,0.85,15,2
+2015-04-02T00:00:00,dateOnly,Brainard,Coming of Age in the Great Recession,https://www.federalreserve.gov/newsevents/speech/brainard20150402a.htm,2919,0.1667,0.6,7,5
+2015-06-02T00:00:00,dateOnly,Brainard,The U.S. Economic Outlook and Implications for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/brainard20150602a.htm,3108,0.2381,1.0,26,16
+2015-07-01T00:00:00,dateOnly,Brainard,Recent Changes in the Resilience of Market Liquidity,https://www.federalreserve.gov/newsevents/speech/brainard20150701a.htm,1574,1.0,0.65,13,0
+2015-07-09T00:00:00,dateOnly,Brainard,Dodd-Frank at Five: Assessing Progress on Too Big to Fail,https://www.federalreserve.gov/newsevents/speech/brainard20150709a.htm,3390,0.6,0.5,8,2
+2015-09-30T00:00:00,dateOnly,Brainard,"Community Banks, Small Business Credit, and Online Lending",https://www.federalreserve.gov/newsevents/speech/brainard20150930a.htm,3271,0.0,0.1,1,1
+2015-10-12T00:00:00,dateOnly,Brainard,Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/brainard20151012a.htm,3520,0.5932,1.0,47,12
+2015-10-19T00:00:00,dateOnly,Brainard,Identifying Opportunities for Reducing Regulatory Burdens on Community Banks,https://www.federalreserve.gov/newsevents/speech/brainard20151019a.htm,1856,0.0,0.0,0,0
+2015-11-06T00:00:00,dateOnly,Brainard,Unconventional Monetary Policy and Cross-Border Spillovers,https://www.federalreserve.gov/newsevents/speech/brainard20151106a.htm,2566,-0.25,1.0,12,20
+2015-12-01T00:00:00,dateOnly,Brainard,Normalizing Monetary Policy When the Neutral Interest Rate Is Low,https://www.federalreserve.gov/newsevents/speech/brainard20151201a.htm,3840,0.3731,1.0,46,21
+2016-02-26T00:00:00,dateOnly,Brainard,What Happened to the Great Divergence?,https://www.federalreserve.gov/newsevents/speech/brainard20160226a.htm,3165,0.5758,1.0,52,14
+2016-03-07T00:00:00,dateOnly,Brainard,"An Update on the Outlook, Liquidity, and Resilience",https://www.federalreserve.gov/newsevents/speech/brainard20160307a.htm,3914,0.8033,1.0,55,6
+2016-04-14T00:00:00,dateOnly,Brainard,"The Use of Distributed Ledger Technologies in Payment, Clearing, and Settlement",https://www.federalreserve.gov/newsevents/speech/brainard20160414a.htm,2934,1.0,0.2,4,0
+2016-06-03T00:00:00,dateOnly,Brainard,The Economic Outlook and Implications for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/brainard20160603a.htm,2883,0.4237,1.0,42,17
+2016-09-12T00:00:00,dateOnly,Brainard,"The ""New Normal"" and What It Means for Monetary Policy",https://www.federalreserve.gov/newsevents/speech/brainard20160912a.htm,3867,0.3043,1.0,45,24
+2016-10-07T00:00:00,dateOnly,Brainard,"Distributed Ledger Technology: Implications for Payments, Clearing, and Settlement",https://www.federalreserve.gov/newsevents/speech/brainard20161007a.htm,2386,1.0,0.05,1,0
+2016-11-17T00:00:00,dateOnly,Brainard,"The ""Gig"" Economy: Implications of the Growth of Contingent Work",https://www.federalreserve.gov/newsevents/speech/brainard20161117a.htm,3976,-1.0,0.1,0,2
+2016-12-02T00:00:00,dateOnly,Brainard,The Opportunities and Challenges of Fintech,https://www.federalreserve.gov/newsevents/speech/brainard20161202a.htm,2922,0.3333,0.15,2,1
+2017-01-17T00:00:00,dateOnly,Brainard,Monetary Policy in a Time of Uncertainty,https://www.federalreserve.gov/newsevents/speech/brainard20170117a.htm,3201,0.3585,1.0,36,17
+2017-03-01T00:00:00,dateOnly,Brainard,Transitions in the Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/brainard20170301a.htm,3331,0.1321,1.0,30,23
+2017-04-28T00:00:00,dateOnly,Brainard,Where Do Banks Fit in the Fintech Stack?,https://www.federalreserve.gov/newsevents/speech/brainard20170428a.htm,3809,0.0,0.0,0,0
+2017-05-22T00:00:00,dateOnly,Brainard,Why Opportunity and Inclusion Matter to America’s Economic Strength,https://www.federalreserve.gov/newsevents/speech/brainard20170522a.htm,5084,0.6471,0.85,14,3
+2017-05-30T00:00:00,dateOnly,Brainard,Navigating the Different Signals from Inflation and Unemployment,https://www.federalreserve.gov/newsevents/speech/brainard20170530a.htm,3927,0.3947,1.0,53,23
+2017-07-11T00:00:00,dateOnly,Brainard,Cross-Border Spillovers of Balance Sheet Normalization,https://www.federalreserve.gov/newsevents/speech/brainard20170711a.htm,4302,0.4419,1.0,31,12
+2017-07-13T00:00:00,dateOnly,Brainard,Cross-Border Spillovers of Balance Sheet Normalization,https://www.federalreserve.gov/newsevents/speech/brainard20170713a.htm,4303,0.4419,1.0,31,12
+2017-07-28T00:00:00,dateOnly,Brainard,Strengthening Diversity in Economics,https://www.federalreserve.gov/newsevents/speech/brainard20170728a.htm,1922,1.0,0.05,1,0
+2017-09-05T00:00:00,dateOnly,Brainard,Understanding the Disconnect between Employment and Inflation with a Low Neutral Rate,https://www.federalreserve.gov/newsevents/speech/brainard20170905a.htm,3446,0.7872,1.0,84,10
+2017-09-26T00:00:00,dateOnly,Brainard,Why Persistent Employment Disparities Matter for the Economy's Health,https://www.federalreserve.gov/newsevents/speech/brainard20170926a.htm,4704,0.5714,0.7,11,3
+2017-09-27T00:00:00,dateOnly,Brainard,Labor Market Disparities and Economic Performance,https://www.federalreserve.gov/newsevents/speech/brainard20170927a.htm,2885,0.75,0.4,7,1
+2017-10-12T00:00:00,dateOnly,Brainard,Rethinking Monetary Policy in a New Normal,https://www.federalreserve.gov/newsevents/speech/brainard20171012a.htm,3501,0.7101,1.0,59,10
+2017-11-15T00:00:00,dateOnly,Brainard,Regional Food Systems and Community Development,https://www.federalreserve.gov/newsevents/speech/brainard20171115a.htm,1427,1.0,0.15,3,0
+2017-11-16T00:00:00,dateOnly,Brainard,Where Do Consumers Fit in the Fintech Stack?,https://www.federalreserve.gov/newsevents/speech/brainard20171116a.htm,4163,-1.0,0.05,0,1
+2017-12-13T00:00:00,dateOnly,Brainard,Workforce Development in Today's Economy,https://www.federalreserve.gov/newsevents/speech/brainard20171213a.htm,1289,1.0,0.05,1,0
+2018-03-06T00:00:00,dateOnly,Brainard,Navigating Monetary Policy as Headwinds Shift to Tailwinds,https://www.federalreserve.gov/newsevents/speech/brainard20180306a.htm,1825,0.5918,1.0,39,10
+2018-04-03T00:00:00,dateOnly,Brainard,An Update on the Federal Reserve's Financial Stability Agenda,https://www.federalreserve.gov/newsevents/speech/brainard20180403a.htm,3489,0.871,1.0,29,2
+2018-04-17T00:00:00,dateOnly,Brainard,Community Development in Baltimore and A Few Observations on Community Reinvestment Act Modernization,https://www.federalreserve.gov/newsevents/speech/brainard20180417a.htm,1694,1.0,0.1,2,0
+2018-04-19T00:00:00,dateOnly,Brainard,Safeguarding Financial Resilience through the Cycle,https://www.federalreserve.gov/newsevents/speech/brainard20180419a.htm,2477,0.68,1.0,21,4
+2018-05-15T00:00:00,dateOnly,Brainard,"Cryptocurrencies, Digital Currencies, and Distributed Ledger Technologies: What Are We Learning?",https://www.federalreserve.gov/newsevents/speech/brainard20180515a.htm,3203,0.5,0.2,3,1
+2018-05-18T00:00:00,dateOnly,Brainard,Keeping Community at the Heart of the Community Reinvestment Act,https://www.federalreserve.gov/newsevents/speech/brainard20180518a.htm,3411,0.3333,0.15,2,1
+2018-05-31T00:00:00,dateOnly,Brainard,Sustaining Full Employment and Inflation around Target,https://www.federalreserve.gov/newsevents/speech/brainard20180531a.htm,3273,0.2174,1.0,42,27
+2018-09-12T00:00:00,dateOnly,Brainard,What Do We Mean by Neutral and What Role Does It Play in Monetary Policy?,https://www.federalreserve.gov/newsevents/speech/brainard20180912a.htm,3518,0.1429,1.0,32,24
+2018-10-03T00:00:00,dateOnly,Brainard,Supporting Fast Payments for All,https://www.federalreserve.gov/newsevents/speech/brainard20181003a.htm,2385,1.0,0.15,3,0
+2018-10-15T00:00:00,dateOnly,Brainard,Community Investment in Denver,https://www.federalreserve.gov/newsevents/speech/brainard20181015a.htm,1176,0.0,0.0,0,0
+2018-10-17T00:00:00,dateOnly,Brainard,FinTech and the Search for Full Stack Financial Inclusion,https://www.federalreserve.gov/newsevents/speech/brainard20181017a.htm,3783,0.6,0.25,4,1
+2018-11-13T00:00:00,dateOnly,Brainard,What Are We Learning about Artificial Intelligence in Financial Services?,https://www.federalreserve.gov/newsevents/speech/brainard20181113a.htm,2973,1.0,0.2,4,0
+2018-12-03T00:00:00,dateOnly,Brainard,The Structure of the Treasury Market:  What Are We Learning?,https://www.federalreserve.gov/newsevents/speech/brainard20181203a.htm,3688,0.8571,0.7,13,1
+2018-12-03T00:00:00,dateOnly,Brainard,Celebrating Excellence in Community Development,https://www.federalreserve.gov/newsevents/speech/brainard20181203b.htm,862,1.0,0.1,2,0
+2018-12-07T00:00:00,dateOnly,Brainard,Assessing Financial Stability over the Cycle,https://www.federalreserve.gov/newsevents/speech/brainard20181207a.htm,3818,0.619,1.0,34,8
+2019-02-01T00:00:00,dateOnly,Brainard,Strengthening the Community Reinvestment Act: What Are We Learning?,https://www.federalreserve.gov/newsevents/speech/brainard20190201a.htm,1334,0.0,0.0,0,0
+2019-02-23T00:00:00,dateOnly,Brainard,Is Economics for Me? Increasing the Participation of Black Women in Economics,https://www.federalreserve.gov/newsevents/speech/brainard20190223a.htm,1192,1.0,0.15,3,0
+2019-03-07T00:00:00,dateOnly,Brainard,Navigating Cautiously,https://www.federalreserve.gov/newsevents/speech/brainard20190307a.htm,3870,0.1667,1.0,35,25
+2019-03-12T00:00:00,dateOnly,Brainard,The Community Reinvestment Act: How Can We Preserve What Works and Make it Better?,https://www.federalreserve.gov/newsevents/speech/brainard20190312a.htm,3642,-1.0,0.1,0,2
+2019-05-08T00:00:00,dateOnly,Brainard,"""Fed Listens"" in Richmond: How Does Monetary Policy Affect Your Community?",https://www.federalreserve.gov/newsevents/speech/brainard20190508a.htm,1583,0.6216,1.0,30,7
+2019-05-10T00:00:00,dateOnly,Brainard,Is the Middle Class within Reach for Middle-Income Families?,https://www.federalreserve.gov/newsevents/speech/brainard20190510a.htm,4575,1.0,0.6,12,0
+2019-05-16T00:00:00,dateOnly,Brainard,The Disconnect between Inflation and Employment in the New Normal,https://www.federalreserve.gov/newsevents/speech/brainard20190516a.htm,2873,0.6078,1.0,82,20
+2019-06-21T00:00:00,dateOnly,Brainard,Fed Listens in Cincinnati: How Does Monetary Policy Affect Your Community?,https://www.federalreserve.gov/newsevents/speech/brainard20190621a.htm,1584,0.561,1.0,32,9
+2019-07-11T00:00:00,dateOnly,Brainard,Perspectives on the Economy from Scranton,https://www.federalreserve.gov/newsevents/speech/brainard20190711a.htm,881,0.3333,0.6,8,4
+2019-08-05T00:00:00,dateOnly,Brainard,Delivering Fast Payments for All,https://www.federalreserve.gov/newsevents/speech/brainard20190805a.htm,2474,1.0,0.15,3,0
+2019-10-16T00:00:00,dateOnly,Brainard,"Digital Currencies, Stablecoins, and the Evolving Payments Landscape",https://www.federalreserve.gov/newsevents/speech/brainard20191016a.htm,3554,0.3333,0.15,2,1
+2019-11-08T00:00:00,dateOnly,Brainard,Why Climate Change Matters for Monetary Policy and Financial Stability,https://www.federalreserve.gov/newsevents/speech/brainard20191108a.htm,1735,1.0,0.45,9,0
+2019-11-26T00:00:00,dateOnly,Brainard,"Federal Reserve Review of Monetary Policy Strategy, Tools, and Communications: Some Preliminary Views",https://www.federalreserve.gov/newsevents/speech/brainard20191126a.htm,3133,0.5152,1.0,75,24
+2019-12-18T00:00:00,dateOnly,Brainard,"Update on Digital Currencies, Stablecoins, and the Challenges Ahead",https://www.federalreserve.gov/newsevents/speech/brainard20191218a.htm,2255,1.0,0.05,1,0
+2020-01-08T00:00:00,dateOnly,Brainard,Strengthening the Community Reinvestment Act by Staying True to Its Core Purpose,https://www.federalreserve.gov/newsevents/speech/brainard20200108a.htm,3707,-1.0,0.05,0,1
+2020-02-05T00:00:00,dateOnly,Brainard,The Digitalization of Payments and Currency: Some Issues for Consideration,https://www.federalreserve.gov/newsevents/speech/brainard20200205a.htm,3459,1.0,0.1,2,0
+2020-02-21T00:00:00,dateOnly,Brainard,Monetary Policy Strategies and Tools When Inflation and Interest Rates Are Low,https://www.federalreserve.gov/newsevents/speech/brainard20200221a.htm,2336,0.5806,1.0,49,13
+2020-05-05T00:00:00,dateOnly,Brainard,Welcoming Remarks for Investment Connection – Response to COVID-19: Colorado,https://www.federalreserve.gov/newsevents/speech/brainard20200505a.htm,320,0.0,0.0,0,0
+2020-05-21T00:00:00,dateOnly,Brainard,Introductory remarks for the Fed Listens panel on the COVID-19 pandemic,https://www.federalreserve.gov/newsevents/speech/brainard20200521a.htm,405,1.0,0.05,1,0
+2020-07-14T00:00:00,dateOnly,Brainard,Navigating Monetary Policy through the Fog of COVID,https://www.federalreserve.gov/newsevents/speech/brainard20200714a.htm,2162,0.1,1.0,22,18
+2020-08-06T00:00:00,dateOnly,Brainard,The Future of Retail Payments in the United States,https://www.federalreserve.gov/newsevents/speech/brainard20200806a.htm,2176,1.0,0.05,1,0
+2020-08-13T00:00:00,dateOnly,Brainard,An Update on Digital Currencies,https://www.federalreserve.gov/newsevents/speech/brainard20200813a.htm,1324,0.5,0.2,3,1
+2020-09-01T00:00:00,dateOnly,Brainard,Bringing the Statement on Longer-Run Goals and Monetary Policy Strategy into Alignment with Longer-Run Changes in the Economy,https://www.federalreserve.gov/newsevents/speech/brainard20200901a.htm,2185,0.5455,1.0,51,15
+2020-09-21T00:00:00,dateOnly,Brainard,Strengthening the CRA to Meet the Challenges of Our Time,https://www.federalreserve.gov/newsevents/speech/brainard20200921a.htm,3323,1.0,0.1,2,0
+2020-10-01T00:00:00,dateOnly,Brainard,Modernizing and Strengthening CRA Regulations: Hearing from Community Banks,https://www.federalreserve.gov/newsevents/speech/brainard20201001a.htm,1069,0.0,0.0,0,0
+2020-10-15T00:00:00,dateOnly,Brainard,Modernizing and Strengthening CRA Regulations: A Conversation with Minority Depository Institutions,https://www.federalreserve.gov/newsevents/speech/brainard20201015a.htm,2092,1.0,0.05,1,0
+2020-10-20T00:00:00,dateOnly,Brainard,Modernizing and Strengthening CRA Regulations: A Conversation with the Housing Community,https://www.federalreserve.gov/newsevents/speech/brainard20201020a.htm,2044,-1.0,0.05,0,1
+2020-10-21T00:00:00,dateOnly,Brainard,Achieving a Broad-Based and Inclusive Recovery,https://www.federalreserve.gov/newsevents/speech/brainard20201021a.htm,2968,0.4694,1.0,36,13
+2020-11-10T00:00:00,dateOnly,Brainard,Modernizing and Strengthening CRA Regulations: A Conversation with the National Congress of American Indians,https://www.federalreserve.gov/newsevents/speech/brainard20201110a.htm,2511,1.0,0.05,1,0
+2020-11-17T00:00:00,dateOnly,Brainard,Strengthening Diversity and Inclusion in Economics,https://www.federalreserve.gov/newsevents/speech/brainard20201117a.htm,1860,1.0,0.05,1,0
+2020-12-01T00:00:00,dateOnly,Brainard,Modernizing and Strengthening CRA Regulations: A Conversation with the Chicago Community Trust,https://www.federalreserve.gov/newsevents/speech/brainard20201201a.htm,1017,-0.3333,0.15,1,2
+2020-12-17T00:00:00,dateOnly,Brainard,Modernizing and Strengthening CRA Regulations: A Conversation with the  Consumer Bankers Association,https://www.federalreserve.gov/newsevents/speech/brainard20201217a.htm,1093,0.0,0.0,0,0
+2020-12-18T00:00:00,dateOnly,Brainard,Strengthening the Financial System to Meet the Challenge of Climate Change,https://www.federalreserve.gov/newsevents/speech/brainard20201218a.htm,2209,1.0,0.5,10,0
+2021-01-12T00:00:00,dateOnly,Brainard,Supporting Responsible Use of AI and Equitable Outcomes in Financial Services,https://www.federalreserve.gov/newsevents/speech/brainard20210112a.htm,2757,1.0,0.05,1,0
+2021-01-13T00:00:00,dateOnly,Brainard,Full Employment in the New Monetary Policy Framework,https://www.federalreserve.gov/newsevents/speech/brainard20210113a.htm,2556,0.6429,1.0,46,10
+2021-02-18T00:00:00,dateOnly,Brainard,The Role of Financial Institutions in Tackling the Challenges of Climate Change,https://www.federalreserve.gov/newsevents/speech/brainard20210218a.htm,2605,1.0,0.45,9,0
+2021-02-24T00:00:00,dateOnly,Brainard,How Should We Think about Full Employment in the Federal Reserve's Dual Mandate?,https://www.federalreserve.gov/newsevents/speech/brainard20210224a.htm,3866,0.6,1.0,28,7
+2021-03-01T00:00:00,dateOnly,Brainard,Some Preliminary Financial Stability Lessons from the COVID-19 Shock,https://www.federalreserve.gov/newsevents/speech/brainard20210301a.htm,3152,0.8889,0.9,17,1
+2021-03-02T00:00:00,dateOnly,Brainard,U.S. Economic Outlook and Monetary Policy: An Update,https://www.federalreserve.gov/newsevents/speech/brainard20210302a.htm,1958,0.6765,1.0,57,11
+2021-03-23T00:00:00,dateOnly,Brainard,Financial Stability Implications of Climate Change,https://www.federalreserve.gov/newsevents/speech/brainard20210323a.htm,2261,1.0,0.35,7,0
+2021-03-23T00:00:00,dateOnly,Brainard,Remaining Patient as the Outlook Brightens,https://www.federalreserve.gov/newsevents/speech/brainard20210323b.htm,2106,0.4688,1.0,47,17
+2021-05-11T00:00:00,dateOnly,Brainard,Patience and Progress as the Economy Reopens and Recovers,https://www.federalreserve.gov/newsevents/speech/brainard20210511a.htm,2129,0.5882,1.0,27,7
+2021-05-24T00:00:00,dateOnly,Brainard,Private Money and Central Bank Money as Payments Go Digital: an Update on CBDCs,https://www.federalreserve.gov/newsevents/speech/brainard20210524a.htm,2720,0.3333,0.15,2,1
+2021-06-01T00:00:00,dateOnly,Brainard,Remaining Steady as the Economy Reopens,https://www.federalreserve.gov/newsevents/speech/brainard20210601a.htm,2671,0.7681,1.0,61,8
+2021-07-30T00:00:00,dateOnly,Brainard,Assessing Progress as the Economy Moves from Reopening to Recovery,https://www.federalreserve.gov/newsevents/speech/brainard20210730a.htm,1412,0.6667,1.0,30,6
+2021-09-27T00:00:00,dateOnly,Brainard,Navigating Delta Headwinds on the Path to a Full Recovery,https://www.federalreserve.gov/newsevents/speech/brainard20210927a.htm,2343,0.8367,1.0,45,4
+2021-10-07T00:00:00,dateOnly,Brainard,Building Climate Scenario Analysis on the Foundations of Economic Research,https://www.federalreserve.gov/newsevents/speech/brainard20211007a.htm,2336,0.6,0.25,4,1
+2021-10-13T00:00:00,dateOnly,Brainard,Financial Inclusion and Economic Challenges in the Shadow of the Pandemic: A Conversation with Tribal Leaders,https://www.federalreserve.gov/newsevents/speech/brainard20211013a.htm,2753,0.7143,0.35,6,1
+2022-02-18T00:00:00,dateOnly,Brainard,Preparing for the Financial System of the Future,https://www.federalreserve.gov/newsevents/speech/brainard20220218a.htm,2221,1.0,0.25,5,0
+2022-04-05T00:00:00,dateOnly,Brainard,Variation in the Inflation Experiences of Households,https://www.federalreserve.gov/newsevents/speech/brainard20220405a.htm,2430,0.9692,1.0,64,1
+2022-05-25T00:00:00,dateOnly,Brainard,Commencement Remarks,https://www.federalreserve.gov/newsevents/speech/brainard20220525a.htm,2246,1.0,0.5,10,0
+2022-07-08T00:00:00,dateOnly,Brainard,Crypto-Assets and Decentralized Finance through a Financial Stability Lens,https://www.federalreserve.gov/newsevents/speech/brainard20220708a.htm,2296,1.0,0.15,3,0
+2022-07-19T00:00:00,dateOnly,Brainard,Strengthening the CRA: A Conversation with Representatives of Native Communities,https://www.federalreserve.gov/newsevents/speech/brainard20220719a.htm,897,0.0,0.0,0,0
+2022-08-29T00:00:00,dateOnly,Brainard,Progress on Fast Payments for All: An Update on FedNow,https://www.federalreserve.gov/newsevents/speech/brainard20220829a.htm,937,0.0,0.0,0,0
+2022-09-07T00:00:00,dateOnly,Brainard,Bringing Inflation Down,https://www.federalreserve.gov/newsevents/speech/brainard20220907a.htm,2005,0.6078,1.0,41,10
+2022-09-30T00:00:00,dateOnly,Brainard,Global Financial Stability Considerations for Monetary Policy in a High-Inflation Environment,https://www.federalreserve.gov/newsevents/speech/brainard20220930a.htm,1617,0.9111,1.0,43,2
+2022-10-10T00:00:00,dateOnly,Brainard,Restoring Price Stability in an Uncertain Economic Environment,https://www.federalreserve.gov/newsevents/speech/brainard20221010a.htm,1850,0.7778,1.0,48,6
+2022-11-28T00:00:00,dateOnly,Brainard,"What Can We Learn from the Pandemic and the War  about Supply Shocks, Inflation, and Monetary Policy?",https://www.federalreserve.gov/newsevents/speech/brainard20221128a.htm,1649,0.9545,1.0,43,1
+2023-01-19T00:00:00,dateOnly,Brainard,Staying the Course to Bring Inflation Down,https://www.federalreserve.gov/newsevents/speech/brainard20230119a.htm,1904,0.5556,1.0,49,14
+2018-10-25T00:00:00,dateOnly,Clarida,Outlook for the U.S. Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20181025a.htm,2301,0.7333,1.0,52,8
+2018-11-27T00:00:00,dateOnly,Clarida,Data Dependence and U.S. Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20181127a.htm,1960,0.871,1.0,29,2
+2019-01-10T00:00:00,dateOnly,Clarida,Monetary Policy Outlook for 2019,https://www.federalreserve.gov/newsevents/speech/clarida20190110a.htm,2484,0.8095,1.0,38,4
+2019-02-22T00:00:00,dateOnly,Clarida,"The Federal Reserve's Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20190222a.htm,3964,0.7097,1.0,53,9
+2019-02-28T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20190228a.htm,921,0.6842,0.95,16,3
+2019-03-28T00:00:00,dateOnly,Clarida,Global Shocks and the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/clarida20190328a.htm,1575,0.0,0.6,6,6
+2019-04-09T00:00:00,dateOnly,Clarida,"The Federal Reserve's Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20190409a.htm,4301,0.7188,1.0,55,9
+2019-04-11T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20190411a.htm,794,0.4545,0.55,8,3
+2019-05-03T00:00:00,dateOnly,Clarida,"Models, Markets, and Monetary Policy",https://www.federalreserve.gov/newsevents/speech/clarida20190503a.htm,4263,1.0,1.0,50,0
+2019-05-13T00:00:00,dateOnly,Clarida,"The Federal Reserve’s Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20190513a.htm,1380,0.8,1.0,18,2
+2019-05-17T00:00:00,dateOnly,Clarida,"The Federal Reserve’s Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20190517a.htm,505,1.0,0.15,3,0
+2019-05-20T00:00:00,dateOnly,Clarida,"The Federal Reserve's Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20190520a.htm,1848,0.8182,1.0,20,2
+2019-05-30T00:00:00,dateOnly,Clarida,Sustaining Maximum Employment and Price Stability,https://www.federalreserve.gov/newsevents/speech/clarida20190530a.htm,3913,0.6604,1.0,44,9
+2019-06-05T00:00:00,dateOnly,Clarida,"The Federal Reserve's Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20190605a.htm,882,0.6,0.25,4,1
+2019-07-01T00:00:00,dateOnly,Clarida,"The Federal Reserve's Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20190701a.htm,4578,0.7015,1.0,57,10
+2019-09-26T00:00:00,dateOnly,Clarida,"The Federal Reserve’s Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20190926a.htm,4107,0.7586,1.0,51,7
+2019-10-01T00:00:00,dateOnly,Clarida,Introductory Remarks,https://www.federalreserve.gov/newsevents/speech/clarida20191001a.htm,521,1.0,0.15,3,0
+2019-10-18T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20191018a.htm,990,0.3333,0.75,10,5
+2019-11-01T00:00:00,dateOnly,Clarida,"The United States, Japan, and the Global Economy",https://www.federalreserve.gov/newsevents/speech/clarida20191101a.htm,2171,0.4667,1.0,22,8
+2019-11-12T00:00:00,dateOnly,Clarida,"Monetary Policy, Price Stability, and Equilibrium Bond Yields: Success and Consequences",https://www.federalreserve.gov/newsevents/speech/clarida20191112a.htm,5300,0.8462,1.0,96,8
+2019-11-14T00:00:00,dateOnly,Clarida,"The Federal Reserve’s Review of Its Monetary Policy Strategy, Tools, and Communication Practices",https://www.federalreserve.gov/newsevents/speech/clarida20191114a.htm,3347,0.8519,1.0,50,4
+2020-01-09T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20200109a.htm,881,0.4118,0.85,12,5
+2020-02-21T00:00:00,dateOnly,Clarida,Financial Markets and Monetary Policy: Is There a Hall of Mirrors Problem?,https://www.federalreserve.gov/newsevents/speech/clarida20200221a.htm,1752,1.0,1.0,34,0
+2020-02-25T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20200225a.htm,870,0.2308,0.65,8,5
+2020-05-21T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20200521a.htm,1714,0.2308,0.65,8,5
+2020-06-16T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy (via prerecorded video),https://www.federalreserve.gov/newsevents/speech/clarida20200616a.htm,2194,0.4118,0.85,12,5
+2020-08-31T00:00:00,dateOnly,Clarida,The Federal Reserve’s New Monetary Policy Framework: A Robust Evolution,https://www.federalreserve.gov/newsevents/speech/clarida20200831a.htm,6076,0.8947,1.0,90,5
+2020-10-14T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20201014a.htm,1340,0.8261,1.0,21,2
+2020-10-19T00:00:00,dateOnly,Clarida,"U.S. Economic Outlook, Monetary Policy, and Initiatives to Sustain the Flow of Credit to Households and Firms",https://www.federalreserve.gov/newsevents/speech/clarida20201019a.htm,1474,0.5714,0.7,11,3
+2020-11-16T00:00:00,dateOnly,Clarida,The Federal Reserve's New Framework: Context and Consequences,https://www.federalreserve.gov/newsevents/speech/clarida20201116a.htm,3497,0.8442,1.0,71,6
+2021-01-08T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20210108a.htm,1251,0.7037,1.0,23,4
+2021-01-13T00:00:00,dateOnly,Clarida,The Federal Reserve's New Framework: Context and Consequences,https://www.federalreserve.gov/newsevents/speech/clarida20210113a.htm,2726,0.8108,1.0,67,7
+2021-02-24T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20210224a.htm,1223,0.76,1.0,22,3
+2021-03-25T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20210325a.htm,1321,0.9259,1.0,26,1
+2021-04-14T00:00:00,dateOnly,Clarida,The Federal Reserve's New Framework and Outcome-Based Forward Guidance,https://www.federalreserve.gov/newsevents/speech/clarida20210414a.htm,3010,0.8904,1.0,69,4
+2021-05-12T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20210512a.htm,1246,0.913,1.0,22,1
+2021-05-17T00:00:00,dateOnly,Clarida,"Sovereign Markets, Global Factors",https://www.federalreserve.gov/newsevents/speech/clarida20210517a.htm,3448,1.0,0.8,16,0
+2021-08-04T00:00:00,dateOnly,Clarida,"Outlooks, Outcomes, and Prospects for U.S. Monetary Policy",https://www.federalreserve.gov/newsevents/speech/clarida20210804a.htm,2433,0.9355,1.0,30,1
+2021-10-12T00:00:00,dateOnly,Clarida,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20211012a.htm,1416,0.8889,0.9,17,1
+2021-11-08T00:00:00,dateOnly,Clarida,Flexible Average Inflation Targeting and Prospects for U.S. Monetary Policy,https://www.federalreserve.gov/newsevents/speech/clarida20211108a.htm,1912,0.9259,1.0,26,1
+2021-11-19T00:00:00,dateOnly,Clarida,"Perspectives on Global Monetary Policy Coordination, Cooperation, and Correlation",https://www.federalreserve.gov/newsevents/speech/clarida20211119a.htm,3730,0.6596,1.0,39,8
+2021-11-30T00:00:00,dateOnly,Clarida,Federal Reserve Independence: Foundations and Responsibilities,https://www.federalreserve.gov/newsevents/speech/clarida20211130a.htm,3261,0.3333,0.15,2,1
+2022-10-06T00:00:00,dateOnly,Cook,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/cook20221006a.htm,2290,0.8209,1.0,61,6
+2022-11-30T00:00:00,dateOnly,Cook,The Economic Outlook and U.S. Productivity,https://www.federalreserve.gov/newsevents/speech/cook20221130a.htm,2403,0.55,1.0,31,9
+2023-01-06T00:00:00,dateOnly,Cook,Thoughts on Inflation in a Supply-Constrained Economy,https://www.federalreserve.gov/newsevents/speech/cook20230106a.htm,1952,0.9672,1.0,60,1
+2023-01-21T00:00:00,dateOnly,Cook,Remarks to Delta Sigma Theta,https://www.federalreserve.gov/newsevents/speech/cook20230121a.htm,2940,1.0,0.05,1,0
+2023-02-16T00:00:00,dateOnly,Cook,Welcome Remarks,https://www.federalreserve.gov/newsevents/speech/cook20230216a.htm,1241,0.0,0.0,0,0
+2023-03-31T00:00:00,dateOnly,Cook,The U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/cook20230331a.htm,1995,0.52,1.0,38,12
+2023-04-04T00:00:00,dateOnly,Cook,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/cook20230404a.htm,491,0.0,0.0,0,0
+2023-04-21T00:00:00,dateOnly,Cook,Important Questions for Economic Research,https://www.federalreserve.gov/newsevents/speech/cook20230421a.htm,2253,0.6818,1.0,37,7
+2023-05-05T00:00:00,dateOnly,Cook,Commencement Address,https://www.federalreserve.gov/newsevents/speech/cook20230505a.htm,1502,0.3333,0.15,2,1
+2023-05-13T00:00:00,dateOnly,Cook,Commencement Address,https://www.federalreserve.gov/newsevents/speech/cook20230513a.htm,1969,0.0,0.0,0,0
+2023-05-15T00:00:00,dateOnly,Cook,Commencement Address,https://www.federalreserve.gov/newsevents/speech/cook20230515a.htm,1941,1.0,0.05,1,0
+2023-09-22T00:00:00,dateOnly,Cook,"Generative AI, Productivity, the Labor Market, and Choice Behavior",https://www.federalreserve.gov/newsevents/speech/cook20230922a.htm,2367,1.0,0.05,1,0
+2023-09-28T00:00:00,dateOnly,Cook,Closing Remarks,https://www.federalreserve.gov/newsevents/speech/cook20230928a.htm,469,0.0,0.0,0,0
+2023-10-18T00:00:00,dateOnly,Cook,The Evolution of the Federal Reserve’s Employment Mandate,https://www.federalreserve.gov/newsevents/speech/cook20231018a.htm,1643,1.0,0.4,8,0
+2023-11-06T00:00:00,dateOnly,Cook,Financial Stability: Resilience and Challenges,https://www.federalreserve.gov/newsevents/speech/cook20231106a.htm,2426,0.6842,0.95,16,3
+2023-11-08T00:00:00,dateOnly,Cook,"Financial Stability: Resilience, Challenges, and Global Connections",https://www.federalreserve.gov/newsevents/speech/cook20231108a.htm,2279,0.625,0.8,13,3
+2023-11-13T00:00:00,dateOnly,Cook,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/cook20231113a.htm,1025,1.0,0.05,1,0
+2023-11-16T00:00:00,dateOnly,Cook,"Global Linkages:  Supply, Spillovers, and Common Challenges",https://www.federalreserve.gov/newsevents/speech/cook20231116a.htm,2635,0.5517,1.0,45,13
+2024-02-22T00:00:00,dateOnly,Cook,Sources of Uncertainty in the Short Run and the Long Run,https://www.federalreserve.gov/newsevents/speech/cook20240222a.htm,2796,0.4366,1.0,51,20
+2024-03-25T00:00:00,dateOnly,Cook,The Dual Mandate and the Balance of Risks,https://www.federalreserve.gov/newsevents/speech/cook20240325a.htm,3358,0.7905,1.0,94,11
+2024-04-01T00:00:00,dateOnly,Cook,"Hope, Promise, and Mentors",https://www.federalreserve.gov/newsevents/speech/cook20240401a.htm,845,0.0,0.0,0,0
+2024-05-04T00:00:00,dateOnly,Cook,"""Oh, the Places You’ll Go and the Things You’ll Do""",https://www.federalreserve.gov/newsevents/speech/cook20240504a.htm,2181,0.0,0.0,0,0
+2024-05-08T00:00:00,dateOnly,Cook,Current Assessment of Financial Stability,https://www.federalreserve.gov/newsevents/speech/cook20240508a.htm,2478,0.8824,0.85,16,1
+2024-05-14T00:00:00,dateOnly,Cook,Growth and Change at Community Development Financial Institutions,https://www.federalreserve.gov/newsevents/speech/cook20240514a.htm,1608,1.0,0.1,2,0
+2024-06-07T00:00:00,dateOnly,Cook,A New Class of Trailblazers,https://www.federalreserve.gov/newsevents/speech/cook20240607a.htm,1567,0.0,0.0,0,0
+2024-06-14T00:00:00,dateOnly,Cook,Lessons from the American Economic Association Summer Program,https://www.federalreserve.gov/newsevents/speech/cook20240614a.htm,1253,0.0,0.0,0,0
+2024-06-17T00:00:00,dateOnly,Cook,A Transformative Experience,https://www.federalreserve.gov/newsevents/speech/cook20240617a.htm,1570,1.0,0.05,1,0
+2024-06-25T00:00:00,dateOnly,Cook,Moving Toward Better Balance and Implications for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/cook20240625a.htm,2565,0.4648,1.0,52,19
+2024-07-10T00:00:00,dateOnly,Cook,Common Inflation and Monetary Policy Challenges across Countries,https://www.federalreserve.gov/newsevents/speech/cook20240710a.htm,2637,0.4667,1.0,55,20
+2024-09-26T00:00:00,dateOnly,Cook,What Will Artificial Intelligence Mean for America’s Workers?,https://www.federalreserve.gov/newsevents/speech/cook20240926a.htm,3085,0.0,1.0,10,10
+2024-10-01T00:00:00,dateOnly,Cook,"Artificial Intelligence, Big Data, and the Path Ahead for Productivity",https://www.federalreserve.gov/newsevents/speech/cook20241001a.htm,2165,1.0,0.45,9,0
+2024-10-10T00:00:00,dateOnly,Cook,"Entrepreneurs, Innovation, and Participation",https://www.federalreserve.gov/newsevents/speech/cook20241010a.htm,2466,0.0,0.4,4,4
+2024-11-20T00:00:00,dateOnly,Cook,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/cook20241120a.htm,2226,0.3455,1.0,37,18
+2025-01-06T00:00:00,dateOnly,Cook,An Assessment of the Economy and Financial Stability,https://www.federalreserve.gov/newsevents/speech/cook20250106a.htm,3526,0.3913,1.0,32,14
+2025-04-03T00:00:00,dateOnly,Cook,The Economic Outlook and Path of Policy,https://www.federalreserve.gov/newsevents/speech/cook20250403a.htm,4530,0.7176,1.0,73,12
+2025-04-15T00:00:00,dateOnly,Cook,2025 Distinguished Alumna Award Acceptance Remarks,https://www.federalreserve.gov/newsevents/speech/cook20250415a.htm,1385,0.0,0.0,0,0
+2025-05-03T00:00:00,dateOnly,Cook,Four Guides for the Journey Ahead,https://www.federalreserve.gov/newsevents/speech/cook20250503a.htm,1476,1.0,0.3,6,0
+2025-05-09T00:00:00,dateOnly,Cook,Opening Remarks on Productivity Dynamics,https://www.federalreserve.gov/newsevents/speech/cook20250509a.htm,1270,0.6364,0.55,9,2
+2025-05-23T00:00:00,dateOnly,Cook,A View on Financial Stability,https://www.federalreserve.gov/newsevents/speech/cook20250523a.htm,3089,0.8333,0.6,11,1
+2025-06-03T00:00:00,dateOnly,Cook,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/cook20250603a.htm,1133,0.8621,1.0,27,2
+2025-06-04T00:00:00,dateOnly,Cook,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/cook20250604a.htm,372,0.0,0.0,0,0
+2025-07-17T00:00:00,dateOnly,Cook,AI: A Fed Policymaker's View,https://www.federalreserve.gov/newsevents/speech/cook20250717a.htm,2472,0.6667,0.3,5,1
+2025-11-03T00:00:00,dateOnly,Cook,The Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/cook20251103a.htm,1917,0.3684,1.0,26,12
+2025-11-20T00:00:00,dateOnly,Cook,A Policymaker’s View of Financial Stability,https://www.federalreserve.gov/newsevents/speech/cook20251120a.htm,3169,1.0,0.7,14,0
+2026-02-04T00:00:00,dateOnly,Cook,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/cook20260204a.htm,2173,0.617,1.0,38,9
+2026-02-24T00:00:00,dateOnly,Cook,Opening Remarks for the “AI and Productivity across the Economy” Panel,https://www.federalreserve.gov/newsevents/speech/cook20260224a.htm,1056,0.6,0.25,4,1
+2026-03-26T00:00:00,dateOnly,Cook,Reflections on Financial Stability,https://www.federalreserve.gov/newsevents/speech/cook20260326a.htm,3405,1.0,0.85,17,0
+2026-05-08T00:00:00,dateOnly,Cook,Perspectives on Tokenization and Implications for the Financial System,https://www.federalreserve.gov/newsevents/speech/cook20260508a.htm,2963,0.0,0.0,0,0
+2026-05-27T00:00:00,dateOnly,Cook,The Opportunities and Risks AI Presents for the Economy and Financial System,https://www.federalreserve.gov/newsevents/speech/cook20260527a.htm,3195,0.5714,1.0,22,6
+2026-06-24T00:00:00,dateOnly,Cook,Welcome Remarks,https://www.federalreserve.gov/newsevents/speech/cook20260624a.htm,736,0.0,0.0,0,0
+2026-07-15T00:00:00,dateOnly,Cook,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/cook20260715a.htm,1678,0.8667,1.0,42,3
+2026-08-05T00:00:00,dateOnly,Cook,Outlook for the U.S. and Alaskan Economies,https://www.federalreserve.gov/newsevents/speech/cook20260805a.htm,2203,0.8,1.0,36,4
+2026-09-28T17:25:00,precise,Cook,An Update on AI and the Economy,https://www.federalreserve.gov/newsevents/speech/cook20260928a.htm,2914,0.5882,1.0,27,7
+2026-09-30T19:25:00,precise,Cook,The Dual Mandate in Rural America,https://www.federalreserve.gov/newsevents/speech/cook20260930a.htm,2224,1.0,0.45,9,0
+2011-01-07T00:00:00,dateOnly,Duke,The Economic Outlook,https://www.federalreserve.gov/newsevents/speech/duke20110107a.htm,3799,0.0323,1.0,32,30
+2011-02-02T00:00:00,dateOnly,Duke,From Community Banker to Central Banker--My Journey,https://www.federalreserve.gov/newsevents/speech/duke20110202a.htm,3644,0.25,0.4,5,3
+2011-03-24T00:00:00,dateOnly,Duke,Changed Circumstances: The Impact of the Financial Crisis on the Economic Condition of Workers Near Retirement and of Business Owners,https://www.federalreserve.gov/newsevents/speech/duke20110324a.htm,3769,1.0,0.05,1,0
+2011-04-14T00:00:00,dateOnly,Duke,Small Business Credit Availability,https://www.federalreserve.gov/newsevents/speech/duke20110414a.htm,3574,-0.5556,0.45,2,7
+2011-04-28T00:00:00,dateOnly,Duke,Community Voices: Promising Practices for Neighborhood Stabilization,https://www.federalreserve.gov/newsevents/speech/duke20110428a.htm,1202,0.0,0.1,1,1
+2011-05-10T00:00:00,dateOnly,Duke,Fostering Innovation in Community Development Finance,https://www.federalreserve.gov/newsevents/speech/duke20110510a.htm,3249,0.3333,0.15,2,1
+2011-05-24T00:00:00,dateOnly,Duke,"Research, Policy, and the Future of Financial Education",https://www.federalreserve.gov/newsevents/speech/duke20110524a.htm,2210,0.0,0.0,0,0
+2011-09-01T00:00:00,dateOnly,Duke,Rebalancing the Housing Market,https://www.federalreserve.gov/newsevents/speech/duke20110901a.htm,3214,-1.0,0.3,0,6
+2011-10-22T00:00:00,dateOnly,Duke,The Federal Reserve System and Individual Financial Planning,https://www.federalreserve.gov/newsevents/speech/duke20111022a.htm,2771,-1.0,0.1,0,2
+2012-01-06T00:00:00,dateOnly,Duke,"Economic Developments, Risks to the Outlook, and Housing Market Policies",https://www.federalreserve.gov/newsevents/speech/duke20120106a.htm,4272,0.0769,1.0,14,12
+2012-01-13T00:00:00,dateOnly,Duke,Opportunities to Reduce Regulatory Burden and Improve Credit Availability,https://www.federalreserve.gov/newsevents/speech/duke20120113a.htm,4128,1.0,0.05,1,0
+2012-01-16T00:00:00,dateOnly,Duke,From Community Banker to Central Banker--My Journey,https://www.federalreserve.gov/newsevents/speech/duke20120116a.htm,4024,0.6,0.75,12,3
+2012-03-27T00:00:00,dateOnly,Duke,Building Sustainable Communities,https://www.federalreserve.gov/newsevents/speech/duke20120327a.htm,2510,0.5,0.2,3,1
+2012-05-15T00:00:00,dateOnly,Duke,Prescriptions for Housing Recovery,https://www.federalreserve.gov/newsevents/speech/duke20120515a.htm,4129,0.2727,0.55,7,4
+2012-07-20T00:00:00,dateOnly,Duke,Central Bank Cooperation in Times of Crisis,https://www.federalreserve.gov/newsevents/speech/duke20120720a.htm,2570,-0.6923,0.65,2,11
+2012-10-05T00:00:00,dateOnly,Duke,Addressing Long-Term Vacant Properties to Support Neighborhood Stabilization,https://www.federalreserve.gov/newsevents/speech/duke20121005a.htm,3906,1.0,0.2,4,0
+2012-11-09T00:00:00,dateOnly,Duke,Community Banks and Mortgage Lending,https://www.federalreserve.gov/newsevents/speech/duke20121109a.htm,4160,-1.0,0.05,0,1
+2013-02-05T00:00:00,dateOnly,Duke,The Future of Community Banking,https://www.federalreserve.gov/newsevents/speech/duke20130205a.htm,4509,1.0,0.15,3,0
+2013-03-08T00:00:00,dateOnly,Duke,Comments on Housing and Mortgage Markets,https://www.federalreserve.gov/newsevents/speech/duke20130308a.htm,5654,-0.4444,0.9,5,13
+2013-05-09T00:00:00,dateOnly,Duke,A View from the Federal Reserve Board: The Mortgage Market and Housing Conditions,https://www.federalreserve.gov/newsevents/speech/duke20130509a.htm,2626,-1.0,0.1,0,2
+2014-07-10T00:00:00,dateOnly,Fischer,Financial Sector Reform: How Far Are We?,https://www.federalreserve.gov/newsevents/speech/fischer20140710a.htm,4531,0.7778,0.45,8,1
+2014-08-11T00:00:00,dateOnly,Fischer,The Great Recession: Moving Ahead,https://www.federalreserve.gov/newsevents/speech/fischer20140811a.htm,4636,-0.2414,1.0,11,18
+2014-10-11T00:00:00,dateOnly,Fischer,The Federal Reserve and the Global Economy,https://www.federalreserve.gov/newsevents/speech/fischer20141011a.htm,5531,-0.1282,1.0,17,22
+2015-02-27T00:00:00,dateOnly,Fischer,Conducting Monetary Policy with a Large Balance Sheet,https://www.federalreserve.gov/newsevents/speech/fischer20150227a.htm,1489,0.0,0.6,6,6
+2015-03-23T00:00:00,dateOnly,Fischer,Monetary Policy Lessons and the Way Ahead,https://www.federalreserve.gov/newsevents/speech/fischer20150323a.htm,4192,0.0345,1.0,15,14
+2015-03-27T00:00:00,dateOnly,Fischer,The Importance of the Nonbank Financial Sector,https://www.federalreserve.gov/newsevents/speech/fischer20150327a.htm,3067,-1.0,0.05,0,1
+2015-03-30T00:00:00,dateOnly,Fischer,"Nonbank Financial Intermediation, Financial Stability, and the Road Forward",https://www.federalreserve.gov/newsevents/speech/fischer20150330a.htm,2816,0.4286,0.35,5,2
+2015-05-26T00:00:00,dateOnly,Fischer,The Federal Reserve and the Global Economy,https://www.federalreserve.gov/newsevents/speech/fischer20150526a.htm,4220,0.0,1.0,11,11
+2015-06-01T00:00:00,dateOnly,Fischer,What have we learned from the crises of the last 20 years?,https://www.federalreserve.gov/newsevents/speech/fischer20150601a.htm,3393,0.5,0.6,9,3
+2015-06-24T00:00:00,dateOnly,Fischer,Supervisory Stress Testing of Large Systemic Financial Institutions,https://www.federalreserve.gov/newsevents/speech/fischer20150624a.htm,1342,1.0,0.3,6,0
+2015-06-30T00:00:00,dateOnly,Fischer,Monetary Policy in the United States and in Developing Countries,https://www.federalreserve.gov/newsevents/speech/fischer20150630a.htm,3329,0.7368,1.0,33,5
+2015-08-29T00:00:00,dateOnly,Fischer,U.S. Inflation Developments,https://www.federalreserve.gov/newsevents/speech/fischer20150829a.htm,2176,0.7333,1.0,65,10
+2015-10-02T00:00:00,dateOnly,Fischer,Macroprudential Policy in the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/fischer20151002a.htm,3230,0.6364,0.55,9,2
+2015-10-11T00:00:00,dateOnly,Fischer,U.S. Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/fischer20151011a.htm,1224,0.2,1.0,12,8
+2015-11-04T00:00:00,dateOnly,Fischer,Central Bank Independence,https://www.federalreserve.gov/newsevents/speech/fischer20151104a.htm,5275,0.8113,1.0,48,5
+2015-11-12T00:00:00,dateOnly,Fischer,The Transmission of Exchange Rate Changes to Output and Inflation,https://www.federalreserve.gov/newsevents/speech/fischer20151112a.htm,2349,0.4286,1.0,35,14
+2015-11-19T00:00:00,dateOnly,Fischer,Emerging Asia in Transition,https://www.federalreserve.gov/newsevents/speech/fischer20151119a.htm,3479,-1.0,0.55,0,11
+2015-12-03T00:00:00,dateOnly,Fischer,Financial Stability and Shadow Banks: What We Don't Know Could Hurt Us,https://www.federalreserve.gov/newsevents/speech/fischer20151203a.htm,3252,1.0,0.3,6,0
+2016-01-03T00:00:00,dateOnly,Fischer,"Monetary Policy, Financial Stability, and the Zero Lower Bound",https://www.federalreserve.gov/newsevents/speech/fischer20160103a.htm,3677,0.5556,1.0,21,6
+2016-02-01T00:00:00,dateOnly,Fischer,Recent Monetary Policy,https://www.federalreserve.gov/newsevents/speech/fischer20160201a.htm,1405,0.5625,1.0,25,7
+2016-02-10T00:00:00,dateOnly,Fischer,The Lender of Last Resort Function in the United States,https://www.federalreserve.gov/newsevents/speech/fischer20160210a.htm,2491,0.6,0.25,4,1
+2016-02-23T00:00:00,dateOnly,Fischer,Recent Monetary Policy Developments,https://www.federalreserve.gov/newsevents/speech/fischer20160223a.htm,1778,0.3077,1.0,17,9
+2016-03-07T00:00:00,dateOnly,Fischer,Reflections on Macroeconomics Then and Now,https://www.federalreserve.gov/newsevents/speech/fischer20160307a.htm,4279,0.5789,0.95,15,4
+2016-06-22T00:00:00,dateOnly,Fischer,Comments on the Resolution Framework for Banks and Bank Holding Companies in the United States,https://www.federalreserve.gov/newsevents/speech/fischer20160622a.htm,1586,1.0,0.5,10,0
+2016-08-21T00:00:00,dateOnly,Fischer,Remarks on the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/fischer20160821a.htm,1553,-0.0476,1.0,10,11
+2016-09-27T00:00:00,dateOnly,Fischer,Why Study Economics?,https://www.federalreserve.gov/newsevents/speech/fischer20160927a.htm,1417,-1.0,0.05,0,1
+2016-10-05T00:00:00,dateOnly,Fischer,Low Interest Rates,https://www.federalreserve.gov/newsevents/speech/fischer20161005a.htm,2918,0.3913,1.0,16,7
+2016-10-09T00:00:00,dateOnly,Fischer,The U.S. Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/fischer20161009a.htm,1364,0.1111,0.9,10,8
+2016-10-17T00:00:00,dateOnly,Fischer,Why Are Interest Rates So Low? Causes and Implications,https://www.federalreserve.gov/newsevents/speech/fischer20161017a.htm,3064,-0.4545,0.55,3,8
+2016-11-04T00:00:00,dateOnly,Fischer,The Economic Outlook,https://www.federalreserve.gov/newsevents/speech/fischer20161104a.htm,755,0.7143,0.35,6,1
+2016-11-11T00:00:00,dateOnly,Fischer,U.S. Monetary Policy from an International Perspective,https://www.federalreserve.gov/newsevents/speech/fischer20161111a.htm,2935,-0.0345,1.0,28,30
+2016-11-15T00:00:00,dateOnly,Fischer,Is There a Liquidity Problem Post-Crisis?,https://www.federalreserve.gov/newsevents/speech/fischer20161115a.htm,2890,1.0,0.2,4,0
+2016-11-21T00:00:00,dateOnly,Fischer,Longer-Term Challenges for the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/fischer20161121a.htm,932,1.0,0.25,5,0
+2017-02-11T00:00:00,dateOnly,Fischer,"""I'd Rather Have Bob Solow Than an Econometric Model, But ...""",https://www.federalreserve.gov/newsevents/speech/fischer20170211a.htm,3206,0.6667,0.6,10,2
+2017-03-03T00:00:00,dateOnly,Fischer,"Monetary Policy: By Rule, By Committee, or By Both?",https://www.federalreserve.gov/newsevents/speech/fischer20170303a.htm,2251,0.0,0.0,0,0
+2017-04-17T00:00:00,dateOnly,Fischer,Monetary Policy Expectations and Surprises,https://www.federalreserve.gov/newsevents/speech/fischer20170417a.htm,3187,-0.5,0.2,1,3
+2017-04-19T00:00:00,dateOnly,Fischer,International Effects of Recent Policy Tightening,https://www.federalreserve.gov/newsevents/speech/fischer20170419a.htm,1295,0.04,1.0,13,12
+2017-05-05T00:00:00,dateOnly,Fischer,Committee Decisions and Monetary Policy Rules,https://www.federalreserve.gov/newsevents/speech/fischer20170505a.htm,3596,0.7778,0.45,8,1
+2017-06-20T00:00:00,dateOnly,Fischer,Housing and Financial Stability,https://www.federalreserve.gov/newsevents/speech/fischer20170620a.htm,3271,0.8,0.5,9,1
+2017-06-27T00:00:00,dateOnly,Fischer,An Assessment of Financial Stability in the United States,https://www.federalreserve.gov/newsevents/speech/fischer20170627a.htm,2537,0.7333,0.75,13,2
+2017-07-06T00:00:00,dateOnly,Fischer,Government Policy and Labor Productivity,https://www.federalreserve.gov/newsevents/speech/fischer20170706a.htm,2586,0.0,0.2,2,2
+2017-07-31T00:00:00,dateOnly,Fischer,The Low Level of Global Real Interest Rates,https://www.federalreserve.gov/newsevents/speech/fischer20170731a.htm,3444,0.3,1.0,13,7
+2017-09-28T00:00:00,dateOnly,Fischer,The Independent Bank of England--20 Years On,https://www.federalreserve.gov/newsevents/speech/fischer20170928a.htm,4474,0.9259,1.0,26,1
+2022-10-04T00:00:00,dateOnly,Jefferson,Technology’s Impact on the Post-Pandemic Economy,https://www.federalreserve.gov/newsevents/speech/jefferson20221004a.htm,1554,0.6923,0.65,11,2
+2022-11-17T00:00:00,dateOnly,Jefferson,Opportunity and Inclusive Economic Growth,https://www.federalreserve.gov/newsevents/speech/jefferson20221117a.htm,1158,1.0,0.45,9,0
+2023-02-24T00:00:00,dateOnly,Jefferson,"Discussion of the Paper ""Managing Disinflations""  by Stephen G. Cecchetti, Michael E. Feroli, Peter Hooper,  Frederic S. Mishkin, and Kermit L. Schoenholtz",https://www.federalreserve.gov/newsevents/speech/jefferson20230224a.htm,2229,0.443,1.0,57,22
+2023-02-27T00:00:00,dateOnly,Jefferson,Recent Inflation and the Dual Mandate,https://www.federalreserve.gov/newsevents/speech/jefferson20230227a.htm,3603,0.9655,1.0,114,2
+2023-03-27T00:00:00,dateOnly,Jefferson,Implementation and Transmission of Monetary Policy,https://www.federalreserve.gov/newsevents/speech/jefferson20230327a.htm,4019,0.7037,1.0,23,4
+2023-05-12T00:00:00,dateOnly,Jefferson,On the Assessment of Current Monetary Policy,https://www.federalreserve.gov/newsevents/speech/jefferson20230512a.htm,1799,0.4667,1.0,33,12
+2023-05-18T00:00:00,dateOnly,Jefferson,The U.S. Economic Outlook and Considerations for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/jefferson20230518a.htm,1498,0.65,1.0,33,7
+2023-05-31T00:00:00,dateOnly,Jefferson,Financial Stability and the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/jefferson20230531a.htm,1855,1.0,0.95,19,0
+2023-10-09T00:00:00,dateOnly,Jefferson,U.S. Economic Outlook and Monetary Policy Transmission,https://www.federalreserve.gov/newsevents/speech/jefferson20231009a.htm,1885,0.4667,1.0,33,12
+2023-10-19T00:00:00,dateOnly,Jefferson,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/jefferson20231019a.htm,839,1.0,0.1,2,0
+2023-11-08T00:00:00,dateOnly,Jefferson,"Research and Statistics Centennial Anniversary: Past, Present and Future",https://www.federalreserve.gov/newsevents/speech/jefferson20231108a.htm,1464,1.0,0.05,1,0
+2023-11-14T00:00:00,dateOnly,Jefferson,Elevated Economic Uncertainty: Causes and Consequences,https://www.federalreserve.gov/newsevents/speech/jefferson20231114a.htm,3216,1.0,1.0,24,0
+2024-02-22T00:00:00,dateOnly,Jefferson,Is This Time Different? Recent Monetary Policy Cycles in Retrospect,https://www.federalreserve.gov/newsevents/speech/jefferson20240222a.htm,2560,-0.0833,1.0,44,52
+2024-04-16T00:00:00,dateOnly,Jefferson,Economic Uncertainty and the Evolution of Monetary Policymaking,https://www.federalreserve.gov/newsevents/speech/jefferson20240416a.htm,3228,0.6216,1.0,30,7
+2024-05-13T00:00:00,dateOnly,Jefferson,Communicating about Monetary Policy,https://www.federalreserve.gov/newsevents/speech/jefferson20240513a.htm,2273,0.75,0.4,7,1
+2024-05-20T00:00:00,dateOnly,Jefferson,U.S. Economic Outlook and Housing Price Dynamics,https://www.federalreserve.gov/newsevents/speech/jefferson20240520a.htm,1853,0.7368,1.0,33,5
+2024-10-08T00:00:00,dateOnly,Jefferson,A History of the Fed's Discount Window: 1913–2000,https://www.federalreserve.gov/newsevents/speech/jefferson20241008a.htm,3555,0.375,0.8,11,5
+2024-10-09T00:00:00,dateOnly,Jefferson,The Fed's Discount Window: 1990 to the Present,https://www.federalreserve.gov/newsevents/speech/jefferson20241009a.htm,3265,0.3846,0.65,9,4
+2025-02-04T00:00:00,dateOnly,Jefferson,U.S. Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/jefferson20250204a.htm,2269,0.5294,1.0,39,12
+2025-02-05T00:00:00,dateOnly,Jefferson,Do Non-inflationary Economic Expansions Promote Shared Prosperity? Evidence from the U.S. Labor Market,https://www.federalreserve.gov/newsevents/speech/jefferson20250205a.htm,3257,0.9394,1.0,32,1
+2025-02-19T00:00:00,dateOnly,Jefferson,How Healthy are U.S. Households’ Balance Sheets?,https://www.federalreserve.gov/newsevents/speech/jefferson20250219a.htm,3659,0.7143,1.0,24,4
+2025-02-21T00:00:00,dateOnly,Jefferson,Reading between the Lines? Textual Analysis of Central Bank Communications,https://www.federalreserve.gov/newsevents/speech/jefferson20250221a.htm,3568,0.7143,0.7,12,2
+2025-04-03T00:00:00,dateOnly,Jefferson,U.S. Economic Outlook and Central Bank Communications,https://www.federalreserve.gov/newsevents/speech/jefferson20250403a.htm,2775,0.6522,1.0,38,8
+2025-04-22T00:00:00,dateOnly,Jefferson,Economic Mobility and the Dual Mandate,https://www.federalreserve.gov/newsevents/speech/jefferson20250422a.htm,2406,1.0,0.75,15,0
+2025-05-14T00:00:00,dateOnly,Jefferson,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/jefferson20250514a.htm,1419,0.75,1.0,28,4
+2025-05-19T00:00:00,dateOnly,Jefferson,Liquidity Facilities: Purposes and Functions,https://www.federalreserve.gov/newsevents/speech/jefferson20250519a.htm,2697,-0.3333,0.15,1,2
+2025-09-30T00:00:00,dateOnly,Jefferson,Monetary Policy Frameworks and the U.S. Economic Outlook,https://www.federalreserve.gov/newsevents/speech/jefferson20250930a.htm,2543,0.5745,1.0,37,10
+2025-10-03T00:00:00,dateOnly,Jefferson,Economic Outlook and the Fed’s Monetary Policy Framework,https://www.federalreserve.gov/newsevents/speech/jefferson20251003a.htm,2133,0.6,1.0,36,9
+2025-11-07T00:00:00,dateOnly,Jefferson,AI and the Economy,https://www.federalreserve.gov/newsevents/speech/jefferson20251107a.htm,1862,0.5556,0.9,14,4
+2025-11-17T00:00:00,dateOnly,Jefferson,Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/jefferson20251117a.htm,1303,0.7143,0.7,12,2
+2025-11-21T00:00:00,dateOnly,Jefferson,"AI, the Economy, and Financial Stability",https://www.federalreserve.gov/newsevents/speech/jefferson20251121a.htm,2183,0.6,0.75,12,3
+2026-01-16T00:00:00,dateOnly,Jefferson,Economic Outlook and Monetary Policy Implementation,https://www.federalreserve.gov/newsevents/speech/jefferson20260116a.htm,2552,0.5882,1.0,27,7
+2026-02-06T00:00:00,dateOnly,Jefferson,Economic Outlook and Supply-Side (Dis)Inflation Dynamics,https://www.federalreserve.gov/newsevents/speech/jefferson20260206a.htm,2279,0.6735,1.0,41,8
+2026-03-26T00:00:00,dateOnly,Jefferson,Economic Outlook and Energy Effects,https://www.federalreserve.gov/newsevents/speech/jefferson20260326a.htm,2085,0.6667,1.0,35,7
+2026-04-07T00:00:00,dateOnly,Jefferson,Economic Outlook and the Labor Market,https://www.federalreserve.gov/newsevents/speech/jefferson20260407a.htm,2297,0.5,1.0,30,10
+2026-05-27T00:00:00,dateOnly,Jefferson,Global Economic Developments and the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/jefferson20260527a.htm,514,0.8,0.5,9,1
+2026-07-16T00:00:00,dateOnly,Jefferson,Navigating Economic Shocks: A Monetary Policymaker’s Perspective,https://www.federalreserve.gov/newsevents/speech/jefferson20260716a.htm,2377,0.8723,1.0,44,3
+2026-09-22T14:20:00,precise,Jefferson,Discount Window Modernization and Treasury Market Functioning,https://www.federalreserve.gov/newsevents/speech/jefferson20260922a.htm,1869,0.6,0.25,4,1
+2026-10-01T17:30:00,precise,Jefferson,The U.S. Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/jefferson20261001a.htm,1567,0.7895,1.0,34,4
+2024-02-07T00:00:00,dateOnly,Kugler,The Outlook for the Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/kugler20240207a.htm,2635,0.3814,1.0,67,30
+2024-03-01T00:00:00,dateOnly,Kugler,Disinflation without a Rise in Unemployment?  What Is Different This Time Around,https://www.federalreserve.gov/newsevents/speech/kugler20240301a.htm,3254,0.6832,1.0,85,16
+2024-04-03T00:00:00,dateOnly,Kugler,The Outlook for the U.S. Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/kugler20240403a.htm,2491,0.3766,1.0,53,24
+2024-04-04T00:00:00,dateOnly,Kugler,Enriching Data and Analysis in Economics with Real Life Experiences,https://www.federalreserve.gov/newsevents/speech/kugler20240404a.htm,2625,0.0,0.0,0,0
+2024-05-18T00:00:00,dateOnly,Kugler,"On the Road Ahead, Cherish the Detours",https://www.federalreserve.gov/newsevents/speech/kugler20240518a.htm,2172,0.0,0.0,0,0
+2024-06-18T00:00:00,dateOnly,Kugler,Some Reasons for Optimism about Inflation,https://www.federalreserve.gov/newsevents/speech/kugler20240618a.htm,2604,0.3425,1.0,49,24
+2024-07-16T00:00:00,dateOnly,Kugler,The Challenges Facing Economic Measurement and Creative Solutions,https://www.federalreserve.gov/newsevents/speech/kugler20240716a.htm,3759,0.5862,1.0,23,6
+2024-09-25T00:00:00,dateOnly,Kugler,How We Got Here:  A Perspective on Inflation and the Labor Market,https://www.federalreserve.gov/newsevents/speech/kugler20240925a.htm,2928,0.5385,1.0,60,18
+2024-10-08T00:00:00,dateOnly,Kugler,The Global Fight Against Inflation,https://www.federalreserve.gov/newsevents/speech/kugler20241008a.htm,2945,0.625,1.0,65,15
+2024-11-14T00:00:00,dateOnly,Kugler,Central Bank Independence and the Conduct of Monetary Policy,https://www.federalreserve.gov/newsevents/speech/kugler20241114a.htm,4232,0.78,1.0,89,11
+2024-12-03T00:00:00,dateOnly,Kugler,A Year in Review: A Tale of Two Supply Shocks,https://www.federalreserve.gov/newsevents/speech/kugler20241203a.htm,2644,0.3023,1.0,28,15
+2025-02-07T00:00:00,dateOnly,Kugler,Entrepreneurship and Aggregate Productivity,https://www.federalreserve.gov/newsevents/speech/kugler20250207a.htm,2251,0.76,1.0,22,3
+2025-02-20T00:00:00,dateOnly,Kugler,Navigating Inflation Waves: A Phillips Curve Perspective,https://www.federalreserve.gov/newsevents/speech/kugler20250220a.htm,4376,0.8261,1.0,147,14
+2025-03-07T00:00:00,dateOnly,Kugler,The Rebalancing of Labor Markets across the World,https://www.federalreserve.gov/newsevents/speech/kugler20250307a.htm,3198,0.9024,1.0,39,2
+2025-03-25T00:00:00,dateOnly,Kugler,"Latinos, Entrepreneurs, and the U.S. Economy",https://www.federalreserve.gov/newsevents/speech/kugler20250325a.htm,1792,0.6842,0.95,16,3
+2025-04-02T00:00:00,dateOnly,Kugler,Inflation Expectations and Monetary Policymaking,https://www.federalreserve.gov/newsevents/speech/kugler20250402a.htm,3460,0.9608,1.0,150,3
+2025-04-07T00:00:00,dateOnly,Kugler,Inflation Dynamics and the Phillips Curve,https://www.federalreserve.gov/newsevents/speech/kugler20250407a.htm,109,1.0,0.2,4,0
+2025-04-22T00:00:00,dateOnly,Kugler,Transmission of Monetary Policy,https://www.federalreserve.gov/newsevents/speech/kugler20250422a.htm,2794,0.6216,1.0,30,7
+2025-05-09T00:00:00,dateOnly,Kugler,Assessing Maximum Employment,https://www.federalreserve.gov/newsevents/speech/kugler20250509a.htm,2899,0.0909,1.0,12,10
+2025-05-12T00:00:00,dateOnly,Kugler,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/kugler20250512a.htm,2610,0.6667,1.0,35,7
+2025-05-20T00:00:00,dateOnly,Kugler,Commencement Remarks,https://www.federalreserve.gov/newsevents/speech/kugler20250520a.htm,2008,0.3333,0.15,2,1
+2025-05-29T00:00:00,dateOnly,Kugler,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/kugler20250529a.htm,681,0.0,0.0,0,0
+2025-06-05T00:00:00,dateOnly,Kugler,The Economic Outlook and Appropriate Monetary Policy,https://www.federalreserve.gov/newsevents/speech/kugler20250605a.htm,2620,0.7544,1.0,50,7
+2025-06-23T00:00:00,dateOnly,Kugler,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/kugler20250623a.htm,505,0.0,0.0,0,0
+2025-07-17T00:00:00,dateOnly,Kugler,A View of the Housing Market and U.S. Economic Outlook,https://www.federalreserve.gov/newsevents/speech/kugler20250717a.htm,2705,0.6279,1.0,35,8
+2025-09-22T00:00:00,dateOnly,Miran,Nonmonetary Forces and Appropriate Monetary Policy,https://www.federalreserve.gov/newsevents/speech/miran20250922a.htm,2930,1.0,1.0,32,0
+2025-11-07T00:00:00,dateOnly,Miran,A Global Stablecoin Glut: Implications for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/miran20251107a.htm,2274,-0.3333,0.3,2,4
+2025-11-19T00:00:00,dateOnly,Miran,Regulatory Dominance of the Federal Reserve’s Balance Sheet,https://www.federalreserve.gov/newsevents/speech/miran20251119a.htm,2127,1.0,0.05,1,0
+2025-12-15T00:00:00,dateOnly,Miran,The Inflation Outlook,https://www.federalreserve.gov/newsevents/speech/miran20251215a.htm,2837,0.9241,1.0,76,3
+2026-01-14T00:00:00,dateOnly,Miran,"Regulations, the Supply Side, and Monetary Policy",https://www.federalreserve.gov/newsevents/speech/miran20260114a.htm,2448,0.3043,1.0,15,8
+2026-03-26T00:00:00,dateOnly,Miran,Prospects for Shrinking the Fed’s Balance Sheet,https://www.federalreserve.gov/newsevents/speech/miran20260326a.htm,1959,-1.0,0.05,0,1
+2013-02-22T00:00:00,dateOnly,Powell,"Discussion of ""Crunch Time: Fiscal Crises and the Role of Monetary Policy""",https://www.federalreserve.gov/newsevents/speech/powell20130221a.htm,1939,0.4545,0.55,8,3
+2013-03-04T00:00:00,dateOnly,Powell,"Ending ""Too Big to Fail""",https://www.federalreserve.gov/newsevents/speech/powell20130304a.htm,3880,1.0,1.0,30,0
+2013-06-27T00:00:00,dateOnly,Powell,Thoughts on Unconventional Monetary Policy,https://www.federalreserve.gov/newsevents/speech/powell20130627a.htm,3253,0.2195,1.0,25,16
+2013-07-02T00:00:00,dateOnly,Powell,International Financial Regulatory Reform,https://www.federalreserve.gov/newsevents/speech/powell20130702a.htm,1790,0.0,0.6,6,6
+2013-10-03T00:00:00,dateOnly,Powell,Community Banking: Connecting Research and Policy,https://www.federalreserve.gov/newsevents/speech/powell20131003a.htm,3229,1.0,0.1,2,0
+2013-10-11T00:00:00,dateOnly,Powell,Communications Challenges and Quantitative Easing,https://www.federalreserve.gov/newsevents/speech/powell20131011a.htm,1032,-0.3333,0.3,2,4
+2013-11-04T00:00:00,dateOnly,Powell,Advanced Economy Monetary Policy and Emerging Market Economies,https://www.federalreserve.gov/newsevents/speech/powell20131104a.htm,4242,-0.1905,1.0,17,25
+2013-11-21T00:00:00,dateOnly,Powell,OTC Market Infrastructure Reform:  Opportunities and Challenges,https://www.federalreserve.gov/newsevents/speech/powell20131121a.htm,3035,0.5,0.2,3,1
+2014-06-06T00:00:00,dateOnly,Powell,A Conversation on Central Banking Issues,https://www.federalreserve.gov/newsevents/speech/powell20140606a.htm,820,1.0,0.35,7,0
+2014-09-04T00:00:00,dateOnly,Powell,Reforming U.S. Dollar LIBOR:  The Path Forward,https://www.federalreserve.gov/newsevents/speech/powell20140904a.htm,2933,1.0,0.05,1,0
+2014-09-23T00:00:00,dateOnly,Powell,Introductory Remarks,https://www.federalreserve.gov/newsevents/speech/powell20140923a.htm,1199,0.0,0.0,0,0
+2014-09-30T00:00:00,dateOnly,Powell,"Remarks on ""Government Debt Management at the Zero Lower Bound""",https://www.federalreserve.gov/newsevents/speech/powell20140930a.htm,759,0.0,0.0,0,0
+2014-10-20T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20141020a.htm,490,0.0,0.0,0,0
+2014-11-06T00:00:00,dateOnly,Powell,A Financial System Perspective on Central Clearing of Derivatives,https://www.federalreserve.gov/newsevents/speech/powell20141106a.htm,3161,1.0,0.05,1,0
+2014-11-14T00:00:00,dateOnly,Powell,"Monetary Policy Accommodation, Risk-Taking, and Spillovers",https://www.federalreserve.gov/newsevents/speech/powell20141114a.htm,1283,-1.0,0.2,0,4
+2015-01-20T00:00:00,dateOnly,Powell,Comments on the Fair and Effective Markets Review,https://www.federalreserve.gov/newsevents/speech/powell20150120a.htm,1582,1.0,0.05,1,0
+2015-02-04T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20150204a.htm,812,0.0,0.0,0,0
+2015-02-09T00:00:00,dateOnly,Powell,"""Audit the Fed"" and Other Proposals",https://www.federalreserve.gov/newsevents/speech/powell20150209a.htm,3414,0.5714,0.7,11,3
+2015-02-18T00:00:00,dateOnly,Powell,"Financial Institutions, Financial Markets, and Financial Stability",https://www.federalreserve.gov/newsevents/speech/powell20150218a.htm,4221,0.3333,0.15,2,1
+2015-04-08T00:00:00,dateOnly,Powell,Remarks on Monetary Policy,https://www.federalreserve.gov/newsevents/speech/powell20150408a.htm,1829,0.2273,1.0,27,17
+2015-05-14T00:00:00,dateOnly,Powell,Regulation and Supervision of Community Banks,https://www.federalreserve.gov/newsevents/speech/powell20150514a.htm,2668,0.0,0.0,0,0
+2015-06-25T00:00:00,dateOnly,Powell,Building a Safer Payment System,https://www.federalreserve.gov/newsevents/speech/powell20150625a.htm,2925,0.0,0.0,0,0
+2015-08-03T00:00:00,dateOnly,Powell,Structure and Liquidity in Treasury Markets,https://www.federalreserve.gov/newsevents/speech/powell20150803a.htm,2081,1.0,0.2,4,0
+2015-10-20T00:00:00,dateOnly,Powell,The Evolving Structure of U.S. Treasury Markets,https://www.federalreserve.gov/newsevents/speech/powell20151020a.htm,1588,0.0,0.0,0,0
+2015-11-17T00:00:00,dateOnly,Powell,Central Clearing in an Interdependent World,https://www.federalreserve.gov/newsevents/speech/powell20151117a.htm,2634,1.0,0.25,5,0
+2015-11-20T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20151120a.htm,1017,1.0,0.05,1,0
+2016-02-26T00:00:00,dateOnly,Powell,"Discussion of the paper ""Language after Liftoff: Fed Communication Away from the Zero Lower Bound""",https://www.federalreserve.gov/newsevents/speech/powell20160226a.htm,2117,0.5556,0.45,7,2
+2016-05-26T00:00:00,dateOnly,Powell,"Recent Economic Developments, the Productive Potential of the Economy, and Monetary Policy",https://www.federalreserve.gov/newsevents/speech/powell20160526a.htm,2813,0.1795,1.0,23,16
+2016-06-21T00:00:00,dateOnly,Powell,Introductory Comments,https://www.federalreserve.gov/newsevents/speech/powell20160621a.htm,734,1.0,0.05,1,0
+2016-06-28T00:00:00,dateOnly,Powell,"Recent Economic Developments, Monetary Policy Considerations and Longer-term Prospects",https://www.federalreserve.gov/newsevents/speech/powell20160628a.htm,3515,0.451,1.0,37,14
+2016-09-29T00:00:00,dateOnly,Powell,Trends in Community Bank Performance over the Past 20 Years,https://www.federalreserve.gov/newsevents/speech/powell20160929a.htm,3393,0.0,0.0,0,0
+2016-11-18T00:00:00,dateOnly,Powell,The Global Trade Slowdown and Its Implications for Emerging Asia,https://www.federalreserve.gov/newsevents/speech/powell20161118a.htm,3935,-0.7778,1.0,3,24
+2016-11-29T00:00:00,dateOnly,Powell,Recent Economic Developments and Longer-Run Challenges,https://www.federalreserve.gov/newsevents/speech/powell20161129a.htm,3087,0.3462,1.0,35,17
+2016-11-30T00:00:00,dateOnly,Powell,A View from the Fed,https://www.federalreserve.gov/newsevents/speech/powell20161130a.htm,3296,0.5,0.4,6,2
+2017-01-07T00:00:00,dateOnly,Powell,Low Interest Rates and the Financial System,https://www.federalreserve.gov/newsevents/speech/powell20170107a.htm,2185,0.7,1.0,17,3
+2017-02-22T00:00:00,dateOnly,Powell,The Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/powell20170222a.htm,3273,0.4054,1.0,26,11
+2017-03-03T00:00:00,dateOnly,Powell,"Innovation, Technology, and the Payments System",https://www.federalreserve.gov/newsevents/speech/powell20170303a.htm,2668,-1.0,0.05,0,1
+2017-03-28T00:00:00,dateOnly,Powell,America's Central Bank: The History and Structure of the Federal Reserve,https://www.federalreserve.gov/newsevents/speech/powell20170328a.htm,3193,0.5,0.2,3,1
+2017-04-05T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20170405a.htm,764,0.0,0.0,0,0
+2017-04-20T00:00:00,dateOnly,Powell,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/powell20170420a.htm,1257,-0.5,0.2,1,3
+2017-06-01T00:00:00,dateOnly,Powell,Thoughts on the Normalization of Monetary Policy,https://www.federalreserve.gov/newsevents/speech/powell20170601a.htm,2551,0.3469,1.0,33,16
+2017-06-23T00:00:00,dateOnly,Powell,Central Clearing and Liquidity,https://www.federalreserve.gov/newsevents/speech/powell20170623a.htm,3765,1.0,0.1,2,0
+2017-06-26T00:00:00,dateOnly,Powell,Remarks,https://www.federalreserve.gov/newsevents/speech/powell20170626a.htm,901,1.0,0.15,3,0
+2017-07-06T00:00:00,dateOnly,Powell,The Case for Housing Finance Reform,https://www.federalreserve.gov/newsevents/speech/powell20170706a.htm,2926,0.0,0.1,1,1
+2017-08-30T00:00:00,dateOnly,Powell,The Role of Boards at Large Financial Firms,https://www.federalreserve.gov/newsevents/speech/powell20170830a.htm,1553,1.0,0.5,10,0
+2017-10-05T00:00:00,dateOnly,Powell,Treasury Markets and the TMPG,https://www.federalreserve.gov/newsevents/speech/powell20171005a.htm,1308,1.0,0.1,2,0
+2017-10-12T00:00:00,dateOnly,Powell,Prospects for Emerging Market Economies in a Normalizing Global Economy,https://www.federalreserve.gov/newsevents/speech/powell20171012a.htm,3406,-0.5294,0.85,4,13
+2017-10-18T00:00:00,dateOnly,Powell,Financial Innovation: A World in Transition,https://www.federalreserve.gov/newsevents/speech/powell20171018a.htm,2805,0.0,0.0,0,0
+2017-11-02T00:00:00,dateOnly,Powell,Introductory Remarks,https://www.federalreserve.gov/newsevents/speech/powell20171102a.htm,1877,0.0,0.0,0,0
+2018-02-13T00:00:00,dateOnly,Powell,Remarks at the Ceremonial Swearing-in,https://www.federalreserve.gov/newsevents/speech/powell20180213a.htm,686,0.5,0.2,3,1
+2018-04-06T00:00:00,dateOnly,Powell,The Outlook for the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/powell20180406a.htm,3651,0.3125,1.0,42,22
+2018-05-08T00:00:00,dateOnly,Powell,Monetary Policy Influences on Global Financial Conditions and International Capital Flows,https://www.federalreserve.gov/newsevents/speech/powell20180508a.htm,1885,-0.6364,0.55,2,9
+2018-05-25T00:00:00,dateOnly,Powell,Financial Stability and Central Bank Transparency,https://www.federalreserve.gov/newsevents/speech/powell20180525a.htm,1882,1.0,0.25,5,0
+2018-06-20T00:00:00,dateOnly,Powell,Monetary Policy at a Time of Uncertainty and Tight Labor Markets,https://www.federalreserve.gov/newsevents/speech/powell20180620a.htm,1374,0.8182,1.0,30,3
+2018-08-24T00:00:00,dateOnly,Powell,Monetary Policy in a Changing Economy,https://www.federalreserve.gov/newsevents/speech/powell20180824a.htm,4348,0.6809,1.0,79,15
+2018-09-27T00:00:00,dateOnly,Powell,Brief Remarks on the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/powell20180927a.htm,517,0.0,0.2,2,2
+2018-10-02T00:00:00,dateOnly,Powell,Monetary Policy and Risk Management at a Time of Low Inflation and Low Unemployment,https://www.federalreserve.gov/newsevents/speech/powell20181002a.htm,3776,0.7463,1.0,117,17
+2018-11-28T00:00:00,dateOnly,Powell,The Federal Reserve's Framework for Monitoring Financial Stability,https://www.federalreserve.gov/newsevents/speech/powell20181128a.htm,3629,0.3636,1.0,15,7
+2018-12-03T00:00:00,dateOnly,Powell,Celebrating Excellence in Community Development,https://www.federalreserve.gov/newsevents/speech/powell20181203a.htm,803,1.0,0.2,4,0
+2018-12-06T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20181206a.htm,1121,0.0,0.1,1,1
+2019-02-06T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20190206a.htm,928,0.0,0.0,0,0
+2019-02-12T00:00:00,dateOnly,Powell,Encouraging Economic Development in High-Poverty Rural Communities,https://www.federalreserve.gov/newsevents/speech/powell20190212a.htm,2072,1.0,0.15,3,0
+2019-02-28T00:00:00,dateOnly,Powell,Recent Economic Developments and Longer-Term Challenges,https://www.federalreserve.gov/newsevents/speech/powell20190228b.htm,2361,0.2941,0.85,11,6
+2019-03-08T00:00:00,dateOnly,Powell,Monetary Policy: Normalization and the Road Ahead,https://www.federalreserve.gov/newsevents/speech/powell20190308a.htm,3861,0.1351,1.0,21,16
+2019-03-11T00:00:00,dateOnly,Powell,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/powell20190311a.htm,632,0.0,0.0,0,0
+2019-05-09T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20190509a.htm,733,0.0,0.0,0,0
+2019-05-20T00:00:00,dateOnly,Powell,Business Debt and Our Dynamic Financial System,https://www.federalreserve.gov/newsevents/speech/powell20190520a.htm,3241,0.1111,0.45,5,4
+2019-06-04T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20190604a.htm,2583,0.6774,1.0,26,5
+2019-06-25T00:00:00,dateOnly,Powell,Economic Outlook and Monetary Policy Review,https://www.federalreserve.gov/newsevents/speech/powell20190625a.htm,1361,0.0,0.5,5,5
+2019-07-09T00:00:00,dateOnly,Powell,Welcoming Remarks (via prerecorded video),https://www.federalreserve.gov/newsevents/speech/powell20190709a.htm,610,1.0,0.05,1,0
+2019-07-16T00:00:00,dateOnly,Powell,Monetary Policy in the Post-Crisis Era,https://www.federalreserve.gov/newsevents/speech/powell20190716a.htm,2185,0.7692,1.0,23,3
+2019-08-23T00:00:00,dateOnly,Powell,Challenges for Monetary Policy,https://www.federalreserve.gov/newsevents/speech/powell20190823a.htm,3541,0.6667,1.0,50,10
+2019-10-04T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20191004a.htm,822,0.7778,0.45,8,1
+2019-10-07T00:00:00,dateOnly,Powell,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/powell20191007a.htm,732,1.0,0.15,3,0
+2019-10-08T00:00:00,dateOnly,Powell,Data-Dependent Monetary Policy in an Evolving Economy,https://www.federalreserve.gov/newsevents/speech/powell20191008a.htm,3729,0.28,1.0,16,9
+2019-10-09T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20191009a.htm,684,0.7778,0.45,8,1
+2019-11-25T00:00:00,dateOnly,Powell,Building on the Gains from the Long Expansion,https://www.federalreserve.gov/newsevents/speech/powell20191125a.htm,2308,0.8462,1.0,36,3
+2020-04-09T00:00:00,dateOnly,Powell,COVID-19 and the Economy,https://www.federalreserve.gov/newsevents/speech/powell20200409a.htm,936,0.0,0.0,0,0
+2020-05-13T00:00:00,dateOnly,Powell,Current Economic Issues,https://www.federalreserve.gov/newsevents/speech/powell20200513a.htm,1421,0.6,0.25,4,1
+2020-05-21T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20200521a.htm,513,0.0,0.0,0,0
+2020-06-19T00:00:00,dateOnly,Powell,Introductory Comments,https://www.federalreserve.gov/newsevents/speech/powell20200619a.htm,536,0.0,0.0,0,0
+2020-08-27T00:00:00,dateOnly,Powell,New Economic Challenges and the Fed's Monetary Policy Review,https://www.federalreserve.gov/newsevents/speech/powell20200827a.htm,4208,0.7907,1.0,77,9
+2020-10-06T00:00:00,dateOnly,Powell,Recent Economic Developments and the Challenges Ahead,https://www.federalreserve.gov/newsevents/speech/powell20201006a.htm,2085,0.4667,0.75,11,4
+2021-02-10T00:00:00,dateOnly,Powell,Getting Back to a Strong Labor Market,https://www.federalreserve.gov/newsevents/speech/powell20210210a.htm,2310,0.7931,1.0,26,3
+2021-03-18T00:00:00,dateOnly,Powell,Closing Remarks,https://www.federalreserve.gov/newsevents/speech/powell20210318a.htm,752,0.0,0.0,0,0
+2021-05-03T00:00:00,dateOnly,Powell,Community Development,https://www.federalreserve.gov/newsevents/speech/powell20210503a.htm,1139,1.0,0.1,2,0
+2021-08-17T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20210817a.htm,657,1.0,0.05,1,0
+2021-08-27T00:00:00,dateOnly,Powell,Monetary Policy in the Time of COVID,https://www.federalreserve.gov/newsevents/speech/powell20210827a.htm,3139,0.8495,1.0,86,7
+2021-09-24T00:00:00,dateOnly,Powell,Introductory Remarks,https://www.federalreserve.gov/newsevents/speech/powell20210924a.htm,408,0.0,0.0,0,0
+2021-11-08T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20211108a.htm,639,0.0,0.0,0,0
+2021-11-09T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20211109a.htm,1028,1.0,0.15,3,0
+2021-11-29T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20211129a.htm,483,0.0,0.0,0,0
+2022-03-21T00:00:00,dateOnly,Powell,Restoring Price Stability,https://www.federalreserve.gov/newsevents/speech/powell20220321a.htm,2522,0.88,1.0,47,3
+2022-05-24T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20220524a.htm,640,1.0,0.05,1,0
+2022-06-17T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20220617a.htm,855,1.0,0.1,2,0
+2022-08-26T00:00:00,dateOnly,Powell,Monetary Policy and Price Stability,https://www.federalreserve.gov/newsevents/speech/powell20220826a.htm,1301,0.873,1.0,59,4
+2022-09-28T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20220928a.htm,443,1.0,0.05,1,0
+2022-11-30T00:00:00,dateOnly,Powell,Inflation and the Labor Market,https://www.federalreserve.gov/newsevents/speech/powell20221130a.htm,2607,0.8696,1.0,86,6
+2023-01-10T00:00:00,dateOnly,Powell,"Panel on ""Central Bank Independence and the Mandate—Evolving Views""",https://www.federalreserve.gov/newsevents/speech/powell20230110a.htm,819,1.0,0.2,4,0
+2023-06-29T00:00:00,dateOnly,Powell,Financial Stability and Economic Developments,https://www.federalreserve.gov/newsevents/speech/powell20230629a.htm,1630,0.75,1.0,28,4
+2023-08-25T00:00:00,dateOnly,Powell,Inflation:  Progress and the Path Ahead,https://www.federalreserve.gov/newsevents/speech/powell20230825a.htm,2092,0.7831,1.0,74,9
+2023-09-28T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20230928a.htm,732,0.0,0.0,0,0
+2023-10-19T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20231019a.htm,980,0.7143,1.0,42,7
+2023-10-25T00:00:00,dateOnly,Powell,Introductory Remarks,https://www.federalreserve.gov/newsevents/speech/powell20231025a.htm,853,0.0,0.0,0,0
+2023-11-08T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20231108a.htm,878,1.0,0.05,1,0
+2023-11-09T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20231109a.htm,1642,0.8246,1.0,52,5
+2023-12-01T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20231201a.htm,1248,0.6842,1.0,32,6
+2024-04-03T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20240403a.htm,1340,0.6842,0.95,16,3
+2024-05-19T00:00:00,dateOnly,Powell,Georgetown University Law Center Commencement Address,https://www.federalreserve.gov/newsevents/speech/powell20240519a.htm,1818,1.0,0.1,2,0
+2024-08-23T00:00:00,dateOnly,Powell,Review and Outlook,https://www.federalreserve.gov/newsevents/speech/powell20240823a.htm,2919,0.6762,1.0,88,17
+2024-09-26T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20240926a.htm,439,1.0,0.05,1,0
+2024-09-30T00:00:00,dateOnly,Powell,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/powell20240930a.htm,880,0.5385,1.0,20,6
+2024-11-14T00:00:00,dateOnly,Powell,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/powell20241114a.htm,971,0.4615,1.0,19,7
+2025-03-07T00:00:00,dateOnly,Powell,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/powell20250307a.htm,938,0.7895,0.95,17,2
+2025-04-04T00:00:00,dateOnly,Powell,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/powell20250404a.htm,911,0.913,1.0,22,1
+2025-04-16T00:00:00,dateOnly,Powell,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/powell20250416a.htm,851,0.8182,1.0,20,2
+2025-05-15T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20250515a.htm,1892,0.7895,1.0,34,4
+2025-05-25T00:00:00,dateOnly,Powell,Baccalaureate Remarks,https://www.federalreserve.gov/newsevents/speech/powell20250525a.htm,1690,1.0,0.05,1,0
+2025-06-02T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20250602a.htm,1254,1.0,0.1,2,0
+2025-07-22T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20250722a.htm,427,0.0,0.0,0,0
+2025-08-22T00:00:00,dateOnly,Powell,Monetary Policy and the Fed’s Framework Review,https://www.federalreserve.gov/newsevents/speech/powell20250822a.htm,3202,0.7317,1.0,71,11
+2025-09-23T00:00:00,dateOnly,Powell,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/powell20250923a.htm,1182,0.6,1.0,20,5
+2025-10-09T00:00:00,dateOnly,Powell,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/powell20251009a.htm,285,0.0,0.0,0,0
+2025-10-14T00:00:00,dateOnly,Powell,Understanding the Fed’s Balance Sheet,https://www.federalreserve.gov/newsevents/speech/powell20251014a.htm,2556,0.4074,1.0,19,8
+2025-12-01T00:00:00,dateOnly,Powell,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/powell20251201a.htm,637,0.0,0.0,0,0
+2026-01-11T00:00:00,dateOnly,Powell,Statement from Federal Reserve Chair Jerome H. Powell,https://www.federalreserve.gov/newsevents/speech/powell20260111a.htm,334,1.0,0.1,2,0
+2026-03-21T00:00:00,dateOnly,Powell,Acceptance Remarks,https://www.federalreserve.gov/newsevents/speech/powell20260321a.htm,460,1.0,0.35,7,0
+2026-05-31T00:00:00,dateOnly,Powell,Acceptance Remarks,https://www.federalreserve.gov/newsevents/speech/powell20260531a.htm,1080,-1.0,0.05,0,1
+2017-11-30T00:00:00,dateOnly,Quarles,Thoughts on Prudent Innovation in the Payment System,https://www.federalreserve.gov/newsevents/speech/quarles20171130a.htm,2845,0.7143,0.35,6,1
+2018-01-19T00:00:00,dateOnly,Quarles,Early Observations on Improving the Effectiveness of Post-Crisis Regulation,https://www.federalreserve.gov/newsevents/speech/quarles20180119a.htm,2573,1.0,0.2,4,0
+2018-02-22T00:00:00,dateOnly,Quarles,The U.S. Economy after the Global Financial Crisis,https://www.federalreserve.gov/newsevents/speech/quarles20180222a.htm,1141,-0.1429,0.7,6,8
+2018-02-26T00:00:00,dateOnly,Quarles,An Assessment of the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/quarles20180226a.htm,3548,0.1176,1.0,19,15
+2018-02-26T00:00:00,dateOnly,Quarles,Brief Thoughts on the Financial Regulatory System and Cybersecurity,https://www.federalreserve.gov/newsevents/speech/quarles20180226b.htm,809,1.0,0.1,2,0
+2018-03-05T00:00:00,dateOnly,Quarles,The Federal Reserve’s Regulatory Agenda for Foreign Banking Organizations: What Lies Ahead for Enhanced Prudential Standards and the Volcker Rule,https://www.federalreserve.gov/newsevents/speech/quarles20180305a.htm,2997,1.0,0.3,6,0
+2018-03-26T00:00:00,dateOnly,Quarles,The Roles of Consumer Protection and Small Business Access to Credit in Financial Inclusion,https://www.federalreserve.gov/newsevents/speech/quarles20180326a.htm,3004,0.3333,0.15,2,1
+2018-05-04T00:00:00,dateOnly,Quarles,Liquidity Regulation and the Size of the Fed's Balance Sheet,https://www.federalreserve.gov/newsevents/speech/quarles20180504a.htm,4016,-0.3333,0.45,3,6
+2018-05-16T00:00:00,dateOnly,Quarles,Trust Everyone--But Brand Your Cattle: Finding the Right Balance in Cross-Border Resolution,https://www.federalreserve.gov/newsevents/speech/quarles20180516a.htm,2565,1.0,0.8,16,0
+2018-06-27T00:00:00,dateOnly,Quarles,America's Vital Interest in Global Efforts to Promote Financial Stability,https://www.federalreserve.gov/newsevents/speech/quarles20180627a.htm,3041,1.0,0.1,2,0
+2018-07-18T00:00:00,dateOnly,Quarles,Getting It Right: Factors for Tailoring Supervision and Regulation of Large Financial Institutions,https://www.federalreserve.gov/newsevents/speech/quarles20180718a.htm,2647,1.0,0.4,8,0
+2018-07-19T00:00:00,dateOnly,Quarles,Introductory Remarks,https://www.federalreserve.gov/newsevents/speech/quarles20180719a.htm,1750,1.0,0.05,1,0
+2018-10-04T00:00:00,dateOnly,Quarles,Trends in Urban and Rural Community Banks,https://www.federalreserve.gov/newsevents/speech/quarles20181004a.htm,3203,0.0,0.0,0,0
+2018-10-18T00:00:00,dateOnly,Quarles,Don’t Chase the Needles: An Optimistic Assessment of the Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/quarles20181018a.htm,2610,0.3793,1.0,40,18
+2018-11-09T00:00:00,dateOnly,Quarles,A New Chapter in Stress Testing,https://www.federalreserve.gov/newsevents/speech/quarles20181109a.htm,3369,1.0,1.0,36,0
+2018-11-16T00:00:00,dateOnly,Quarles,Beginning Stress Testing’s New Chapter,https://www.federalreserve.gov/newsevents/speech/quarles20181116a.htm,1554,1.0,0.45,9,0
+2018-12-05T00:00:00,dateOnly,Quarles,Banks as Vital Infrastructure for Rural Communities of the West,https://www.federalreserve.gov/newsevents/speech/quarles20181205a.htm,3230,0.0,0.1,1,1
+2019-01-09T00:00:00,dateOnly,Quarles,Insurance Supervision and International Engagement,https://www.federalreserve.gov/newsevents/speech/quarles20190109a.htm,2704,1.0,0.3,6,0
+2019-02-06T00:00:00,dateOnly,Quarles,Inviting Participation: The Public's Role in Stress Testing's Next Chapter,https://www.federalreserve.gov/newsevents/speech/quarles20190206a.htm,1282,1.0,0.05,1,0
+2019-02-10T00:00:00,dateOnly,Quarles,Ideas of Order: Charting a Course for the Financial Stability Board,https://www.federalreserve.gov/newsevents/speech/quarles20190210a.htm,2554,0.5,0.4,6,2
+2019-02-22T00:00:00,dateOnly,Quarles,The Future of the Federal Reserve's Balance Sheet,https://www.federalreserve.gov/newsevents/speech/quarles20190222a.htm,1468,0.0,0.3,3,3
+2019-03-28T00:00:00,dateOnly,Quarles,The Financial Stability Board in 2019,https://www.federalreserve.gov/newsevents/speech/quarles20190328a.htm,3587,0.75,0.8,14,2
+2019-03-29T00:00:00,dateOnly,Quarles,Frameworks for the Countercyclical Capital Buffer,https://www.federalreserve.gov/newsevents/speech/quarles20190329a.htm,3417,0.5556,1.0,28,8
+2019-04-02T00:00:00,dateOnly,Quarles,The Financial Stability Board: Beyond the Fog of Battle,https://www.federalreserve.gov/newsevents/speech/quarles20190402a.htm,1902,1.0,0.35,7,0
+2019-04-10T00:00:00,dateOnly,Quarles,Progress on the Transition to Risk-Free Rates,https://www.federalreserve.gov/newsevents/speech/quarles20190410a.htm,744,0.0,0.0,0,0
+2019-05-30T00:00:00,dateOnly,Quarles,Monetary Policy and Financial Stability,https://www.federalreserve.gov/newsevents/speech/quarles20190530a.htm,1997,0.5,1.0,18,6
+2019-06-03T00:00:00,dateOnly,Quarles,The Next Stage in the LIBOR Transition (via prerecorded video),https://www.federalreserve.gov/newsevents/speech/quarles20190603a.htm,1294,0.0,0.0,0,0
+2019-07-09T00:00:00,dateOnly,Quarles,Stress Testing: A Decade of Continuity and Change,https://www.federalreserve.gov/newsevents/speech/quarles20190709a.htm,3340,1.0,0.35,7,0
+2019-08-20T00:00:00,dateOnly,Quarles,A Decade of Building Stronger Communities,https://www.federalreserve.gov/newsevents/speech/quarles20190820a.htm,1031,0.0,0.0,0,0
+2019-09-05T00:00:00,dateOnly,Quarles,Refining the Stress Capital Buffer,https://www.federalreserve.gov/newsevents/speech/quarles20190905a.htm,3166,0.8182,0.55,10,1
+2019-09-26T00:00:00,dateOnly,Quarles,Government of Union: Achieving Certainty in Cross-Border Finance,https://www.federalreserve.gov/newsevents/speech/quarles20190926a.htm,1613,0.6,0.25,4,1
+2019-09-27T00:00:00,dateOnly,Quarles,Law and Macroeconomics: The Global Evolution of Macroprudential Regulation,https://www.federalreserve.gov/newsevents/speech/quarles20190927a.htm,3162,0.3333,0.15,2,1
+2019-10-03T00:00:00,dateOnly,Quarles,The Financial Stability Board at 10 Years—Looking Back and Looking Ahead,https://www.federalreserve.gov/newsevents/speech/quarles20191003a.htm,3221,0.1429,0.35,4,3
+2019-11-01T00:00:00,dateOnly,Quarles,Friedrich Hayek and the Price System,https://www.federalreserve.gov/newsevents/speech/quarles20191101a.htm,4119,0.6667,0.9,15,3
+2019-11-14T00:00:00,dateOnly,Quarles,Brief Remarks (via pre-recorded video),https://www.federalreserve.gov/newsevents/speech/quarles20191114a.htm,1114,1.0,0.1,2,0
+2020-01-17T00:00:00,dateOnly,Quarles,"Spontaneity and Order: Transparency, Accountability, and Fairness in Bank Supervision",https://www.federalreserve.gov/newsevents/speech/quarles20200117a.htm,4305,1.0,0.45,9,0
+2020-02-06T00:00:00,dateOnly,Quarles,"The Economic Outlook, Monetary Policy, and the Demand for Reserves",https://www.federalreserve.gov/newsevents/speech/quarles20200206a.htm,3711,0.3333,1.0,16,8
+2020-02-11T00:00:00,dateOnly,Quarles,"Spontaneity and Order:  Transparency, Accountability, and Fairness in Bank Supervision",https://www.federalreserve.gov/newsevents/speech/quarles20200211a.htm,2595,1.0,0.05,1,0
+2020-06-19T00:00:00,dateOnly,Quarles,The Adaptability of Stress Testing,https://www.federalreserve.gov/newsevents/speech/quarles20200619a.htm,2313,-0.1111,0.45,4,5
+2020-07-07T00:00:00,dateOnly,Quarles,Global in Life and Orderly in Death: Post-Crisis Reforms and the Too-Big-to-Fail Question,https://www.federalreserve.gov/newsevents/speech/quarles20200707a.htm,1997,1.0,0.25,5,0
+2020-09-23T00:00:00,dateOnly,Quarles,Optimism in the Time of COVID,https://www.federalreserve.gov/newsevents/speech/quarles20200923a.htm,3215,0.68,1.0,42,8
+2020-10-14T00:00:00,dateOnly,Quarles,Remarks at the Hoover Institution,https://www.federalreserve.gov/newsevents/speech/quarles20201014a.htm,2009,0.5,0.4,6,2
+2020-10-15T00:00:00,dateOnly,Quarles,What Happened? What Have We Learned From It? Lessons from COVID-19 Stress on the Financial System,https://www.federalreserve.gov/newsevents/speech/quarles20201015a.htm,2985,0.0,0.7,7,7
+2020-10-20T00:00:00,dateOnly,Quarles,The Financial Stability Board’s Roadmap for Addressing NBFI Vulnerabilities,https://www.federalreserve.gov/newsevents/speech/quarles20201020a.htm,2572,0.6,0.25,4,1
+2020-12-11T00:00:00,dateOnly,Quarles,The Eye of Providence: Thoughts on the Evolution of Bank Supervision,https://www.federalreserve.gov/newsevents/speech/quarles20201211a.htm,4664,0.8462,1.0,24,2
+2021-02-25T00:00:00,dateOnly,Quarles,Themistocles and the Mathematicians: The Role of Stress Testing,https://www.federalreserve.gov/newsevents/speech/quarles20210225a.htm,2773,-0.6,0.25,1,4
+2021-03-22T00:00:00,dateOnly,Quarles,Keynote Remarks,https://www.federalreserve.gov/newsevents/speech/quarles20210322a.htm,1707,0.0,0.0,0,0
+2021-03-30T00:00:00,dateOnly,Quarles,"The FSB in 2021:  Addressing Financial Stability Challenges in an Age of Interconnectedness, Innovation, and Change",https://www.federalreserve.gov/newsevents/speech/quarles20210330a.htm,2762,1.0,0.3,6,0
+2021-05-26T00:00:00,dateOnly,Quarles,Remarks,https://www.federalreserve.gov/newsevents/speech/quarles20210526a.htm,2170,-1.0,0.05,0,1
+2021-05-26T00:00:00,dateOnly,Quarles,The Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/quarles20210526b.htm,3187,0.4035,1.0,40,17
+2021-06-03T00:00:00,dateOnly,Quarles,"Jet Flight, Mail Bags, and Banking Regulation",https://www.federalreserve.gov/newsevents/speech/quarles20210603a.htm,3622,1.0,0.4,8,0
+2021-06-28T00:00:00,dateOnly,Quarles,Parachute Pants and Central Bank Money,https://www.federalreserve.gov/newsevents/speech/quarles20210628a.htm,3276,-1.0,0.1,0,2
+2021-07-11T00:00:00,dateOnly,Quarles,Disclosures and Data: Building Strong Foundations for Addressing Climate-Related Financial Risks,https://www.federalreserve.gov/newsevents/speech/quarles20210711a.htm,1500,1.0,0.1,2,0
+2021-10-05T00:00:00,dateOnly,Quarles,Goodbye to All That: The End of LIBOR,https://www.federalreserve.gov/newsevents/speech/quarles20211005a.htm,1943,0.0,0.0,0,0
+2021-10-18T00:00:00,dateOnly,Quarles,Financial Stability and Coordination in Times of Crisis,https://www.federalreserve.gov/newsevents/speech/quarles20211018a.htm,2944,1.0,0.7,14,0
+2021-10-20T00:00:00,dateOnly,Quarles,How Long is Too Long?  How High is Too High?: Managing Recent Inflation Developments  within the FOMC’s Monetary Policy Framework,https://www.federalreserve.gov/newsevents/speech/quarles20211020a.htm,3384,0.7374,1.0,86,13
+2021-12-02T00:00:00,dateOnly,Quarles,Between the Hither and the Farther Shore: Thoughts on Unfinished Business,https://www.federalreserve.gov/newsevents/speech/quarles20211202a.htm,6046,0.7778,0.9,16,2
+2011-02-11T00:00:00,dateOnly,Raskin,Putting the Low Road Behind Us,https://www.federalreserve.gov/newsevents/speech/raskin20110211a.htm,3344,-0.5,0.2,1,3
+2011-04-07T00:00:00,dateOnly,Raskin,Community Bankers and Supervisors: Seeking Balance,https://www.federalreserve.gov/newsevents/speech/raskin20110407a.htm,3662,1.0,0.25,5,0
+2011-06-29T00:00:00,dateOnly,Raskin,Economic and Financial Inclusion in 2011: What it Means for Americans and our Economic Recovery,https://www.federalreserve.gov/newsevents/speech/raskin20110629a.htm,2916,0.3333,0.15,2,1
+2011-09-26T00:00:00,dateOnly,Raskin,Monetary Policy and Job Creation,https://www.federalreserve.gov/newsevents/speech/raskin20110926a.htm,3420,-0.037,1.0,13,14
+2011-10-04T00:00:00,dateOnly,Raskin,Legal Opportunities and Challenges in Crafting a Foreclosure Response,https://www.federalreserve.gov/newsevents/speech/raskin20111004a.htm,3597,-1.0,0.2,0,4
+2012-01-06T00:00:00,dateOnly,Raskin,Community Bank Examination and Supervision amid Economic Recovery,https://www.federalreserve.gov/newsevents/speech/raskin20120106a.htm,4295,-0.6667,0.6,2,10
+2012-01-07T00:00:00,dateOnly,Raskin,Creating and Implementing an Enforcement Response to the Foreclosure Crisis,https://www.federalreserve.gov/newsevents/speech/raskin20120107a.htm,2448,0.3333,0.15,2,1
+2012-03-01T00:00:00,dateOnly,Raskin,Accommodative Monetary Policy and Its Effects on Savers,https://www.federalreserve.gov/newsevents/speech/raskin20120301a.htm,2698,0.2727,1.0,21,12
+2012-04-12T00:00:00,dateOnly,Raskin,Downturns and Recoveries: What the Economies in Los Angeles and the United States Tell Us,https://www.federalreserve.gov/newsevents/speech/raskin20120411a.htm,3368,0.0,0.5,5,5
+2012-07-23T00:00:00,dateOnly,Raskin,How Well Is Our Financial System Serving Us? Working Together to Find the High Road,https://www.federalreserve.gov/newsevents/speech/raskin20120723a.htm,3498,0.0,0.0,0,0
+2013-02-28T00:00:00,dateOnly,Raskin,Reflections on Reputation and its Consequences,https://www.federalreserve.gov/newsevents/speech/raskin20130228a.htm,3808,0.0,0.0,0,0
+2013-04-18T00:00:00,dateOnly,Raskin,Aspects of Inequality in the Recent Business Cycle,https://www.federalreserve.gov/newsevents/speech/raskin20130418a.htm,4327,-0.1429,0.7,6,8
+2013-05-16T00:00:00,dateOnly,Raskin,Prospects for a Stronger Recovery,https://www.federalreserve.gov/newsevents/speech/raskin20130516a.htm,3328,0.0256,1.0,20,19
+2013-06-06T00:00:00,dateOnly,Raskin,Let's Move Forward: The Case for Timely Implementation of Revised Capital Rules,https://www.federalreserve.gov/newsevents/speech/raskin20130606a.htm,3479,-1.0,0.1,0,2
+2013-07-17T00:00:00,dateOnly,Raskin,Beyond Capital: The Case for a Harmonized Response to Asset Bubbles,https://www.federalreserve.gov/newsevents/speech/raskin20130717a.htm,4136,0.6842,0.95,16,3
+2012-10-11T00:00:00,dateOnly,Stein,Evaluating Large-Scale Asset Purchases,https://www.federalreserve.gov/newsevents/speech/stein20121011a.htm,5226,0.6,0.75,12,3
+2012-11-30T00:00:00,dateOnly,Stein,Large-Scale Asset Purchases,https://www.federalreserve.gov/newsevents/speech/stein20121130a.htm,1755,0.25,0.4,5,3
+2012-12-17T00:00:00,dateOnly,Stein,Dollar Funding and Global Banks,https://www.federalreserve.gov/newsevents/speech/stein20121217a.htm,1493,-0.2,0.25,2,3
+2013-02-07T00:00:00,dateOnly,Stein,"Overheating in Credit Markets: Origins, Measurement, and Policy Responses",https://www.federalreserve.gov/newsevents/speech/stein20130207a.htm,5881,0.7143,1.0,18,3
+2013-04-17T00:00:00,dateOnly,Stein,Regulating Large Financial Institutions,https://www.federalreserve.gov/newsevents/speech/stein20130417a.htm,2638,1.0,0.05,1,0
+2013-04-19T00:00:00,dateOnly,Stein,Liquidity Regulation and Central Banking,https://www.federalreserve.gov/newsevents/speech/stein20130419a.htm,4477,0.0,0.2,2,2
+2013-06-28T00:00:00,dateOnly,Stein,Comments on Monetary Policy,https://www.federalreserve.gov/newsevents/speech/stein20130628a.htm,1898,0.3333,0.15,2,1
+2013-09-26T00:00:00,dateOnly,Stein,Yield-Oriented Investors and the Monetary Transmission Mechanism,https://www.federalreserve.gov/newsevents/speech/stein20130926a.htm,2577,-0.0909,0.55,5,6
+2013-10-04T00:00:00,dateOnly,Stein,The Fire-Sales Problem and Securities Financing Transactions,https://www.federalreserve.gov/newsevents/speech/stein20131004a.htm,4170,0.9,1.0,19,1
+2013-10-18T00:00:00,dateOnly,Stein,"Lean, Clean, and In-Between",https://www.federalreserve.gov/newsevents/speech/stein20131018a.htm,1743,0.6667,0.3,5,1
+2013-11-07T00:00:00,dateOnly,Stein,The Fire-Sales Problem and Securities Financing Transactions,https://www.federalreserve.gov/newsevents/speech/stein20131107a.htm,4197,0.9,1.0,19,1
+2014-01-03T00:00:00,dateOnly,Stein,Banks as Patient Debt Investors,https://www.federalreserve.gov/newsevents/speech/stein20140103a.htm,5073,1.0,0.35,7,0
+2014-02-28T00:00:00,dateOnly,Stein,"Comments on ""Market Tantrums and Monetary Policy""",https://www.federalreserve.gov/newsevents/speech/stein20140228a.htm,2669,-0.3333,0.6,4,8
+2014-03-21T00:00:00,dateOnly,Stein,Incorporating Financial Stability Considerations into a Monetary Policy Framework,https://www.federalreserve.gov/newsevents/speech/stein20140321a.htm,4548,0.12,1.0,14,11
+2014-03-24T00:00:00,dateOnly,Stein,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/stein20140324a.htm,809,0.0,0.0,0,0
+2014-05-06T00:00:00,dateOnly,Stein,Challenges for Monetary Policy Communication,https://www.federalreserve.gov/newsevents/speech/stein20140506a.htm,3008,-0.1667,0.6,5,7
+2011-03-31T00:00:00,dateOnly,Tarullo,Regulating Systemic Risk,https://www.federalreserve.gov/newsevents/speech/tarullo20110331a.htm,3730,1.0,1.0,20,0
+2011-06-03T00:00:00,dateOnly,Tarullo,Regulating Systemically Important Financial Firms,https://www.federalreserve.gov/newsevents/speech/tarullo20110603a.htm,3996,1.0,0.7,14,0
+2011-09-15T00:00:00,dateOnly,Tarullo,Industrial Organization and Systemic Risk: An Agenda for Further Research,https://www.federalreserve.gov/newsevents/speech/tarullo20110915a.htm,3519,0.8571,0.7,13,1
+2011-10-20T00:00:00,dateOnly,Tarullo,"Unemployment, the Labor Market, and the Economy",https://www.federalreserve.gov/newsevents/speech/tarullo20111020a.htm,5518,0.3333,0.75,10,5
+2011-11-04T00:00:00,dateOnly,Tarullo,The International Agenda for Financial Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20111104a.htm,3902,1.0,0.3,6,0
+2011-11-09T00:00:00,dateOnly,Tarullo,The Evolution of Capital Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20111109a.htm,4200,1.0,1.0,20,0
+2012-04-10T00:00:00,dateOnly,Tarullo,Developing Tools for Dynamic Capital Supervision,https://www.federalreserve.gov/newsevents/speech/tarullo20120410a.htm,3475,1.0,0.75,15,0
+2012-05-02T00:00:00,dateOnly,Tarullo,Regulatory Reform since the Financial Crisis,https://www.federalreserve.gov/newsevents/speech/tarullo20120502a.htm,3314,0.8824,0.85,16,1
+2012-06-12T00:00:00,dateOnly,Tarullo,Shadow Banking After the Financial Crisis,https://www.federalreserve.gov/newsevents/speech/tarullo20120612a.htm,3804,1.0,0.05,1,0
+2012-10-10T00:00:00,dateOnly,Tarullo,Financial Stability Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20121010a.htm,8473,1.0,1.0,48,0
+2012-11-28T00:00:00,dateOnly,Tarullo,Regulation of Foreign Banking Organizations,https://www.federalreserve.gov/newsevents/speech/tarullo20121128a.htm,4287,1.0,0.25,5,0
+2012-12-04T00:00:00,dateOnly,Tarullo,Industry Structure and Systemic Risk Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20121204a.htm,3585,1.0,1.0,22,0
+2013-02-22T00:00:00,dateOnly,Tarullo,International Cooperation in Financial Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20130222a.htm,4747,1.0,0.5,10,0
+2013-05-03T00:00:00,dateOnly,Tarullo,Evaluating Progress in Regulatory Reforms to Promote Financial Stability,https://www.federalreserve.gov/newsevents/speech/tarullo20130503a.htm,5470,1.0,1.0,20,0
+2013-09-20T00:00:00,dateOnly,Tarullo,Macroprudential Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20130920a.htm,6346,0.8,1.0,18,2
+2013-10-18T00:00:00,dateOnly,Tarullo,Toward Building a More Effective Resolution Regime: Progress and Challenges,https://www.federalreserve.gov/newsevents/speech/tarullo20131018a.htm,4717,0.9583,1.0,47,1
+2013-11-22T00:00:00,dateOnly,Tarullo,Shadow Banking and Systemic Risk Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20131122a.htm,5002,1.0,0.5,10,0
+2014-02-25T00:00:00,dateOnly,Tarullo,Monetary Policy and Financial Stability,https://www.federalreserve.gov/newsevents/speech/tarullo20140225a.htm,4383,0.1304,1.0,13,10
+2014-03-27T00:00:00,dateOnly,Tarullo,Regulating Large Foreign Banking Organizations,https://www.federalreserve.gov/newsevents/speech/tarullo20140327a.htm,5723,1.0,0.2,4,0
+2014-04-09T00:00:00,dateOnly,Tarullo,Longer-Term Challenges for the American Economy,https://www.federalreserve.gov/newsevents/speech/tarullo20140409a.htm,3969,0.2,1.0,12,8
+2014-05-08T00:00:00,dateOnly,Tarullo,Rethinking the Aims of Prudential Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20140508a.htm,4602,1.0,0.05,1,0
+2014-06-09T00:00:00,dateOnly,Tarullo,Corporate Governance and Prudential Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20140609a.htm,4657,1.0,1.0,27,0
+2014-06-25T00:00:00,dateOnly,Tarullo,Stress Testing after Five Years,https://www.federalreserve.gov/newsevents/speech/tarullo20140625a.htm,3941,0.9,1.0,19,1
+2014-10-20T00:00:00,dateOnly,Tarullo,"Good Compliance, Not Mere Compliance",https://www.federalreserve.gov/newsevents/speech/tarullo20141020a.htm,3552,1.0,1.0,33,0
+2014-11-07T00:00:00,dateOnly,Tarullo,A Tiered Approach to Regulation and Supervision of Community Banks,https://www.federalreserve.gov/newsevents/speech/tarullo20141107a.htm,3724,0.0,0.1,1,1
+2014-11-20T00:00:00,dateOnly,Tarullo,Liquidity Regulation,https://www.federalreserve.gov/newsevents/speech/tarullo20141120a.htm,5245,0.92,1.0,24,1
+2015-01-30T00:00:00,dateOnly,Tarullo,Advancing Macroprudential Policy Objectives,https://www.federalreserve.gov/newsevents/speech/tarullo20150130a.htm,4112,0.6667,0.3,5,1
+2015-04-30T00:00:00,dateOnly,Tarullo,Tailoring Community Bank Regulation and Supervision,https://www.federalreserve.gov/newsevents/speech/tarullo20150430a.htm,3706,1.0,0.1,2,0
+2015-09-28T00:00:00,dateOnly,Tarullo,Capital Regulation Across Financial Intermediaries,https://www.federalreserve.gov/newsevents/speech/tarullo20150928a.htm,4403,1.0,0.6,12,0
+2015-11-05T00:00:00,dateOnly,Tarullo,Shared Responsibility for the Regulation of International Banks,https://www.federalreserve.gov/newsevents/speech/tarullo20151105a.htm,5119,1.0,0.05,1,0
+2015-11-17T00:00:00,dateOnly,Tarullo,Thinking Critically about Nonbank Financial Intermediation,https://www.federalreserve.gov/newsevents/speech/tarullo20151117a.htm,4005,1.0,0.25,5,0
+2015-12-02T00:00:00,dateOnly,Tarullo,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/tarullo20151202a.htm,754,0.0,0.0,0,0
+2016-05-20T00:00:00,dateOnly,Tarullo,Insurance Companies and the Role of the Federal Reserve,https://www.federalreserve.gov/newsevents/speech/tarullo20160520a.htm,4449,1.0,0.4,8,0
+2016-07-12T00:00:00,dateOnly,Tarullo,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/tarullo20160712a.htm,1840,1.0,0.1,2,0
+2016-09-26T00:00:00,dateOnly,Tarullo,Next Steps in the Evolution of Stress Testing,https://www.federalreserve.gov/newsevents/speech/tarullo20160926a.htm,7421,0.8919,1.0,35,2
+2016-10-21T00:00:00,dateOnly,Tarullo,Pedagogy and Scholarship in a Post-Crisis World,https://www.federalreserve.gov/newsevents/speech/tarullo20161021a.htm,4485,0.7143,0.35,6,1
+2016-12-02T00:00:00,dateOnly,Tarullo,Financial Regulation Since the Crisis,https://www.federalreserve.gov/newsevents/speech/tarullo20161202a.htm,5638,0.5238,1.0,16,5
+2017-04-04T00:00:00,dateOnly,Tarullo,Departing Thoughts,https://www.federalreserve.gov/newsevents/speech/tarullo20170404a.htm,7347,0.6667,0.6,10,2
+2021-03-29T00:00:00,dateOnly,Waller,Treasury–Federal Reserve Cooperation and the Importance of Central Bank Independence,https://www.federalreserve.gov/newsevents/speech/waller20210329a.htm,2274,0.2941,0.85,11,6
+2021-05-13T00:00:00,dateOnly,Waller,The Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/waller20210513a.htm,2478,0.4615,1.0,38,14
+2021-08-05T00:00:00,dateOnly,Waller,CBDC: A Solution in Search of a Problem?,https://www.federalreserve.gov/newsevents/speech/waller20210805a.htm,2913,1.0,0.05,1,0
+2021-10-19T00:00:00,dateOnly,Waller,The Economic Outlook and a Cautionary Tale  on “Idiosyncratic” Price Changes and Inflation,https://www.federalreserve.gov/newsevents/speech/waller20211019a.htm,3424,0.8351,1.0,89,8
+2021-11-17T00:00:00,dateOnly,Waller,Reflections on Stablecoins and Payments Innovations,https://www.federalreserve.gov/newsevents/speech/waller20211117a.htm,2755,0.0,0.0,0,0
+2021-11-19T00:00:00,dateOnly,Waller,Economic Outlook,https://www.federalreserve.gov/newsevents/speech/waller20211119a.htm,2850,0.5833,1.0,38,10
+2021-12-17T00:00:00,dateOnly,Waller,A Hopeless and Imperative Endeavor: Lessons from the Pandemic for Economic Forecasters,https://www.federalreserve.gov/newsevents/speech/waller20211217a.htm,3494,0.697,1.0,28,5
+2022-02-24T00:00:00,dateOnly,Waller,Fighting Inflation with Rate Hikes and Balance Sheet Reduction,https://www.federalreserve.gov/newsevents/speech/waller20220224a.htm,3741,0.8519,1.0,75,6
+2022-03-24T00:00:00,dateOnly,Waller,The Red Hot Housing Market: the Role of Policy and Implications for Housing Affordability,https://www.federalreserve.gov/newsevents/speech/waller20220324a.htm,3155,0.4,1.0,14,6
+2022-05-06T00:00:00,dateOnly,Waller,Reflections on Monetary Policy in 2021,https://www.federalreserve.gov/newsevents/speech/waller20220506a.htm,2092,0.6111,1.0,29,7
+2022-05-30T00:00:00,dateOnly,Waller,"Responding to High Inflation, with Some Thoughts on a Soft Landing",https://www.federalreserve.gov/newsevents/speech/waller20220530a.htm,4505,0.831,1.0,65,6
+2022-06-03T00:00:00,dateOnly,Waller,Risk in the Crypto Markets,https://www.federalreserve.gov/newsevents/speech/waller20220603a.htm,1266,0.0,0.0,0,0
+2022-06-18T00:00:00,dateOnly,Waller,Lessons Learned on Normalizing Monetary Policy,https://www.federalreserve.gov/newsevents/speech/waller20220618a.htm,2363,0.5,1.0,36,12
+2022-07-14T00:00:00,dateOnly,Waller,Monetary Policy in a World of Conflicting Data,https://www.federalreserve.gov/newsevents/speech/waller20220714a.htm,3146,0.7802,1.0,81,10
+2022-09-09T00:00:00,dateOnly,Waller,The Economic Outlook: Time to Let the Data Do the Talking,https://www.federalreserve.gov/newsevents/speech/waller20220909a.htm,2958,0.7978,1.0,80,9
+2022-10-06T00:00:00,dateOnly,Waller,The Economic Outlook with a Look at the Housing Market,https://www.federalreserve.gov/newsevents/speech/waller20221006a.htm,2846,0.7949,1.0,70,8
+2022-10-14T00:00:00,dateOnly,Waller,The U.S. Dollar and Central Bank Digital Currencies,https://www.federalreserve.gov/newsevents/speech/waller20221014a.htm,2317,1.0,0.05,1,0
+2022-11-16T00:00:00,dateOnly,Waller,The Economic Outlook and a Word of Caution on Inflation,https://www.federalreserve.gov/newsevents/speech/waller20221116a.htm,2998,0.6627,1.0,69,14
+2023-01-20T00:00:00,dateOnly,Waller,A Case for Cautious Optimism,https://www.federalreserve.gov/newsevents/speech/waller20230120a.htm,1890,0.7143,1.0,54,9
+2023-02-08T00:00:00,dateOnly,Waller,"The Inflation Rate for Necessities: A Look at Food, Energy and Shelter Inflation",https://www.federalreserve.gov/newsevents/speech/waller20230208a.htm,3143,0.8889,1.0,102,6
+2023-02-10T00:00:00,dateOnly,Waller,Thoughts on the Crypto Ecosystem,https://www.federalreserve.gov/newsevents/speech/waller20230210a.htm,1234,-1.0,0.05,0,1
+2023-03-02T00:00:00,dateOnly,Waller,February’s Hot Data Releases,https://www.federalreserve.gov/newsevents/speech/waller20230302a.htm,1189,0.7436,1.0,34,5
+2023-03-31T00:00:00,dateOnly,Waller,The Unstable Phillips Curve,https://www.federalreserve.gov/newsevents/speech/waller20230331a.htm,2394,0.9437,1.0,69,2
+2023-04-14T00:00:00,dateOnly,Waller,Financial Stabilization and Macroeconomic Stabilization:  Two Tools for Two Problems,https://www.federalreserve.gov/newsevents/speech/waller20230414a.htm,1855,0.9375,1.0,31,1
+2023-04-20T00:00:00,dateOnly,Waller,Innovation and the Future of Finance,https://www.federalreserve.gov/newsevents/speech/waller20230420a.htm,1775,0.0,0.0,0,0
+2023-05-11T00:00:00,dateOnly,Waller,Climate Change and Financial Stability,https://www.federalreserve.gov/newsevents/speech/waller20230511a.htm,2785,0.0,0.2,2,2
+2023-05-24T00:00:00,dateOnly,Waller,"Hike, Skip, or Pause?",https://www.federalreserve.gov/newsevents/speech/waller20230524a.htm,2280,0.6286,1.0,57,13
+2023-06-16T00:00:00,dateOnly,Waller,Financial Stability and Macroeconomic Policy,https://www.federalreserve.gov/newsevents/speech/waller20230616a.htm,1017,1.0,0.7,14,0
+2023-06-22T00:00:00,dateOnly,Waller,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/waller20230622a.htm,770,1.0,0.25,5,0
+2023-07-13T00:00:00,dateOnly,Waller,Big Shocks Travel Fast: Why Policy Lags May Be Shorter Than You Think,https://www.federalreserve.gov/newsevents/speech/waller20230713a.htm,3399,0.7705,1.0,54,7
+2023-10-10T00:00:00,dateOnly,Waller,Monetary Policy Analysis and the Development of Federal Reserve Policymaking,https://www.federalreserve.gov/newsevents/speech/waller20231010a.htm,3573,0.8367,1.0,45,4
+2023-10-18T00:00:00,dateOnly,Waller,Something’s Got to Give,https://www.federalreserve.gov/newsevents/speech/waller20231018a.htm,2218,0.6596,1.0,39,8
+2023-10-26T00:00:00,dateOnly,Waller,Welcome Remarks,https://www.federalreserve.gov/newsevents/speech/waller20231026a.htm,790,-1.0,0.05,0,1
+2023-11-07T00:00:00,dateOnly,Waller,Using Economic Data to Understand the Economy,https://www.federalreserve.gov/newsevents/speech/waller20231107a.htm,390,1.0,0.1,2,0
+2023-11-28T00:00:00,dateOnly,Waller,Something Appears to Be Giving,https://www.federalreserve.gov/newsevents/speech/waller20231128a.htm,2275,0.662,1.0,59,12
+2024-01-16T00:00:00,dateOnly,Waller,Almost as Good as It Gets…But Will It Last?,https://www.federalreserve.gov/newsevents/speech/waller20240116a.htm,2652,0.662,1.0,59,12
+2024-02-15T00:00:00,dateOnly,Waller,The Dollar's International Role,https://www.federalreserve.gov/newsevents/speech/waller20240215a.htm,2809,0.3333,0.15,2,1
+2024-02-22T00:00:00,dateOnly,Waller,What’s the Rush?,https://www.federalreserve.gov/newsevents/speech/waller20240222a.htm,2713,0.5128,1.0,59,19
+2024-03-01T00:00:00,dateOnly,Waller,"Thoughts on Quantitative Tightening, Including Remarks on the Paper ""Quantitative Tightening around the Globe:  What Have We Learned?""",https://www.federalreserve.gov/newsevents/speech/waller20240301a.htm,3326,0.1111,0.9,10,8
+2024-03-27T00:00:00,dateOnly,Waller,There’s Still No Rush,https://www.federalreserve.gov/newsevents/speech/waller20240327a.htm,2782,0.5094,1.0,40,13
+2024-05-17T00:00:00,dateOnly,Waller,"Payments Innovation, Technical Standards, and the Federal Reserve's Roles",https://www.federalreserve.gov/newsevents/speech/waller20240517a.htm,1747,-1.0,0.05,0,1
+2024-05-20T00:00:00,dateOnly,Waller,Welcoming Remarks on the International Role of the U.S. Dollar,https://www.federalreserve.gov/newsevents/speech/waller20240520a.htm,1100,0.0,0.0,0,0
+2024-05-21T00:00:00,dateOnly,Waller,"Little by Little, Progress Seems to be Resuming.",https://www.federalreserve.gov/newsevents/speech/waller20240521a.htm,2308,0.617,1.0,38,9
+2024-05-24T00:00:00,dateOnly,Waller,Some Thoughts on r*:  Why Did It Fall and Will It Rise?,https://www.federalreserve.gov/newsevents/speech/waller20240524a.htm,3317,1.0,0.6,12,0
+2024-06-24T00:00:00,dateOnly,Waller,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/waller20240624a.htm,766,1.0,0.1,2,0
+2024-07-17T00:00:00,dateOnly,Waller,Getting Closer,https://www.federalreserve.gov/newsevents/speech/waller20240717a.htm,2772,0.6207,1.0,47,11
+2024-08-19T00:00:00,dateOnly,Waller,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/waller20240819a.htm,987,0.0,0.1,1,1
+2024-08-28T00:00:00,dateOnly,Waller,Interlinking Fast Payment Systems,https://www.federalreserve.gov/newsevents/speech/waller20240828a.htm,1837,-1.0,0.05,0,1
+2024-09-06T00:00:00,dateOnly,Waller,The Time Has Come,https://www.federalreserve.gov/newsevents/speech/waller20240906a.htm,2357,0.2157,1.0,31,20
+2024-10-14T00:00:00,dateOnly,Waller,Thoughts on the Economy and Policy Rules at the Federal Open Market Committee,https://www.federalreserve.gov/newsevents/speech/waller20241014a.htm,2996,0.4,1.0,28,12
+2024-10-18T00:00:00,dateOnly,Waller,Centralized and Decentralized Finance: Substitutes or Complements?,https://www.federalreserve.gov/newsevents/speech/waller20241018a.htm,2049,0.0,0.1,1,1
+2024-11-12T00:00:00,dateOnly,Waller,What Roles Should the Private Sector and the Federal Reserve Play in Payments?,https://www.federalreserve.gov/newsevents/speech/waller20241112a.htm,2264,0.6,0.25,4,1
+2024-12-02T00:00:00,dateOnly,Waller,Cut or Skip?,https://www.federalreserve.gov/newsevents/speech/waller20241202a.htm,2187,0.4839,1.0,46,16
+2025-01-08T00:00:00,dateOnly,Waller,Challenges Facing Central Bankers,https://www.federalreserve.gov/newsevents/speech/waller20250108a.htm,2907,0.52,1.0,38,12
+2025-02-12T00:00:00,dateOnly,Waller,Reflections on a Maturing Stablecoin Market,https://www.federalreserve.gov/newsevents/speech/waller20250212a.htm,2586,0.3333,0.15,2,1
+2025-02-17T00:00:00,dateOnly,Waller,Disinflation Progress Uneven but Still on Track Rates Cuts on Track as Well,https://www.federalreserve.gov/newsevents/speech/waller20250217a.htm,2557,0.8846,1.0,49,3
+2025-03-21T00:00:00,dateOnly,Waller,Statement by Governor Christopher J. Waller,https://www.federalreserve.gov/newsevents/speech/waller20250321a.htm,317,-1.0,0.05,0,1
+2025-04-14T00:00:00,dateOnly,Waller,A Tale of Two Outlooks,https://www.federalreserve.gov/newsevents/speech/waller20250414a.htm,3213,0.7857,1.0,50,6
+2025-04-23T00:00:00,dateOnly,Waller,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/waller20250423a.htm,534,1.0,0.1,2,0
+2025-05-09T00:00:00,dateOnly,Waller,"Thank You, John",https://www.federalreserve.gov/newsevents/speech/waller20250509a.htm,1735,0.9286,1.0,27,1
+2025-05-14T00:00:00,dateOnly,Waller,The Role of Economic Research in Central Banking,https://www.federalreserve.gov/newsevents/speech/waller20250514a.htm,2689,0.5652,1.0,18,5
+2025-06-01T00:00:00,dateOnly,Waller,"The Effects of Tariffs on the Three I’s: Inflation, Inflation Persistence, and Inflation Expectations",https://www.federalreserve.gov/newsevents/speech/waller20250601a.htm,3518,0.814,1.0,78,8
+2025-06-23T00:00:00,dateOnly,Waller,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/waller20250623a.htm,731,0.0,0.1,1,1
+2025-07-10T00:00:00,dateOnly,Waller,Demystifying the Federal Reserve's Balance Sheet,https://www.federalreserve.gov/newsevents/speech/waller20250710a.htm,4321,-1.0,0.25,0,5
+2025-07-17T00:00:00,dateOnly,Waller,The Case for Cutting Now,https://www.federalreserve.gov/newsevents/speech/waller20250717a.htm,2687,0.3103,1.0,38,20
+2025-08-01T00:00:00,dateOnly,Waller,Statement by Governor Christopher J. Waller,https://www.federalreserve.gov/newsevents/speech/waller20250801a.htm,595,0.2857,0.7,9,5
+2025-08-20T00:00:00,dateOnly,Waller,Technological Advancements in Payments,https://www.federalreserve.gov/newsevents/speech/waller20250820a.htm,1596,1.0,0.05,1,0
+2025-08-28T00:00:00,dateOnly,Waller,Let’s Get On with It,https://www.federalreserve.gov/newsevents/speech/waller20250828a.htm,2819,0.1282,1.0,22,17
+2025-09-29T00:00:00,dateOnly,Waller,The Next Frontier of Payments Innovation,https://www.federalreserve.gov/newsevents/speech/waller20250929a.htm,2045,0.6667,0.3,5,1
+2025-10-15T00:00:00,dateOnly,Waller,Innovation at the Speed of AI,https://www.federalreserve.gov/newsevents/speech/waller20251015a.htm,2264,0.0,0.2,2,2
+2025-10-16T00:00:00,dateOnly,Waller,Cutting Rates in the Face of Conflicting Data,https://www.federalreserve.gov/newsevents/speech/waller20251016a.htm,2840,0.1923,1.0,31,21
+2025-10-21T00:00:00,dateOnly,Waller,Embracing New Technologies and Players in Payments,https://www.federalreserve.gov/newsevents/speech/waller20251021a.htm,1336,-1.0,0.05,0,1
+2025-11-17T00:00:00,dateOnly,Waller,The Case for Continuing Rate Cuts,https://www.federalreserve.gov/newsevents/speech/waller20251117a.htm,3080,0.2,1.0,27,18
+2026-01-30T00:00:00,dateOnly,Waller,Statement by Governor Christopher J. Waller,https://www.federalreserve.gov/newsevents/speech/waller20260130a.htm,398,0.4286,0.35,5,2
+2026-02-23T00:00:00,dateOnly,Waller,Labor Market Data: Signal or Noise?,https://www.federalreserve.gov/newsevents/speech/waller20260223a.htm,2730,0.6316,1.0,31,7
+2026-02-24T00:00:00,dateOnly,Waller,Operationalizing AI at the Federal Reserve,https://www.federalreserve.gov/newsevents/speech/waller20260224a.htm,2514,0.6667,0.3,5,1
+2026-04-17T00:00:00,dateOnly,Waller,One Transitory Shock After Another,https://www.federalreserve.gov/newsevents/speech/waller20260417a.htm,3133,0.7818,1.0,49,6
+2026-04-21T00:00:00,dateOnly,Waller,Modernizing Federal Reserve Operations in the 21st Century,https://www.federalreserve.gov/newsevents/speech/waller20260421a.htm,3551,-0.3333,0.15,1,2
+2026-05-08T00:00:00,dateOnly,Waller,Update On Federal Reserve Bank Operations,https://www.federalreserve.gov/newsevents/speech/waller20260508a.htm,1256,0.0,0.0,0,0
+2026-05-22T00:00:00,dateOnly,Waller,Policy Risks Have Changed,https://www.federalreserve.gov/newsevents/speech/waller20260522a.htm,3051,0.8228,1.0,72,7
+2026-06-22T00:00:00,dateOnly,Waller,Welcoming Remarks on the International Role of the U.S. Dollar,https://www.federalreserve.gov/newsevents/speech/waller20260622a.htm,626,0.0,0.0,0,0
+2026-07-06T00:00:00,dateOnly,Waller,Two Thoughts on the Transmission of Monetary Policy,https://www.federalreserve.gov/newsevents/speech/waller20260706a.htm,1034,0.8333,0.6,11,1
+2026-07-13T00:00:00,dateOnly,Waller,Monetary Policy at a Crossroads,https://www.federalreserve.gov/newsevents/speech/waller20260713a.htm,2637,0.9149,1.0,90,4
+2026-09-03T00:00:00,dateOnly,Waller,The Economic Outlook and Some Comments on My Policy Communication,https://www.federalreserve.gov/newsevents/speech/waller20260903a.htm,2302,0.7674,1.0,38,5
+2026-09-29T19:00:00,precise,Waller,Payments in the Age of AI Agents,https://www.federalreserve.gov/newsevents/speech/waller20260928a.htm,1820,0.0,0.0,0,0
+2026-10-01T14:00:00,precise,Waller,The Data Version of Godzilla versus Kong: FRED Takes on AI,https://www.federalreserve.gov/newsevents/speech/waller20261001a.htm,1288,0.0,0.0,0,0
+2026-10-08T08:30:00,precise,Waller,The Signaling Value of the Summary of Economic Projections,https://www.federalreserve.gov/newsevents/speech/waller20261008a.htm,1959,0.7297,1.0,32,5
+2026-08-28T00:00:00,dateOnly,Warsh,In Our Time,https://www.federalreserve.gov/newsevents/speech/warsh20260828a.htm,3564,1.0,1.0,38,0
+2011-01-08T00:00:00,dateOnly,Yellen,The Federal Reserve's Asset Purchase Program,https://www.federalreserve.gov/newsevents/speech/yellen20110108a.htm,5599,0.3438,1.0,43,21
+2011-02-25T00:00:00,dateOnly,Yellen,Unconventional Monetary Policy and Central Bank Communications,https://www.federalreserve.gov/newsevents/speech/yellen20110225a.htm,3068,0.1,1.0,11,9
+2011-03-04T00:00:00,dateOnly,Yellen,Improving the International Monetary and Financial System,https://www.federalreserve.gov/newsevents/speech/yellen20110304a.htm,1461,0.5,0.2,3,1
+2011-04-11T00:00:00,dateOnly,Yellen,"Commodity Prices, the Economic Outlook, and Monetary Policy",https://www.federalreserve.gov/newsevents/speech/yellen20110411a.htm,4499,0.712,1.0,107,18
+2011-05-06T00:00:00,dateOnly,Yellen,Reaping the Full Benefits of Financial Openness,https://www.federalreserve.gov/newsevents/speech/yellen20110506a.htm,3460,0.7778,0.45,8,1
+2011-06-01T00:00:00,dateOnly,Yellen,Assessing Potential Financial Imbalances in an Era of Accommodative Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20110601a.htm,3346,-0.0667,0.75,7,8
+2011-06-09T00:00:00,dateOnly,Yellen,Housing Market Developments and Their Effects on Low- and Moderate-Income Neighborhoods,https://www.federalreserve.gov/newsevents/speech/yellen20110609a.htm,3627,0.1429,0.35,4,3
+2011-10-21T00:00:00,dateOnly,Yellen,The Outlook for the U.S. Economy and Economic Policy,https://www.federalreserve.gov/newsevents/speech/yellen20111021a.htm,4104,0.36,1.0,34,16
+2011-11-11T00:00:00,dateOnly,Yellen,Pursuing Financial Stability at the Federal Reserve,https://www.federalreserve.gov/newsevents/speech/yellen20111111a.htm,3110,1.0,0.3,6,0
+2011-11-29T00:00:00,dateOnly,Yellen,Aggregate Demand and the Global Economic Recovery,https://www.federalreserve.gov/newsevents/speech/yellen20111129a.htm,3033,-0.3,1.0,7,13
+2012-04-11T00:00:00,dateOnly,Yellen,The Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20120411a.htm,5205,0.2174,1.0,56,36
+2012-06-06T00:00:00,dateOnly,Yellen,Perspectives on Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20120606a.htm,5066,0.1087,1.0,51,41
+2012-10-11T00:00:00,dateOnly,Yellen,Japan in the Global Economy II,https://www.federalreserve.gov/newsevents/speech/yellen20121011a.htm,1309,-0.6667,0.6,2,10
+2012-11-13T00:00:00,dateOnly,Yellen,Revolution and Evolution in Central Bank Communications,https://www.federalreserve.gov/newsevents/speech/yellen20121113a.htm,5817,0.7204,1.0,80,13
+2013-01-04T00:00:00,dateOnly,Yellen,Interconnectedness and Systemic Risk:  Lessons from the Financial Crisis and Policy Implications,https://www.federalreserve.gov/newsevents/speech/yellen20130104a.htm,6478,1.0,0.25,5,0
+2013-02-11T00:00:00,dateOnly,Yellen,"A Painfully Slow Recovery for America's Workers: Causes, Implications, and the Federal Reserve's Response",https://www.federalreserve.gov/newsevents/speech/yellen20130211a.htm,4541,0.3333,1.0,16,8
+2013-03-04T00:00:00,dateOnly,Yellen,Challenges Confronting Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20130302a.htm,5568,0.125,1.0,27,21
+2013-04-04T00:00:00,dateOnly,Yellen,Communication in Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20130404a.htm,4401,0.2157,1.0,31,20
+2013-04-16T00:00:00,dateOnly,Yellen,"Panel Discussion on ""Monetary Policy: Many Targets, Many Instruments. Where Do We Stand?""",https://www.federalreserve.gov/newsevents/speech/yellen20130416a.htm,1370,0.4074,1.0,19,8
+2013-06-02T00:00:00,dateOnly,Yellen,Regulatory Landscapes: A U.S. Perspective,https://www.federalreserve.gov/newsevents/speech/yellen20130602a.htm,1773,1.0,0.4,8,0
+2014-03-05T00:00:00,dateOnly,Yellen,Remarks at the Ceremonial Swearing-in,https://www.federalreserve.gov/newsevents/speech/yellen20140305a.htm,834,0.0,0.0,0,0
+2014-03-25T00:00:00,dateOnly,Yellen,Remarks on Women's History Month,https://www.federalreserve.gov/newsevents/speech/yellen20140325a.htm,571,-1.0,0.05,0,1
+2014-03-31T00:00:00,dateOnly,Yellen,What the Federal Reserve Is Doing to Promote a Stronger Job Market,https://www.federalreserve.gov/newsevents/speech/yellen20140331a.htm,3788,-0.4118,1.0,10,24
+2014-04-15T00:00:00,dateOnly,Yellen,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20140415a.htm,1031,1.0,0.2,4,0
+2014-04-16T00:00:00,dateOnly,Yellen,Monetary Policy and the Economic Recovery,https://www.federalreserve.gov/newsevents/speech/yellen20140416a.htm,3823,0.2647,1.0,43,25
+2014-05-01T00:00:00,dateOnly,Yellen,Tailored Supervision of Community Banks,https://www.federalreserve.gov/newsevents/speech/yellen20140501a.htm,2534,1.0,0.05,1,0
+2014-05-15T00:00:00,dateOnly,Yellen,Small Businesses and the Recovery,https://www.federalreserve.gov/newsevents/speech/yellen20140515a.htm,513,0.0,0.1,1,1
+2014-05-21T00:00:00,dateOnly,Yellen,Commencement Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20140521a.htm,958,1.0,0.05,1,0
+2014-07-02T00:00:00,dateOnly,Yellen,Monetary Policy and Financial Stability,https://www.federalreserve.gov/newsevents/speech/yellen20140702a.htm,3814,0.6923,1.0,33,6
+2014-08-22T00:00:00,dateOnly,Yellen,Labor Market Dynamics and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20140822a.htm,3619,0.1688,1.0,45,32
+2014-09-18T00:00:00,dateOnly,Yellen,The Importance of Asset Building for Low and Middle Income Households,https://www.federalreserve.gov/newsevents/speech/yellen20140918a.htm,684,0.0,0.0,0,0
+2014-10-17T00:00:00,dateOnly,Yellen,Perspectives on Inequality and Opportunity from the Survey of Consumer Finances,https://www.federalreserve.gov/newsevents/speech/yellen20141017a.htm,4313,0.4545,0.55,8,3
+2014-10-30T00:00:00,dateOnly,Yellen,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20141030a.htm,986,0.0,0.0,0,0
+2014-11-07T00:00:00,dateOnly,Yellen,"Remarks at the Panel Discussion on ""Shaping the Future of the Macroeconomic Policy Mix""",https://www.federalreserve.gov/newsevents/speech/yellen20141107a.htm,1365,-0.4737,0.95,5,14
+2015-03-03T00:00:00,dateOnly,Yellen,Improving the Oversight of Large Financial Institutions,https://www.federalreserve.gov/newsevents/speech/yellen20150303a.htm,3593,1.0,0.45,9,0
+2015-03-27T00:00:00,dateOnly,Yellen,Normalizing Monetary Policy:  Prospects and Perspectives,https://www.federalreserve.gov/newsevents/speech/yellen20150327a.htm,4282,0.301,1.0,67,36
+2015-04-02T00:00:00,dateOnly,Yellen,Opening Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20150402a.htm,1212,0.0,0.0,0,0
+2015-05-06T00:00:00,dateOnly,Yellen,Finance and Society,https://www.federalreserve.gov/newsevents/speech/yellen20150506a.htm,2481,0.3333,0.3,4,2
+2015-05-22T00:00:00,dateOnly,Yellen,The Outlook for the Economy,https://www.federalreserve.gov/newsevents/speech/yellen20150522a.htm,3218,0.1364,1.0,25,19
+2015-07-10T00:00:00,dateOnly,Yellen,Recent Developments and the Outlook for the Economy,https://www.federalreserve.gov/newsevents/speech/yellen20150710a.htm,3752,0.2759,1.0,37,21
+2015-09-24T00:00:00,dateOnly,Yellen,Inflation Dynamics and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20150924a.htm,7288,0.7949,1.0,245,28
+2015-09-30T00:00:00,dateOnly,Yellen,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20150930a.htm,1129,0.0,0.0,0,0
+2015-10-20T00:00:00,dateOnly,Yellen,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20151020a.htm,802,1.0,0.1,2,0
+2015-11-12T00:00:00,dateOnly,Yellen,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20151112a.htm,575,0.0,0.0,0,0
+2015-12-02T00:00:00,dateOnly,Yellen,The Economic Outlook and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20151202a.htm,4308,0.4769,1.0,48,17
+2016-03-29T00:00:00,dateOnly,Yellen,"The Outlook, Uncertainty, and Monetary Policy",https://www.federalreserve.gov/newsevents/speech/yellen20160329a.htm,4118,0.4324,1.0,53,21
+2016-06-06T00:00:00,dateOnly,Yellen,Current Conditions and the Outlook for the U.S. Economy,https://www.federalreserve.gov/newsevents/speech/yellen20160606a.htm,4347,0.2941,1.0,44,24
+2016-08-26T00:00:00,dateOnly,Yellen,"The Federal Reserve's Monetary Policy Toolkit: Past, Present, and Future",https://www.federalreserve.gov/newsevents/speech/yellen20160826a.htm,3928,0.1579,1.0,22,16
+2016-09-29T00:00:00,dateOnly,Yellen,Brief Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20160929a.htm,845,0.0,0.0,0,0
+2016-10-14T00:00:00,dateOnly,Yellen,Macroeconomic Research After the Crisis,https://www.federalreserve.gov/newsevents/speech/yellen20161014a.htm,4886,0.7183,1.0,61,10
+2016-12-19T00:00:00,dateOnly,Yellen,Commencement Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20161219a.htm,2054,1.0,0.15,3,0
+2017-01-12T00:00:00,dateOnly,Yellen,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20170112a.htm,1069,0.0,0.0,0,0
+2017-01-18T00:00:00,dateOnly,Yellen,The Goals of Monetary Policy and How We Pursue Them,https://www.federalreserve.gov/newsevents/speech/yellen20170118a.htm,2919,0.3514,1.0,25,12
+2017-01-19T00:00:00,dateOnly,Yellen,The Economic Outlook and the Conduct of Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20170119a.htm,4656,0.3333,1.0,42,21
+2017-03-03T00:00:00,dateOnly,Yellen,From Adding Accommodation to Scaling It Back,https://www.federalreserve.gov/newsevents/speech/yellen20170303a.htm,4041,0.1233,1.0,41,32
+2017-03-23T00:00:00,dateOnly,Yellen,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20170323a.htm,1435,0.0,0.0,0,0
+2017-03-28T00:00:00,dateOnly,Yellen,Addressing Workforce Development Challenges in Low-Income Communities,https://www.federalreserve.gov/newsevents/speech/yellen20170328a.htm,2425,1.0,0.1,2,0
+2017-05-05T00:00:00,dateOnly,Yellen,So We All Can Succeed: 125 Years of Women's Participation in the Economy,https://www.federalreserve.gov/newsevents/speech/yellen20170505a.htm,5753,0.0,0.2,2,2
+2017-08-25T00:00:00,dateOnly,Yellen,Financial Stability a Decade after the Onset of the Crisis,https://www.federalreserve.gov/newsevents/speech/yellen20170825a.htm,3899,0.8,1.0,18,2
+2017-09-26T00:00:00,dateOnly,Yellen,"Inflation, Uncertainty, and Monetary Policy",https://www.federalreserve.gov/newsevents/speech/yellen20170926a.htm,5999,0.7412,1.0,148,22
+2017-10-04T00:00:00,dateOnly,Yellen,Welcoming Remarks,https://www.federalreserve.gov/newsevents/speech/yellen20171004a.htm,593,0.0,0.0,0,0
+2017-10-15T00:00:00,dateOnly,Yellen,The U.S. Economy and Monetary Policy,https://www.federalreserve.gov/newsevents/speech/yellen20171015a.htm,1640,0.6216,1.0,30,7
+2017-10-20T00:00:00,dateOnly,Yellen,A Challenging Decade and a Question for the Future,https://www.federalreserve.gov/newsevents/speech/yellen20171020a.htm,3117,-0.5263,1.0,9,29
+2017-11-07T00:00:00,dateOnly,Yellen,Remarks accepting the 2017 Paul H. Douglas Award for Ethics in Government,https://www.federalreserve.gov/newsevents/speech/yellen20171107a.htm,840,0.0,0.0,0,0
